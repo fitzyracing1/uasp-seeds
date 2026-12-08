@@ -1,0 +1,75 @@
+{"id": "recipe-from-pantry-1", "seed_id": "recipe-from-pantry", "batch": 3, "task": "all I have is eggs, rice and half a cabbage, what can I make"}
+{"id": "recipe-from-pantry-2", "seed_id": "recipe-from-pantry", "batch": 3, "task": "what's for dinner, the fridge has chicken thighs and some wilted spinach"}
+{"id": "recipe-from-pantry-3", "seed_id": "recipe-from-pantry", "batch": 3, "task": "got a bunch of random leftovers, give me something tasty to cook"}
+{"id": "meal-plan-builder-1", "seed_id": "meal-plan-builder", "batch": 3, "task": "can you map out what we eat Monday through Friday and what to buy"}
+{"id": "meal-plan-builder-2", "seed_id": "meal-plan-builder", "batch": 3, "task": "I'm tired of deciding dinner every night, set up the week for me"}
+{"id": "meal-plan-builder-3", "seed_id": "meal-plan-builder", "batch": 3, "task": "plan lunches for the next seven days on a tight budget"}
+{"id": "workout-plan-builder-1", "seed_id": "workout-plan-builder", "batch": 3, "task": "I want to get stronger but I can only train three mornings a week"}
+{"id": "workout-plan-builder-2", "seed_id": "workout-plan-builder", "batch": 3, "task": "build me something to run my first 10k in two months"}
+{"id": "workout-plan-builder-3", "seed_id": "workout-plan-builder", "batch": 3, "task": "I have dumbbells and a pull-up bar, what routine should I follow"}
+{"id": "sleep-habit-coach-1", "seed_id": "sleep-habit-coach", "batch": 3, "task": "I keep waking up at 3am and I'm exhausted all day"}
+{"id": "sleep-habit-coach-2", "seed_id": "sleep-habit-coach", "batch": 3, "task": "my bedtime is all over the place, how do I fix my schedule"}
+{"id": "sleep-habit-coach-3", "seed_id": "sleep-habit-coach", "batch": 3, "task": "how can I stop scrolling my phone in bed and actually rest"}
+{"id": "tax-prep-organizer-1", "seed_id": "tax-prep-organizer", "batch": 3, "task": "what paperwork do I need to gather before filing this year"}
+{"id": "tax-prep-organizer-2", "seed_id": "tax-prep-organizer", "batch": 3, "task": "I freelanced last year, which expenses can I write off"}
+{"id": "tax-prep-organizer-3", "seed_id": "tax-prep-organizer", "batch": 3, "task": "help me get my receipts and forms in order for my accountant"}
+{"id": "debt-payoff-planner-1", "seed_id": "debt-payoff-planner", "batch": 3, "task": "I owe money on three cards, which one should I knock out first"}
+{"id": "debt-payoff-planner-2", "seed_id": "debt-payoff-planner", "batch": 3, "task": "how fast can I be debt free if I add 200 a month"}
+{"id": "debt-payoff-planner-3", "seed_id": "debt-payoff-planner", "batch": 3, "task": "put together a plan to clear my student loan and my credit balance"}
+{"id": "language-practice-partner-1", "seed_id": "language-practice-partner", "batch": 3, "task": "let's chat in Spanish and tell me when I get something wrong"}
+{"id": "language-practice-partner-2", "seed_id": "language-practice-partner", "batch": 3, "task": "I want to practice ordering food in Japanese"}
+{"id": "language-practice-partner-3", "seed_id": "language-practice-partner", "batch": 3, "task": "pretend you're a French shopkeeper so I can rehearse"}
+{"id": "translation-reviewer-1", "seed_id": "translation-reviewer", "batch": 3, "task": "does this German email sound too blunt to a native"}
+{"id": "translation-reviewer-2", "seed_id": "translation-reviewer", "batch": 3, "task": "put this paragraph into Portuguese but keep it friendly"}
+{"id": "translation-reviewer-3", "seed_id": "translation-reviewer", "batch": 3, "task": "I wrote this sign in Italian, did I get the grammar right"}
+{"id": "home-repair-diagnosis-1", "seed_id": "home-repair-diagnosis", "batch": 3, "task": "the toilet keeps running after I flush"}
+{"id": "home-repair-diagnosis-2", "seed_id": "home-repair-diagnosis", "batch": 3, "task": "there's a damp patch spreading on my bedroom ceiling"}
+{"id": "home-repair-diagnosis-3", "seed_id": "home-repair-diagnosis", "batch": 3, "task": "my kitchen faucet drips even when it's shut off tight"}
+{"id": "garden-planner-1", "seed_id": "garden-planner", "batch": 3, "task": "when should I put tomatoes in the ground where I live"}
+{"id": "garden-planner-2", "seed_id": "garden-planner", "batch": 3, "task": "I have a shady balcony, what could I grow out there"}
+{"id": "garden-planner-3", "seed_id": "garden-planner", "batch": 3, "task": "lay out a vegetable bed for a small backyard"}
+{"id": "car-maintenance-tracker-1", "seed_id": "car-maintenance-tracker", "batch": 3, "task": "my car hit 60k miles, what does it need now"}
+{"id": "car-maintenance-tracker-2", "seed_id": "car-maintenance-tracker", "batch": 3, "task": "when is my next oil change due after the last one in March"}
+{"id": "car-maintenance-tracker-3", "seed_id": "car-maintenance-tracker", "batch": 3, "task": "the dashboard shows a wrench light, is that bad"}
+{"id": "pet-care-guide-1", "seed_id": "pet-care-guide", "batch": 3, "task": "how often should I walk my beagle and how much should he eat"}
+{"id": "pet-care-guide-2", "seed_id": "pet-care-guide", "batch": 3, "task": "my cat has been hiding all day, what should I ask the vet"}
+{"id": "pet-care-guide-3", "seed_id": "pet-care-guide", "batch": 3, "task": "get my new puppy's first month sorted out"}
+{"id": "event-planning-checklist-1", "seed_id": "event-planning-checklist", "batch": 3, "task": "I'm throwing a surprise party in six weeks, where do I start"}
+{"id": "event-planning-checklist-2", "seed_id": "event-planning-checklist", "batch": 3, "task": "what do I need to organize for a 40-person backyard barbecue"}
+{"id": "event-planning-checklist-3", "seed_id": "event-planning-checklist", "batch": 3, "task": "make me a timeline for my daughter's birthday"}
+{"id": "gift-idea-finder-1", "seed_id": "gift-idea-finder", "batch": 3, "task": "what should I get my dad who has everything for his 60th"}
+{"id": "gift-idea-finder-2", "seed_id": "gift-idea-finder", "batch": 3, "task": "need something under thirty dollars for a coworker's farewell"}
+{"id": "gift-idea-finder-3", "seed_id": "gift-idea-finder", "batch": 3, "task": "anniversary is next week and I'm out of ideas"}
+{"id": "privacy-settings-audit-1", "seed_id": "privacy-settings-audit", "batch": 3, "task": "go through my accounts and tell me what I'm oversharing"}
+{"id": "privacy-settings-audit-2", "seed_id": "privacy-settings-audit", "batch": 3, "task": "which apps on my phone have too much access"}
+{"id": "privacy-settings-audit-3", "seed_id": "privacy-settings-audit", "batch": 3, "task": "lock down my social profiles so strangers can't see much"}
+{"id": "password-hygiene-review-1", "seed_id": "password-hygiene-review", "batch": 3, "task": "I use the same login for everything, how bad is that"}
+{"id": "password-hygiene-review-2", "seed_id": "password-hygiene-review", "batch": 3, "task": "how do I set up two-step verification on my accounts"}
+{"id": "password-hygiene-review-3", "seed_id": "password-hygiene-review", "batch": 3, "task": "should I switch to a password manager and how"}
+{"id": "spreadsheet-formula-helper-1", "seed_id": "spreadsheet-formula-helper", "batch": 3, "task": "how do I add up column B only when column A says paid"}
+{"id": "spreadsheet-formula-helper-2", "seed_id": "spreadsheet-formula-helper", "batch": 3, "task": "my VLOOKUP keeps returning N/A and I don't get why"}
+{"id": "spreadsheet-formula-helper-3", "seed_id": "spreadsheet-formula-helper", "batch": 3, "task": "I need a formula that shows days until each due date"}
+{"id": "presentation-outline-builder-1", "seed_id": "presentation-outline-builder", "batch": 3, "task": "I have to talk about our Q3 results for ten minutes, structure it for me"}
+{"id": "presentation-outline-builder-2", "seed_id": "presentation-outline-builder", "batch": 3, "task": "turn this topic into a talk with a clear flow and what to say on each slide"}
+{"id": "presentation-outline-builder-3", "seed_id": "presentation-outline-builder", "batch": 3, "task": "make a pitch deck skeleton for my startup idea"}
+{"id": "performance-review-writer-1", "seed_id": "performance-review-writer", "batch": 3, "task": "it's review season and I have no idea what to write about my year"}
+{"id": "performance-review-writer-2", "seed_id": "performance-review-writer", "batch": 3, "task": "help me describe one of my team members' growth fairly"}
+{"id": "performance-review-writer-3", "seed_id": "performance-review-writer", "batch": 3, "task": "turn my list of wins into something I can submit to my manager"}
+{"id": "project-status-report-1", "seed_id": "project-status-report", "batch": 3, "task": "write the Friday update for stakeholders from these notes"}
+{"id": "project-status-report-2", "seed_id": "project-status-report", "batch": 3, "task": "summarize where the launch stands, what slipped and what's next"}
+{"id": "project-status-report-3", "seed_id": "project-status-report", "batch": 3, "task": "give me a short progress report for my team's sprint"}
+{"id": "customer-support-reply-1", "seed_id": "customer-support-reply", "batch": 3, "task": "a customer is furious that their order arrived broken, how do I answer"}
+{"id": "customer-support-reply-2", "seed_id": "customer-support-reply", "batch": 3, "task": "reply to this refund request politely but firmly"}
+{"id": "customer-support-reply-3", "seed_id": "customer-support-reply", "batch": 3, "task": "draft an answer to someone asking how to reset their account"}
+{"id": "seo-content-audit-1", "seed_id": "seo-content-audit", "batch": 3, "task": "why doesn't my website show up on Google for anything"}
+{"id": "seo-content-audit-2", "seed_id": "seo-content-audit", "batch": 3, "task": "check whether my landing page is set up to rank"}
+{"id": "seo-content-audit-3", "seed_id": "seo-content-audit", "batch": 3, "task": "which keywords should my blog be going after"}
+{"id": "accessibility-review-1", "seed_id": "accessibility-review", "batch": 3, "task": "can someone using a screen reader use my signup page"}
+{"id": "accessibility-review-2", "seed_id": "accessibility-review", "batch": 3, "task": "is the contrast on my site good enough for people with low vision"}
+{"id": "accessibility-review-3", "seed_id": "accessibility-review", "batch": 3, "task": "check my app's forms for keyboard navigation problems"}
+{"id": "regex-builder-1", "seed_id": "regex-builder", "batch": 3, "task": "I need a pattern that matches US phone numbers in any format"}
+{"id": "regex-builder-2", "seed_id": "regex-builder", "batch": 3, "task": "what does ^(?:[a-z0-9]+\\.)+[a-z]{2,}$ actually do"}
+{"id": "regex-builder-3", "seed_id": "regex-builder", "batch": 3, "task": "pull all the dates like 2024-03-15 out of this log with a regular expression"}
+{"id": "apartment-hunt-checklist-1", "seed_id": "apartment-hunt-checklist", "batch": 3, "task": "I'm touring three flats on Saturday, what should I look for"}
+{"id": "apartment-hunt-checklist-2", "seed_id": "apartment-hunt-checklist", "batch": 3, "task": "compare these two rentals and tell me which is the better deal"}
+{"id": "apartment-hunt-checklist-3", "seed_id": "apartment-hunt-checklist", "batch": 3, "task": "what red flags should I watch for before signing a lease"}

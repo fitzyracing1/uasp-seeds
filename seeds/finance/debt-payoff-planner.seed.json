@@ -1,0 +1,35 @@
+{
+  "seed_id": "debt-payoff-planner",
+  "version": "1.0.0",
+  "description": "Compare payoff orders for the owner's debts and build a month by month plan that fits their budget.",
+  "tags": [
+    "debt",
+    "payoff",
+    "loans",
+    "credit-cards",
+    "interest",
+    "snowball",
+    "avalanche",
+    "budget"
+  ],
+  "category": "finance",
+  "triggers": [
+    "which loan should I pay off first",
+    "how long until I'm out of debt",
+    "plan to clear my credit cards",
+    "should I pay extra on my loan"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "List each debt with balance, interest rate and minimum payment.",
+    "Compare the avalanche and snowball orders and show total interest and the payoff date for each.",
+    "Show how extra monthly payments change the date, using the owner's real numbers.",
+    "This is planning help, not financial advice; do not recommend loans, consolidation products or lenders.",
+    "Never make payments, open accounts or contact lenders; the owner does that."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "mZqcfjs4dDgp44U1wj+eip4h17JG2lP6al9lFcTYdrf4x3OBMwQAWT6oh/sSMXKEtYwaw461F0gvB+2sS3MPAg=="
+  }
+}

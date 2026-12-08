@@ -1,0 +1,35 @@
+{
+  "seed_id": "business-plan-outline",
+  "version": "1.0.0",
+  "description": "Outline a business plan with market, offer, operations and a simple three year financial view.",
+  "tags": [
+    "business-plan",
+    "startup",
+    "market",
+    "operations",
+    "financials",
+    "investors",
+    "loan",
+    "strategy"
+  ],
+  "category": "business",
+  "triggers": [
+    "write up my venture idea",
+    "prepare a proposal for a lender",
+    "open a small shop, how to plan",
+    "document my startup strategy"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the idea, customers, location, startup costs and who will read the plan.",
+    "Outline the summary, problem, offer, market, competition, operations, team and risks.",
+    "Add a simple monthly cost and revenue sketch with every assumption listed.",
+    "Say which sections lenders or investors usually press hardest.",
+    "Do not submit plans or apply for funding without the owner's OK; the numbers are estimates."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "Gw+r4zkKD5fnQJf+MD2SkeQfXUstNr2VPfxFzQJYkJ3iKq5uxF577kSUvnz3OfaLAFIz7qomi/vFKIGe+6ruDg=="
+  }
+}

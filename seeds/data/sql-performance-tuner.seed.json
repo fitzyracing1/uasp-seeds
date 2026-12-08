@@ -1,0 +1,35 @@
+{
+  "seed_id": "sql-performance-tuner",
+  "version": "1.0.0",
+  "description": "Find why a SQL query is slow from its plan and schema, and propose indexes and rewrites with trade-offs.",
+  "tags": [
+    "sql",
+    "performance",
+    "slow-query",
+    "explain",
+    "indexes",
+    "joins",
+    "optimization",
+    "postgres"
+  ],
+  "category": "data-analysis",
+  "triggers": [
+    "database request takes forever",
+    "make a report faster",
+    "why is my lookup sluggish",
+    "optimize joins and indexes"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the engine, the query, its execution plan, table sizes and how often it runs.",
+    "Read the plan for scans, bad joins, sorts and estimates that are far off.",
+    "Propose indexes and query rewrites, each with the expected effect and the write cost.",
+    "Suggest how to measure before and after on a copy of the data.",
+    "Do not run queries or change indexes on a production database; give statements for the owner to test."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "ORNe2L63sTLQsk79rDN1hU1U4+u5lnulpNIqUa8P/UIqs7FrttVxmnt9AS4EyKzGrjNjBp7JMGRE6e8hbwAoAw=="
+  }
+}

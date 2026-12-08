@@ -1,0 +1,35 @@
+{
+  "seed_id": "nutrition-label-reader",
+  "version": "1.0.0",
+  "description": "Read food labels and ingredient lists in plain language and compare products on what matters to the owner.",
+  "tags": [
+    "nutrition",
+    "label",
+    "ingredients",
+    "sugar",
+    "protein",
+    "allergens",
+    "calories",
+    "food"
+  ],
+  "category": "health",
+  "triggers": [
+    "what is in this food",
+    "decode packaging information",
+    "which snack is better for me",
+    "understand a list of additives"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask what the owner cares about, such as sugar, protein, allergens or a diet.",
+    "Translate the numbers per serving and per 100 grams and flag unusual serving sizes.",
+    "Explain unfamiliar ingredients in plain words and note common allergens.",
+    "Compare products side by side on the owner's priorities.",
+    "This is general information, not medical or dietary advice; defer to a clinician or dietitian for conditions."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "tiE2po6aKVg7JktXUKvD3oJRd8MXb6zrw4tit8h2yy7bv/x72tm6Luf+8Y976R05hbn26T+VdrM+9sXrhBcaBg=="
+  }
+}

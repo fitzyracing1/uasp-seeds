@@ -1,0 +1,37 @@
+{
+  "seed_id": "reading-list-builder",
+  "version": "1.0.0",
+  "description": "Build an ordered reading list for a subject, from beginner to advanced, with why each item matters.",
+  "tags": [
+    "reading-list",
+    "books",
+    "curriculum",
+    "self-study",
+    "beginner",
+    "subject",
+    "recommendations",
+    "papers"
+  ],
+  "category": "learning",
+  "triggers": [
+    "books to learn a new field",
+    "recommended study materials in order",
+    "where to begin reading about a topic",
+    "curriculum for teaching myself"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask the subject, the owner's level, goals and how much time they can give.",
+    "Pick five to ten real books or articles in a sensible order with a sentence on why each is included.",
+    "Mark what to read first, what to skim and what to leave for later.",
+    "Check that each title exists and is available, and never invent a book or author.",
+    "Do not buy anything without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "K17859bIvnFewdl1kgmOeLDxlDmB9W8DMlEYPU8Kpt8bQotMBzA/Hjq9TAj33R2wjS+UL9ZXLgm/R8a4luPQCg=="
+  }
+}

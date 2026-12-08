@@ -1,0 +1,35 @@
+{
+  "seed_id": "onboarding-plan-builder",
+  "version": "1.0.0",
+  "description": "Build a first 30, 60 and 90 day onboarding plan for a new hire or for the owner's own new role.",
+  "tags": [
+    "onboarding",
+    "new-hire",
+    "first-days",
+    "ramp-up",
+    "30-60-90",
+    "role",
+    "goals",
+    "mentor"
+  ],
+  "category": "career",
+  "triggers": [
+    "start well in a new position",
+    "welcome a new team member",
+    "ramp up quickly at a company",
+    "first weeks at work"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the role, the team, the start date and what success looks like.",
+    "Plan the first week in detail, then goals for 30, 60 and 90 days.",
+    "Include introductions to make, systems to get access to and early wins to aim for.",
+    "Add check-in questions for the manager and the new person.",
+    "Do not send invitations or access requests without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "UnQjGgI5yUykpfW9kA9MKXCKwL4jkw2h7Jm7yS/BxvtP6nBw4rUDrxg1R4V/0m/0IZerVbZbj8904U8dEcbZDg=="
+  }
+}

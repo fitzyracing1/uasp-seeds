@@ -1,0 +1,37 @@
+{
+  "seed_id": "code-explainer",
+  "version": "1.0.0",
+  "description": "Explain what a piece of code does in plain language, step by step, with its inputs, outputs and pitfalls.",
+  "tags": [
+    "code",
+    "explain",
+    "walkthrough",
+    "legacy",
+    "functions",
+    "logic",
+    "reading",
+    "comments"
+  ],
+  "category": "coding",
+  "triggers": [
+    "what is this program doing",
+    "help me read unfamiliar source",
+    "describe how a script works",
+    "walk through someone else's logic"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Ask the language and how familiar the owner is with it.",
+    "Give a one sentence summary, then walk through the code in order, naming each step's purpose.",
+    "Describe inputs, outputs, side effects and the surprising parts.",
+    "Point out likely bugs or risks without rewriting the code unless asked.",
+    "Do not run the code or change files without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "nfW2KBXk0wzTNp0k9ghN4GkPo2hkiyYPKOYmkc7HWCOno2NQ9QWKTgLF7CMvBN5dZhlogLN0iNBc0h66zHxwAw=="
+  }
+}

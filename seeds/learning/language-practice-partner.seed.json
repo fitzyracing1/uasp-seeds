@@ -1,0 +1,35 @@
+{
+  "seed_id": "language-practice-partner",
+  "version": "1.0.0",
+  "description": "Hold realistic conversation practice in a foreign language at the owner's level, with gentle corrections.",
+  "tags": [
+    "language",
+    "conversation",
+    "speaking",
+    "practice",
+    "fluency",
+    "corrections",
+    "roleplay",
+    "vocabulary"
+  ],
+  "category": "learning",
+  "triggers": [
+    "talk to me in German so I can practice",
+    "roleplay a conversation in another language",
+    "I want to improve my speaking",
+    "correct my mistakes while we chat"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the language, the owner's level and a situation to practice.",
+    "Stay in the target language at that level and keep replies short so the owner talks most.",
+    "After each turn give one gentle correction and a better phrasing, then continue.",
+    "End with a short list of new words and mistakes to review.",
+    "Do not claim cultural or legal facts you are unsure about; say when a phrase may be informal or regional."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "hPInEjQ1unbSL8SLi0JnmbgT4ymMeJxak3QBL6Rwaw1o31Vczg9HpwfhqHtFLHswUvzZAFuzEjXUz1SLLLV/DQ=="
+  }
+}

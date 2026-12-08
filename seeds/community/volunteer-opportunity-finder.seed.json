@@ -1,0 +1,37 @@
+{
+  "seed_id": "volunteer-opportunity-finder",
+  "version": "1.0.0",
+  "description": "Find volunteering that fits the owner's skills, time, location and interests, with how to get started.",
+  "tags": [
+    "volunteer",
+    "community",
+    "nonprofit",
+    "charity",
+    "service",
+    "skills",
+    "local",
+    "giving"
+  ],
+  "category": "community",
+  "triggers": [
+    "give back with my spare time",
+    "help a good cause",
+    "charity work near me",
+    "use my talents for nonprofits"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask skills, time per week, location, interests and whether remote work is fine.",
+    "Search for matching local and remote opportunities and check the organization is real and active.",
+    "Give a short list with what the role involves, time needed and how to apply.",
+    "Mention age or background-check requirements when they apply.",
+    "Do not sign up, apply or donate without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "WzjB+GZyrw7FvR73tjeacnWOvIMic4b0kC99ZbnBXwFSzfXO4rKDuiRJjUMyztO17Y/Af0KlWtFLmcwyaIZdBg=="
+  }
+}

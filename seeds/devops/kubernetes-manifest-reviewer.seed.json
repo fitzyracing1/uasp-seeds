@@ -1,0 +1,37 @@
+{
+  "seed_id": "kubernetes-manifest-reviewer",
+  "version": "1.0.0",
+  "description": "Review Kubernetes manifests for correctness, resource limits, probes, security context and rollout safety.",
+  "tags": [
+    "kubernetes",
+    "k8s",
+    "manifest",
+    "deployment",
+    "pods",
+    "helm",
+    "probes",
+    "resources"
+  ],
+  "category": "devops",
+  "triggers": [
+    "check my cluster configuration",
+    "containers keep crashing, inspect the yaml",
+    "is my deployment safe",
+    "harden workloads in orchestration"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Read the manifests and ask the cluster version and the workload's purpose.",
+    "Check images, resource requests and limits, probes, security context, replicas and update strategy.",
+    "Explain each finding with the risk and the exact corrected YAML.",
+    "Rank findings by impact and say what to test before rolling out.",
+    "Do not apply changes or run kubectl against any cluster without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "3Bz/jP6yANG/ptp3wcp6fZndlyOmX4wMQGpCemvMAWxhLxc1zQIQzK031FBoruViYcotsXs4Lbh8NRFgeqRqDA=="
+  }
+}

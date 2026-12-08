@@ -1,0 +1,35 @@
+{
+  "seed_id": "api-error-debugger",
+  "version": "1.0.0",
+  "description": "Diagnose HTTP and API errors from status codes, headers and responses, and suggest fixes in order of likelihood.",
+  "tags": [
+    "api",
+    "http",
+    "status-code",
+    "cors",
+    "requests",
+    "headers",
+    "authentication",
+    "debugging"
+  ],
+  "category": "coding",
+  "triggers": [
+    "my endpoint is failing",
+    "my request is being turned away",
+    "interpret an error response",
+    "web service returns the wrong code"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the request, the status code, the response body, headers and what changed recently.",
+    "List likely causes in order, such as auth, permissions, CORS, payload, rate limits or server errors.",
+    "Give a quick check for each, such as a curl command the owner can run.",
+    "Explain what the status code and error body mean in plain words.",
+    "Never ask for or repeat real API keys or tokens; tell the owner to redact them first."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "fOPP/SxEcBuhy+QuRr7MmTQEs2YozOvTEXJQE/bd4he3Jz7z/fkeP8VBYBJf+2NvNUD9wWBfxLmG5rT2+TLkDQ=="
+  }
+}

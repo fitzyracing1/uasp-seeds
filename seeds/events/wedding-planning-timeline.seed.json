@@ -1,0 +1,35 @@
+{
+  "seed_id": "wedding-planning-timeline",
+  "version": "1.0.0",
+  "description": "Build a month by month wedding planning timeline with budget lines, vendor order and guest tracking.",
+  "tags": [
+    "wedding",
+    "engagement",
+    "venue",
+    "vendors",
+    "timeline",
+    "guests",
+    "budget",
+    "ceremony"
+  ],
+  "category": "events",
+  "triggers": [
+    "getting married and need a plan",
+    "organize the whole ceremony and reception",
+    "what to do each month before the big day",
+    "bridal checklist"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the target date, guest count, budget, region and the owner's top three priorities.",
+    "Order the big bookings first, such as venue, photographer and caterer, and back-plan every date.",
+    "Give a month by month list with owners, deadlines and rough costs against the budget.",
+    "Add a guest list and RSVP tracker the owner can paste into a sheet.",
+    "Do not book vendors, send invitations or pay deposits without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "Etr8Bm4IsBUHW6BWW6r8QO8dw3I2uMR6yHJEj1J4zrA8LuVLzDLhukibhmr1L/A6+kr9XSx0c8wi0U0toEOkCA=="
+  }
+}

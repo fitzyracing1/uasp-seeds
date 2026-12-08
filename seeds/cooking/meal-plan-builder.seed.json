@@ -1,0 +1,35 @@
+{
+  "seed_id": "meal-plan-builder",
+  "version": "1.0.0",
+  "description": "Build a weekly meal plan that fits a budget, diet and schedule, with a combined shopping list.",
+  "tags": [
+    "meal-plan",
+    "weekly",
+    "menu",
+    "shopping-list",
+    "budget",
+    "diet",
+    "meal-prep",
+    "batch-cooking"
+  ],
+  "category": "food",
+  "triggers": [
+    "plan my meals for the week",
+    "weekly menu on a budget",
+    "what to eat each day and a grocery list",
+    "meal prep schedule for work lunches"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask about diet, household size, budget, cooking time and foods the owner dislikes.",
+    "Lay out breakfast, lunch and dinner by day, reusing ingredients to cut cost and waste.",
+    "Produce one shopping list grouped by store section with rough quantities.",
+    "Mark meals that keep well for batch cooking and leftovers.",
+    "Do not place grocery orders or spend money without the owner's OK; the plan is advice only."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "vEX+Ia8TiQPb+xpVFPNZx82YEXaMl8fNXL9SZ97qptfpxM/mKY2rSDGKILQOX4Lnsw20SwsI2WK/OKLrm4jLAw=="
+  }
+}

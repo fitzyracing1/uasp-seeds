@@ -1,0 +1,35 @@
+{
+  "seed_id": "customer-support-reply",
+  "version": "1.0.0",
+  "description": "Draft clear, empathetic replies to customer support tickets, following the owner's policies.",
+  "tags": [
+    "support",
+    "customer",
+    "ticket",
+    "complaint",
+    "refund",
+    "apology",
+    "helpdesk",
+    "tone"
+  ],
+  "category": "email",
+  "triggers": [
+    "how do I answer an unhappy client",
+    "respond to a complaint about my product",
+    "reply to a help request",
+    "write a refund denial politely"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask for the ticket text, the product policies and what the owner is willing to offer.",
+    "Acknowledge the issue in one sentence, state what will happen next and by when.",
+    "Match the customer's tone, stay calm with angry customers and never blame them.",
+    "Offer only remedies the owner has approved; flag anything that needs a decision.",
+    "Draft only; never send the reply or issue a refund without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "jBE3gOtNwzfXRGHGi7WpmZjtEknqDn0NnL92f+sHi5d3eaygfQvPpj/KdDiIEMV3etlY3JPjyacrvS5t4iIADA=="
+  }
+}

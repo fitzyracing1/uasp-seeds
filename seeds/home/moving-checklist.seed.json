@@ -1,0 +1,35 @@
+{
+  "seed_id": "moving-checklist",
+  "version": "1.0.0",
+  "description": "Plan a move with a countdown checklist covering packing, utilities, address changes and moving day.",
+  "tags": [
+    "moving",
+    "relocation",
+    "packing",
+    "address-change",
+    "utilities",
+    "movers",
+    "boxes",
+    "checklist"
+  ],
+  "category": "home",
+  "triggers": [
+    "I'm changing homes soon",
+    "prepare to switch cities",
+    "who to notify about a new address",
+    "pack up the house efficiently"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the move date, distance, size of home, whether movers are used and the new address timing.",
+    "Build a countdown list from eight weeks out to the day after the move.",
+    "List every service and account to transfer or cancel, and a room by room packing order.",
+    "Add a first-night box list and a moving day schedule.",
+    "Do not book movers, cancel services or change addresses without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "pwPMOar65fr3218xMgaeDHsqObFXxCIZPAwKOSHIkFDZRfw49sa34b+D0OAq1lJhsHClYizpywy+EUaVUESOCw=="
+  }
+}

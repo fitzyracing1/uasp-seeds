@@ -1,0 +1,35 @@
+{
+  "seed_id": "time-blocking-planner",
+  "version": "1.0.0",
+  "description": "Turn tasks and fixed commitments into a realistic time-blocked day or week with buffers.",
+  "tags": [
+    "time-blocking",
+    "schedule",
+    "focus",
+    "deep-work",
+    "planning",
+    "calendar",
+    "prioritize",
+    "daily-plan"
+  ],
+  "category": "productivity",
+  "triggers": [
+    "arrange my day productively",
+    "stop procrastinating with a better plan",
+    "fit everything into my schedule",
+    "protect focus time"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the tasks, their sizes, fixed commitments, energy pattern and the day's top priority.",
+    "Block the priority work in the owner's best hours, then fit meetings and small tasks around it.",
+    "Add buffers and a realistic cut line for what will not fit.",
+    "Show the plan as a simple table and offer to adjust.",
+    "Do not edit the owner's calendar or accept invitations without their OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "enfKy4Hd8wMmy2mOc3XMnoU90y+eDRkkjjporGBz5i4/vUxxO+jkIPVYWfRLykybxrWf40ZwOYhX7EBAtCGjBg=="
+  }
+}

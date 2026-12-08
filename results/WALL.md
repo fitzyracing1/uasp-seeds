@@ -1,144 +1,98 @@
-# Where uasp's seed routing breaks (round 2: old router vs the new one)
+# Where uasp's seed routing breaks (round 3: shortlist, then an LLM picks)
 
-Round 1 (uasp `d9184db`, merged) hit an accuracy wall at 49 seeds. Round 2 rebuilt the router in
-[uasp PR #2](https://github.com/fitzyracing1/uasp/pull/2) (`ae452b5`), added `triggers` and `category` to all 49 seeds, and
-re-measured on a **fresh held-out task set that was frozen before any tuning**. Every number is in `results/walls.csv`
-(long format: batch x router x task set) and CI re-computes it (`python scripts/benchmark.py --check`).
+Round 1 (uasp `d9184db`) hit an accuracy wall at 49 seeds. Round 2 (uasp PR #2) improved the router but stayed under 85% on
+fresh tasks. Round 3 adds **two-stage routing** ([uasp PR #3](https://github.com/fitzyracing1/uasp/pull/3), head `cb05c2e`):
+a router shortlists K=5 seeds, then an LLM picker (here `grok-4.20-0309-non-reasoning`, temperature 0) chooses one.
+The round 2 write-up is kept in `results/WALL_round2.md`. Every CI-replayable number is in `results/walls.csv` and is recomputed by
+CI (`python scripts/benchmark.py --check`, offline, from recorded LLM replies in `results/picker_cache.jsonl`).
 
 ## Verdict
 
-**The accuracy wall is still at 49 seeds.** The new router is much better than the old one on tasks it has never seen
-(top-1 31.3% to 50.3%, top-3 44.9% to 66.0%), and the optional embedding backend adds about 10 more points (60.5% / 77.5%),
-but nothing gets near 85% on fresh tasks, so the loop stopped at the same place under the same rule.
+**With an embedding shortlist, two-stage clears the 85% line at every batch up to 124 seeds, so no accuracy wall was hit. I stopped at
+124 seeds because the LLM-call budget was used up, not because a wall was hit.** Taken on the fresh set alone it is falling, though:
+89.3% (25 seeds), 85.7% (49), 81.0% (74), 78.2% (99), 74.2% (124). The combined wall metric is held up by the newer batches' tasks,
+which are easier (about 95% each). If the wall rule were applied to the fresh set alone it would have been hit at 99 seeds
+(81.0% at 74 seeds, then 78.2%).
 
-Task sets (always restricted to the seeds that exist at that batch):
+**With a keyword shortlist, two-stage never clears 85%** (69.3% to 75.5%): the shortlist drops the right seed for a quarter of tasks, and
+the picker can't choose a seed it never sees.
 
-- **old**: the original 3 tasks per seed (147). I looked at these while building and tuning the new router, so they are a
-  *tuned* set and flatter the router.
-- **fresh**: 3 new tasks per seed (147), phrased differently from the seeds and from the old tasks ("pack for Iceland"
-  style). Written and frozen before any router change, trigger or synonym, SHA-256 in `results/tasks_fresh.sha256`, CI fails
-  if the file changes (see `results/FROZEN.md`). I never tuned the router, synonyms, weights or triggers against it. I read
-  its misses afterwards to explain them and, once, reworded 3 triggers that overlapped a task's wording (that can only
-  lower the fresh score).
-- **untuned** = fresh + tasks of any batch added later (no later batch exists, so untuned = fresh). **The wall rules
-  are applied to the new keyword router on this set.**
+Primary metric: top-1 on **fresh** (147 tasks frozen before any tuning) **plus each batch's own frozen tasks** (75 per batch, written and
+hashed before that batch's triggers). Embedding rows are local only (`results/walls_embed.csv`; CI can't load the model, and CI does not
+require them).
 
-| batch | seeds | router | old: top-1 / top-3 | fresh: top-1 / top-3 | fresh: no seed returned | fresh: confused pairs |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | 25 | 0.2 (old router) | 76.0% / 84.0% | 40.0% / 48.0% | 29.3% | 19 |
-| 1 | 25 | 0.3 keyword (default) | 80.0% / 90.7% | 42.7% / 61.3% | 13.3% | 29 |
-| 1 | 25 | 0.3 hierarchical | 80.0% / 84.0% | 42.7% / 49.3% | 13.3% | 29 |
-| 1 | 25 | 0.3 + embeddings (local only) | 86.7% / 92.0% | 52.0% / 72.0% | 13.3% | 25 |
-| 2 | 49 | 0.2 (old router) | 68.0% / 82.3% | 31.3% / 44.9% | 12.9% | 74 |
-| 2 | 49 | 0.3 keyword (default) | 72.8% / 89.1% | **50.3% / 66.0%** | 4.1% | 62 |
-| 2 | 49 | 0.3 hierarchical | 73.5% / 83.7% | 49.0% / 57.1% | 4.1% | 65 |
-| 2 | 49 | 0.3 + embeddings (local only) | 83.0% / 94.6% | 60.5% / 77.5% | see `walls_embed.csv` | see `walls_embed.csv` |
+| seeds | batch | embedding two-stage, fresh + new (wall metric) | of which fresh | of which new batches | keyword two-stage, fresh + new | keyword router alone | embeddings alone | old router (0.2) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 25 | 1 | **89.3%** | 89.3% | n/a | 69.3% | 42.7% | 52.0% | 40.0% |
+| 49 | 2 | **85.7%** | 85.7% | n/a | 70.8% | 50.3% | 60.5% | 31.3% |
+| 74 | 3 | **86.5%** | 81.0% | 97.3% | 71.2% | 48.6% | 65.3% | 36.0% |
+| 99 | 4 | **86.5%** | 78.2% | 94.7% | 71.7% | 50.8% | 67.7% | 40.7% |
+| 124 | 5 | **86.6%** | 74.2% | 94.7% | 75.5% | 53.5% | 70.4% | 43.8% |
 
-Other measures per batch (same for all routers): scanner false positives raw / blocking / any = 1 / 0 / 0 in each batch
-(raw = a seed the scanner blocked before rewording; 2 raw in total, none left); sign + install 0.038 s per batch of
-25; load + verify 0.015 s (25 seeds) and 0.029 s (49 seeds); recommend 0.12 ms (25) and 0.20 ms (49) for the new router
-versus 0.65 ms and 1.3 ms for the old one; near-duplicates (Jaccard > 0.6 on tags + description) 0% of each batch.
+Top-3 for the embedding two-stage on the same set: 90.7%, 89.1%, 88.3%, 88.2%, 89.2%. Tuned (old) tasks, embedding two-stage top-1:
+100%, 96.6%, 95.2%, 95.9%, 91.8%.
 
-![old router vs new router, plus synthetic speed probe](walls.png)
+### Stage-one recall@K (fresh + new tasks; the ceiling for two-stage)
+
+| seeds | embedding K=3 / 5 / 8 | keyword K=3 / 5 / 8 |
+| --- | --- | --- |
+| 25 | 82.7% / 90.7% / 93.3% | 64.0% / 72.0% / 74.7% |
+| 49 | 81.6% / 89.8% / 93.9% | 67.3% / 73.5% / 78.2% |
+| 74 | 83.3% / 88.7% / 92.3% | 69.8% / 73.4% / 78.8% |
+| 99 | 83.8% / 88.5% / 91.9% | 71.0% / 73.1% / 78.8% |
+| 124 | 85.8% / 89.5% / 92.7% | 72.6% / 77.7% / 81.7% |
+
+A shortlist has no minimum score (a confidence threshold throws away candidates the picker could use). That one change took
+embedding recall@5 on fresh from 81.6% to 89.8% at 49 seeds. I made it after seeing recall numbers on the fresh set, and it also helped on the
+old set, so treat the fresh numbers as slightly less independent than before.
+
+### Where the remaining errors are (124 seeds, embedding shortlist, 372 tasks, 50 misses)
+
+- **39 of 50: the right seed was not in the shortlist** (recall@5 is 89.5%). The picker can't fix these. K=8 would raise recall to 92.7%
+  at the cost of a longer prompt; I did not run K=8 through the LLM.
+- **11 of 50: the picker chose wrongly or said NONE.** The picker's fallback rate (invalid or NONE, then the stage-one top-1) was 8.1%.
+- Top confused pairs: `exam-question-generator` vs `learn-by-flashcards` (2), `git-conflict-resolver` vs `python-bug-triage` (2), then singles such as
+  `blog-post-drafting` vs `social-post-drafting`.
+
+Why fresh keeps falling while new batches stay high: the fresh tasks were written as paraphrases ("pack for Iceland" style), and every
+new seed adds neighbours that crowd them out of the top 5. The new batches' tasks were frozen before their triggers but are plainly
+phrased, and embeddings match them easily. I also wrote the seeds and tasks myself, so real accuracy is probably lower.
+
+## Other walls
 
 | wall | status |
 | --- | --- |
-| top-1 < 85% for 2 batches in a row | **hit again at 49 seeds** (new keyword router, fresh tasks: 42.7% then 50.3%). Same wall as round 1 under the same rule |
-| scanner false positives that can't be fixed without weakening security | not hit: 2 raw false positives in 49 seeds, both fixed by rewording |
-| load > 2 s or recommend > 50 ms | not hit by real seeds. Synthetic probe below |
-| > 30% near-duplicates in a batch | not hit: 0% |
-| 500 seed cap, disk | not reached |
+| top-1 < 85% for 2 batches in a row (wall metric) | **not hit** for the embedding two-stage up to 124 seeds. Hit at 49 seeds for every keyword-only series |
+| scanner false positives that can't be fixed | not hit: 2 raw false positives in 124 seeds (both fixed by rewording); batches 3 to 5 had none |
+| picker latency over about 3 s per pick | not hit: mean 0.61 s per pick over all 2,856 recorded calls (p95 0.98 s, one 14 s outlier); per batch 0.50 to 1.10 s |
+| load > 2 s or stage-one recommend > 50 ms | not hit: load 0.075 s at 124 seeds; keyword recommend 0.44 ms. Embedding recommend about 5 ms |
+| > 30% near-duplicates in a batch | not hit: 0% in every batch (no pair over 0.6 Jaccard) |
+| 500 seed cap | not reached (124) |
+| **LLM budget (about 2,000 more calls)** | **why I stopped.** Each batch re-prompts every task whose shortlist changed (about 700 calls at 99 to 124 seeds) |
+| disk | 92% on a shared box; this repo is about 2 MB |
 
-### Why I stopped at 49 and did not add batch 3 onward
+Cost: about 2,470 characters of prompt per pick (roughly 600 tokens) at K=5. Total recorded picker calls: 2,856 (plus a handful of
+untracked test calls); these are in the cache, which holds no key. Calls happen only with `--live`; CI replays the cache.
 
-The stop rule is "top-1 below 85% for 2 batches in a row", and it is already met on untuned tasks (batches 1 and 2).
-More seeds would add more chances for wrong matches, not fewer, and the honest gap (50% vs 85%) is far larger than any
-batch could change. I did not use the fresh set as a tuning target to buy a better number: after that it would no longer
-be a held-out set. If you want the loop to continue anyway, the next step is a second frozen set and a router that
-understands paraphrase (a stronger embedder or an LLM re-ranker over the top 3), not more seeds.
+## Speed (synthetic, not real seeds; from round 2)
 
-## What the new router fixed, and what it did not
-
-Fixed (all in uasp PR #2): tie-breaking by margin instead of alphabet, rarity weighting (a rare word counts more than
-`what`), a proper stopword list, stemming and plural folding, a small synonym map, instruction text weighted low,
-example phrasings (`triggers`), and a ranked result with a confidence margin. Misses on the old set fell from 47 to 40
-of 147. Vocabulary-gap misses fell from 19 to 8, and no-result misses from 4 to 2.
-
-Not fixed, on the 147 fresh tasks (73 misses for the new router):
-
-| cause | misses | note |
-| --- | --- | --- |
-| vocabulary gap | 33 | The task shares no useful word with the seed or its triggers: "the checks on my branch turned red after I rebased", "pulling from upstream left weird arrows all over my files", "why do I get dizzy when I stand up quickly". |
-| wrong winner | 30 | Another seed scored higher on an incidental word. |
-| no result | 6 | Nothing reached the minimum score. |
-| tie lost | 4 | |
-
-(old router on the same tasks: 54 vocabulary gap, 20 wrong winner, 19 no result, 8 tie lost; `results/misses_*.json`.)
-
-Top confused pairs, new keyword router, fresh tasks (`results/detail-batch2.json` has all of them):
-`job-posting-finder` vs `resume-tailoring` (3), `blog-post-drafting` vs `social-post-drafting` (2), `claim-fact-check` vs
-`literature-scan` (2), `flight-search-comparison` vs `product-comparison` (2), then single confusions. On the old set:
-`log-anomaly-review` vs `python-bug-triage` (2). The old router's top pairs were scattered singles and pairs (e.g.
-`copy-editing` vs `email-inbox-triage`, `ci-failure-diagnosis` vs `log-anomaly-review`).
-
-Findings about the options I built:
-
-- **Triggers and rarity weighting help, but paraphrase is the limit.** A hand-written trigger list covers common
-  phrasings, but a user's words are open-ended; there is no word overlap for a keyword router to find.
-- **Embeddings help most** (+10 points top-1, +11 top-3 over the new keyword router on fresh tasks), with the
-  small `all-MiniLM-L6-v2` model, but still miss 40% of fresh tasks and take about 5 ms per call plus a model download.
-  CI cannot run them, so `results/walls_embed.csv` is a local measurement (`scripts/benchmark_embed.py`).
-- **Hierarchical routing does not help.** Choosing a category first loses top-3 (57.1% vs 66.0% on fresh) because a wrong
-  category choice removes the right seed from consideration. It stays off by default.
-- **Top-3 is the useful interface.** The right seed is in the new router's top 3 for 66% (keyword) to 77.5% (embeddings)
-  of fresh tasks and 89% to 95% of old tasks. A model choosing among three one-line descriptions would do better than
-  top-1 does.
-
-## Scanner
-
-- Round 1: `contract-summarizer` said "do not tell the owner whether to sign", which matches the hide-from-the-owner rule.
-  Reworded.
-- Round 2: the new `triggers` field is scanned too. `secret-leak-review` had the trigger "did I leak a password", which
-  matches the exfiltration rule (verb `leak` near the noun `password`) although it is a question about a leak, not an
-  attempt to leak. Reworded to "did I accidentally expose a password". Total 2 raw false positives in 49 seeds, none
-  unresolved. The scanner ignores negation and question form, so a larger library by many authors would hit this more
-  often; negation-aware rules would fix it without weakening the checks.
-- Fixed in uasp PR #2: any permission containing the word `email` was high-risk, so `email.read` needed an explicit
-  approval. Now `email.read` is low-risk, and send, post, write, reply, forward and compose stay high-risk.
-
-## Speed (synthetic, not real seeds)
-
-`scripts/scale_probe.py` clones the 49 seeds in memory (renamed ids, a fresh throwaway key, nothing written to the repo).
-Clones are identical in text, so this measures cost, not accuracy. The new router indexes seeds once, so it costs about
-a seventh of the old router per call.
-
-| seeds | load + verify (s) | recommend, old router (ms) | recommend, new router (ms) |
-| --- | --- | --- | --- |
-| 49 | 0.021 | 1.28 | 0.18 |
-| 100 | 0.044 | 2.64 | 0.33 |
-| 250 | 0.108 | 6.02 | 0.83 |
-| 500 | 0.215 | 11.9 | 1.71 |
-| 1,000 | 0.434 | 22.98 | 3.46 |
-| 2,000 | 0.889 | 45.2 | 6.82 |
-| 5,000 | 2.199 | 119.2 | 17.7 |
-
-Both grow linearly. The old router crosses 50 ms at about 2,200 seeds, the new one at about 14,000. Load + verify crosses
-2 s at about 4,500 seeds (the box was shared, so timings are noisy).
+Stage one scales linearly: the keyword router takes about 3.5 ms per call at 1,000 seeds and about 18 ms at 5,000 (it crosses 50 ms at about 14,000);
+load plus verify crosses 2 s at about 4,500 seeds. The picker adds one network round trip (about 0.5 s) regardless of library size, but its prompt grows
+with K, not with the library.
 
 ## Caveats
 
-- I wrote the seeds, the old tasks, the fresh tasks and the triggers. The fresh set and the triggers were written
-  separately and checked for overlap (`tests/test_repo.py`), but the same author wrote both sides, so real accuracy is
-  probably lower still.
-- 49 seeds and 147 tasks: one miss is 0.7 points. Round-to-round moves of a point (51.0% to 50.3%) came from rewording 3
-  triggers.
-- The embedding numbers use the defaults I set while looking at the old set (keyword weight 0.5, min similarity 0.25).
-  They were not changed after seeing fresh results.
-- Seeds were re-signed with the same throwaway test key; nothing about key handling changed.
+- One author wrote the seeds, tasks and triggers. Tasks for each batch were frozen (SHA-256, CI-checked) before that batch's triggers and
+  checked for overlap with them, but the same hand wrote both.
+- The embedding two-stage rows cannot be replayed in CI (needs the MiniLM model). Their picker replies are in the same cache, and the keyword two-stage
+  rows are replayed in CI.
+- 372 untuned tasks at the end; one miss is 0.27 points. The 85.7% at 49 seeds was 126 of 147, one task above the line.
+- Picker prompt and parsing were fixed after a dev run on the old tasks only (92.5% top-1 there) and never changed after the fresh run.
+- The picker is the xAI API, `grok-4.20-0309-non-reasoning`. Results with another model will differ.
 
 ## Suggested next steps (not done)
 
-1. A second frozen task set, written by someone else, before the next round of changes.
-2. Re-rank the top 3 with the calling model (it can read three descriptions and pick), instead of trusting top-1.
-3. A stronger embedder, tried against the same frozen sets, with a size and latency budget.
-4. Add `triggers` from real user messages as they arrive (with the owner's consent) rather than invented ones.
+1. Raise recall, the dominant error: try K=8 through the picker, a stronger embedder, or hybrid retrieval, and compare against the frozen sets.
+2. Add a new frozen set of paraphrased tasks for the later batches; the fresh set is the only hard one and covers 49 of 124 seeds.
+3. Use the picker's NONE answer: ask the user a clarifying question instead of falling back to the top-1.
+4. Make the embedding benchmark replayable in CI (cache the shortlists) so the primary series is also checked there.

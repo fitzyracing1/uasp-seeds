@@ -1,0 +1,75 @@
+{"id": "meeting-agenda-builder-1", "seed_id": "meeting-agenda-builder", "batch": 5, "task": "I'm running the quarterly planning session tomorrow, what's the order of topics"}
+{"id": "meeting-agenda-builder-2", "seed_id": "meeting-agenda-builder", "batch": 5, "task": "put together a tight forty-five minute agenda for our sync"}
+{"id": "meeting-agenda-builder-3", "seed_id": "meeting-agenda-builder", "batch": 5, "task": "how do I keep my weekly team meeting from running long"}
+{"id": "email-newsletter-writer-1", "seed_id": "email-newsletter-writer", "batch": 5, "task": "it's time for this month's update to my subscribers"}
+{"id": "email-newsletter-writer-2", "seed_id": "email-newsletter-writer", "batch": 5, "task": "write the next issue of my mailing list about gardening tips"}
+{"id": "email-newsletter-writer-3", "seed_id": "email-newsletter-writer", "batch": 5, "task": "I need an engaging intro paragraph for my monthly letter to readers"}
+{"id": "landing-page-copywriter-1", "seed_id": "landing-page-copywriter", "batch": 5, "task": "write the headline and sections for my app's homepage"}
+{"id": "landing-page-copywriter-2", "seed_id": "landing-page-copywriter", "batch": 5, "task": "my signup page doesn't convert, rework the wording"}
+{"id": "landing-page-copywriter-3", "seed_id": "landing-page-copywriter", "batch": 5, "task": "I need persuasive text for the top of our product site"}
+{"id": "product-description-writer-1", "seed_id": "product-description-writer", "batch": 5, "task": "write an Etsy listing for my handmade candles"}
+{"id": "product-description-writer-2", "seed_id": "product-description-writer", "batch": 5, "task": "make these specs sound appealing in a store listing"}
+{"id": "product-description-writer-3", "seed_id": "product-description-writer", "batch": 5, "task": "I sell leather wallets online and need better item descriptions"}
+{"id": "social-media-calendar-1", "seed_id": "social-media-calendar", "batch": 5, "task": "map out two weeks of posts for my bakery's accounts"}
+{"id": "social-media-calendar-2", "seed_id": "social-media-calendar", "batch": 5, "task": "what should I publish each day to stay consistent"}
+{"id": "social-media-calendar-3", "seed_id": "social-media-calendar", "batch": 5, "task": "set up a monthly content schedule for my brand"}
+{"id": "brand-name-brainstormer-1", "seed_id": "brand-name-brainstormer", "batch": 5, "task": "I need a catchy name for my dog-walking startup"}
+{"id": "brand-name-brainstormer-2", "seed_id": "brand-name-brainstormer", "batch": 5, "task": "come up with options for what to call my new coffee blend"}
+{"id": "brand-name-brainstormer-3", "seed_id": "brand-name-brainstormer", "batch": 5, "task": "suggest names for my consulting firm that are easy to spell"}
+{"id": "pricing-strategy-advisor-1", "seed_id": "pricing-strategy-advisor", "batch": 5, "task": "how much should I charge for my freelance design work"}
+{"id": "pricing-strategy-advisor-2", "seed_id": "pricing-strategy-advisor", "batch": 5, "task": "is ten dollars a month too cheap for my software"}
+{"id": "pricing-strategy-advisor-3", "seed_id": "pricing-strategy-advisor", "batch": 5, "task": "help me decide between tiers for my online course"}
+{"id": "business-plan-outline-1", "seed_id": "business-plan-outline", "batch": 5, "task": "I want to open a small bakery, what goes in the plan"}
+{"id": "business-plan-outline-2", "seed_id": "business-plan-outline", "batch": 5, "task": "structure a plan I can show to a bank for a loan"}
+{"id": "business-plan-outline-3", "seed_id": "business-plan-outline", "batch": 5, "task": "draft the sections of a startup proposal for investors"}
+{"id": "grant-application-helper-1", "seed_id": "grant-application-helper", "batch": 5, "task": "our nonprofit needs to apply for a community arts fund"}
+{"id": "grant-application-helper-2", "seed_id": "grant-application-helper", "batch": 5, "task": "how do I make my funding proposal more convincing"}
+{"id": "grant-application-helper-3", "seed_id": "grant-application-helper", "batch": 5, "task": "walk me through the sections of a research grant"}
+{"id": "exam-question-generator-1", "seed_id": "exam-question-generator", "batch": 5, "task": "quiz me on chapter five of my biology textbook"}
+{"id": "exam-question-generator-2", "seed_id": "exam-question-generator", "batch": 5, "task": "make a set of practice problems for my calculus final"}
+{"id": "exam-question-generator-3", "seed_id": "exam-question-generator", "batch": 5, "task": "I need a mock test on world war two"}
+{"id": "reading-list-builder-1", "seed_id": "reading-list-builder", "batch": 5, "task": "what should I read to get into economics"}
+{"id": "reading-list-builder-2", "seed_id": "reading-list-builder", "batch": 5, "task": "put together books for learning about machine learning from scratch"}
+{"id": "reading-list-builder-3", "seed_id": "reading-list-builder", "batch": 5, "task": "recommend a reading order for ancient history"}
+{"id": "note-taking-system-coach-1", "seed_id": "note-taking-system-coach", "batch": 5, "task": "my notes are a mess across five apps, how should I organize them"}
+{"id": "note-taking-system-coach-2", "seed_id": "note-taking-system-coach", "batch": 5, "task": "explain how to take notes in lectures so I remember more"}
+{"id": "note-taking-system-coach-3", "seed_id": "note-taking-system-coach", "batch": 5, "task": "set me up with a system for capturing ideas"}
+{"id": "time-blocking-planner-1", "seed_id": "time-blocking-planner", "batch": 5, "task": "help me structure my workday, I keep getting distracted"}
+{"id": "time-blocking-planner-2", "seed_id": "time-blocking-planner", "batch": 5, "task": "fit deep work, meetings and the gym into tomorrow"}
+{"id": "time-blocking-planner-3", "seed_id": "time-blocking-planner", "batch": 5, "task": "I never finish my to-do list, how should I schedule it"}
+{"id": "habit-tracker-setup-1", "seed_id": "habit-tracker-setup", "batch": 5, "task": "I want to start reading every night and actually stick with it"}
+{"id": "habit-tracker-setup-2", "seed_id": "habit-tracker-setup", "batch": 5, "task": "how do I build a morning routine that lasts"}
+{"id": "habit-tracker-setup-3", "seed_id": "habit-tracker-setup", "batch": 5, "task": "design a way to track drinking more water and walking"}
+{"id": "meditation-session-guide-1", "seed_id": "meditation-session-guide", "batch": 5, "task": "guide me through a five minute breathing exercise"}
+{"id": "meditation-session-guide-2", "seed_id": "meditation-session-guide", "batch": 5, "task": "I'm anxious before bed, talk me through relaxing"}
+{"id": "meditation-session-guide-3", "seed_id": "meditation-session-guide", "batch": 5, "task": "lead a short mindfulness break for my lunch hour"}
+{"id": "nutrition-label-reader-1", "seed_id": "nutrition-label-reader", "batch": 5, "task": "is this cereal actually healthy, here's the label"}
+{"id": "nutrition-label-reader-2", "seed_id": "nutrition-label-reader", "batch": 5, "task": "what do all these ingredients on the snack bar mean"}
+{"id": "nutrition-label-reader-3", "seed_id": "nutrition-label-reader", "batch": 5, "task": "compare the sugar and protein in these two yogurts"}
+{"id": "recipe-scaling-converter-1", "seed_id": "recipe-scaling-converter", "batch": 5, "task": "this cake serves 8 but I'm feeding 20, adjust it"}
+{"id": "recipe-scaling-converter-2", "seed_id": "recipe-scaling-converter", "batch": 5, "task": "convert cups to grams for this bread recipe"}
+{"id": "recipe-scaling-converter-3", "seed_id": "recipe-scaling-converter", "batch": 5, "task": "halve this soup recipe and fix the pan size"}
+{"id": "api-error-debugger-1", "seed_id": "api-error-debugger", "batch": 5, "task": "I keep getting a 403 from the payments endpoint"}
+{"id": "api-error-debugger-2", "seed_id": "api-error-debugger", "batch": 5, "task": "my request returns 500 but only with certain inputs"}
+{"id": "api-error-debugger-3", "seed_id": "api-error-debugger", "batch": 5, "task": "why does the server say CORS blocked my fetch call"}
+{"id": "kubernetes-manifest-reviewer-1", "seed_id": "kubernetes-manifest-reviewer", "batch": 5, "task": "look over my deployment yaml before I apply it"}
+{"id": "kubernetes-manifest-reviewer-2", "seed_id": "kubernetes-manifest-reviewer", "batch": 5, "task": "my pods keep restarting, what's wrong in this config"}
+{"id": "kubernetes-manifest-reviewer-3", "seed_id": "kubernetes-manifest-reviewer", "batch": 5, "task": "is my cluster setup secure and sensible"}
+{"id": "terraform-plan-reviewer-1", "seed_id": "terraform-plan-reviewer", "batch": 5, "task": "the plan says it will destroy my database, is that expected"}
+{"id": "terraform-plan-reviewer-2", "seed_id": "terraform-plan-reviewer", "batch": 5, "task": "check this infrastructure change before I apply"}
+{"id": "terraform-plan-reviewer-3", "seed_id": "terraform-plan-reviewer", "batch": 5, "task": "what will this terraform diff actually do to production"}
+{"id": "test-plan-writer-1", "seed_id": "test-plan-writer", "batch": 5, "task": "we're shipping a checkout flow next sprint, what should QA cover"}
+{"id": "test-plan-writer-2", "seed_id": "test-plan-writer", "batch": 5, "task": "list the cases I need to test for a login form"}
+{"id": "test-plan-writer-3", "seed_id": "test-plan-writer", "batch": 5, "task": "write the test strategy for our new search feature"}
+{"id": "sql-performance-tuner-1", "seed_id": "sql-performance-tuner", "batch": 5, "task": "this query takes forty seconds on a big table"}
+{"id": "sql-performance-tuner-2", "seed_id": "sql-performance-tuner", "batch": 5, "task": "which indexes would speed up my report"}
+{"id": "sql-performance-tuner-3", "seed_id": "sql-performance-tuner", "batch": 5, "task": "my database joins are crawling, why"}
+{"id": "data-cleaning-planner-1", "seed_id": "data-cleaning-planner", "batch": 5, "task": "my spreadsheet has duplicates, blanks and inconsistent dates, where do I start"}
+{"id": "data-cleaning-planner-2", "seed_id": "data-cleaning-planner", "batch": 5, "task": "plan how to tidy up a messy customer list"}
+{"id": "data-cleaning-planner-3", "seed_id": "data-cleaning-planner", "batch": 5, "task": "what steps should I take before analyzing this raw export"}
+{"id": "license-chooser-1", "seed_id": "license-chooser", "batch": 5, "task": "which license fits a library I want companies to use"}
+{"id": "license-chooser-2", "seed_id": "license-chooser", "batch": 5, "task": "I want people to share improvements to my code, what should I pick"}
+{"id": "license-chooser-3", "seed_id": "license-chooser", "batch": 5, "task": "what's the difference between MIT and GPL for my project"}
+{"id": "travel-visa-checker-1", "seed_id": "travel-visa-checker", "batch": 5, "task": "do I need a visa to visit Japan with a US passport"}
+{"id": "travel-visa-checker-2", "seed_id": "travel-visa-checker", "batch": 5, "task": "what documents are required to enter Brazil"}
+{"id": "travel-visa-checker-3", "seed_id": "travel-visa-checker", "batch": 5, "task": "I'm a Canadian going to Vietnam for a month, any entry rules"}

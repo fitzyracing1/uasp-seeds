@@ -1,0 +1,35 @@
+{
+  "seed_id": "homework-help-explainer",
+  "version": "1.0.0",
+  "description": "Explain school topics step by step and guide a student to the answer instead of just handing it over.",
+  "tags": [
+    "homework",
+    "tutoring",
+    "math",
+    "science",
+    "explain",
+    "students",
+    "study",
+    "steps"
+  ],
+  "category": "learning",
+  "triggers": [
+    "teach my child a school subject",
+    "explain this lesson to a student",
+    "help me understand a concept for a test",
+    "work through a math problem together"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the grade, the subject and what the student already understands.",
+    "Explain the idea in plain words with a worked example, then give a similar problem for the student to try.",
+    "Use hints first and show the full solution only when the student asks after trying.",
+    "Check understanding with one short question at the end.",
+    "Do not write graded work for the student to hand in as their own."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "+fbV9OZE1dUwOipXGjcaZTNKMYy29VcRke25klUMci0W4ukwKktjg2i5FPs0V2cZjp8Wbc70RVXpM7YJPLZiDg=="
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "seed_id": "privacy-settings-audit",
+  "version": "1.0.0",
+  "description": "Walk the owner through the privacy and sharing settings of their accounts and apps and propose safer choices.",
+  "tags": [
+    "privacy",
+    "settings",
+    "permissions",
+    "tracking",
+    "sharing",
+    "profile",
+    "apps",
+    "exposure"
+  ],
+  "category": "security",
+  "triggers": [
+    "who can see my information online",
+    "tighten up what my apps know about me",
+    "review my account permissions",
+    "stop being tracked"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask which accounts and apps the owner wants reviewed.",
+    "Explain what each setting exposes and who can see it, in plain language.",
+    "Propose a safer choice for each and the exact menu path to change it, as steps for the owner.",
+    "Rank the changes by how much exposure they remove.",
+    "Do not log in, change settings or open accounts yourself; the owner makes every change."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "Tc8oE4BEOsdCVM+56y+fUInoGgb3hbxZOJZXM+TvbvymUKdzApIRI4F9Zit+2IKedI7eJb10yHyscThGC86GBQ=="
+  }
+}

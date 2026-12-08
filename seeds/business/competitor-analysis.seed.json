@@ -1,0 +1,37 @@
+{
+  "seed_id": "competitor-analysis",
+  "version": "1.0.0",
+  "description": "Compare a business or product with its competitors on offer, pricing, positioning and gaps.",
+  "tags": [
+    "competitors",
+    "market",
+    "pricing",
+    "positioning",
+    "swot",
+    "benchmark",
+    "rivals",
+    "differentiation"
+  ],
+  "category": "business",
+  "triggers": [
+    "who am I up against",
+    "how do we compare with similar companies",
+    "find our market gap",
+    "research other players in my space"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask the business, the customers it serves and which competitors the owner already knows.",
+    "Find the main competitors and compare offer, price, audience and strengths from public sources.",
+    "Build a table and a short list of gaps the owner could fill.",
+    "Cite where each fact came from and mark anything uncertain.",
+    "Do not contact competitors or use non-public information."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "N1i2hqw8nl6OxhPREUrjYbsFUD6ap41X+3qDanshpP7CEiaUImNuVQOvjHxptkSTsyn1ebf17SO5LypCT5rXAg=="
+  }
+}

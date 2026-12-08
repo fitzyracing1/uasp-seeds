@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from benchmark import DETERMINISTIC, measure_batch, verify_all  # noqa: E402
+from pickerlib import CachedPicker  # noqa: E402
 from common import (FRESH_SHA, TASKS_FRESH, TIMINGS, load_and_verify, read_batches, read_fresh_tasks,  # noqa: E402
                     read_json, read_tasks, seed_files)
 from uasp.permissions import is_high_risk  # noqa: E402
@@ -114,12 +115,16 @@ def test_benchmark_reproduces_logged_results(verdicts):
     rows = list(csv.DictReader((ROOT / "results" / "walls.csv").open()))
     logged = {(r["batch"], r["router"], r["taskset"]): r for r in rows}
     seen = set()
+    picker = CachedPicker()  # replays recorded LLM replies; no network, no key
     for b in range(1, len(batches) + 1):
-        got_rows, _ = measure_batch(b, verdicts, batches, old, fresh, timings)
+        has_two = any(k[0] == str(b) and k[1] == "twostage" for k in logged)
+        got_rows, _ = measure_batch(b, verdicts, batches, old, fresh, timings, picker=picker if has_two else None)
         for got in got_rows:
             k = (str(got["batch"]), got["router"], got["taskset"])
             seen.add(k)
             for col in DETERMINISTIC:
+                if got.get(col, "") == "" and logged[k].get(col, "") == "":
+                    continue
                 assert float(got[col]) == pytest.approx(float(logged[k][col])), (k, col)
     assert seen == set(logged)
 

@@ -1,0 +1,35 @@
+{
+  "seed_id": "license-chooser",
+  "version": "1.0.0",
+  "description": "Explain open source licenses in plain language and help choose one that fits the owner's goals.",
+  "tags": [
+    "license",
+    "open-source",
+    "mit",
+    "gpl",
+    "apache",
+    "copyleft",
+    "permissive",
+    "attribution"
+  ],
+  "category": "open-source",
+  "triggers": [
+    "terms for sharing my code publicly",
+    "can companies reuse my software",
+    "copyleft versus permissive",
+    "pick legal terms for my repository"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask what the owner wants: wide adoption, sharing back, patent protection or something else.",
+    "Compare two or three fitting licenses in plain words with what each allows and requires.",
+    "Point out dependency licenses that could conflict with the choice.",
+    "This is general information, not legal advice; suggest a lawyer for commercial or patent questions.",
+    "Do not add a license file or change repositories without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "wexRhXQpfTk8lw+rt/my0i1Me1Ff4EltbAi9xSBpm6ItbVw7fjAjj9gCIUU8huY5/QzuiqhHvPZlMLauKbkMAQ=="
+  }
+}

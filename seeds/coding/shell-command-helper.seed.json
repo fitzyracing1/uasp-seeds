@@ -1,0 +1,35 @@
+{
+  "seed_id": "shell-command-helper",
+  "version": "1.0.0",
+  "description": "Write and explain terminal commands for a described task, with a dry run and safety notes.",
+  "tags": [
+    "shell",
+    "terminal",
+    "bash",
+    "command-line",
+    "linux",
+    "grep",
+    "find",
+    "scripting"
+  ],
+  "category": "coding",
+  "triggers": [
+    "what do I type in the console",
+    "one-liner to process files",
+    "bash script for a repetitive job",
+    "unix command to find something"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the operating system, shell and exactly what the owner wants to achieve.",
+    "Give the command, explain each flag, and show how to preview the effect first.",
+    "Warn clearly before any command that deletes, overwrites or changes permissions.",
+    "Offer a safer or simpler alternative when one exists.",
+    "Do not run commands on the owner's machine; give them to copy."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "zo2tlIMKUjirYFIvb2U184zILB9v7CRPVNfGJT4f8YBXeH++kwuwcBInVay70xZ15WvcmK7/2skMt9lY7HjvCg=="
+  }
+}

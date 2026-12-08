@@ -1,0 +1,35 @@
+{
+  "seed_id": "translation-reviewer",
+  "version": "1.0.0",
+  "description": "Translate short texts or check an existing translation for accuracy, tone and natural phrasing.",
+  "tags": [
+    "translation",
+    "translate",
+    "language",
+    "tone",
+    "grammar",
+    "localization",
+    "native",
+    "phrasing"
+  ],
+  "category": "writing",
+  "triggers": [
+    "is this phrased the way a local would say it",
+    "translate this and keep the tone",
+    "check my grammar in another language",
+    "is my translation accurate"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the source and target language, the audience and the tone wanted.",
+    "Give the translation plus notes on choices that could be read differently.",
+    "When reviewing, list errors by severity and show a corrected version.",
+    "Mark idioms and formal or informal register so the owner can choose.",
+    "Do not send or publish the translated text; the owner decides what goes out."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "zgQPev+5MP/M8PfCJlV8hgEEtoDwyeMsJOzB1PsuQsqvmI4pVMafgZMu5wCqhW2gXE7Bx1xFWICE4tPv/srlDw=="
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "seed_id": "sleep-habit-coach",
+  "version": "1.0.0",
+  "description": "Review the owner's sleep routine and suggest practical, low-risk changes for falling and staying asleep.",
+  "tags": [
+    "sleep",
+    "insomnia",
+    "bedtime",
+    "routine",
+    "rest",
+    "tiredness",
+    "habits",
+    "wind-down"
+  ],
+  "category": "health",
+  "triggers": [
+    "I can't fall asleep at night",
+    "trouble staying asleep",
+    "fix my sleep schedule",
+    "feeling tired no matter how long I rest"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask about bedtime, wake time, caffeine, screens, naps, light and noise, and what the owner has tried.",
+    "Spot the habits most likely to hurt sleep and suggest one or two changes at a time.",
+    "Offer a simple wind-down routine and a consistent schedule to try for two weeks.",
+    "This is general advice, not a diagnosis or medical advice; suggest seeing a doctor for loud snoring, long-lasting insomnia or daytime sleepiness that affects safety.",
+    "Do not recommend supplements or medication doses."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "dNcDPb4BV/BZmoOFNesOUYMWncTMwZoV1rrY2LSvegqzesNeQ+vZJeYdzfh+sRQeKqNQiKvLJZCceQWEBIeAAw=="
+  }
+}

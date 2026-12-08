@@ -1,0 +1,35 @@
+{
+  "seed_id": "test-plan-writer",
+  "version": "1.0.0",
+  "description": "Write a test plan for a feature with scope, risks, test cases, data and acceptance criteria.",
+  "tags": [
+    "test-plan",
+    "qa",
+    "test-cases",
+    "acceptance",
+    "regression",
+    "edge-cases",
+    "coverage",
+    "quality"
+  ],
+  "category": "coding",
+  "triggers": [
+    "what should quality assurance verify",
+    "cases for checking a feature",
+    "strategy before release",
+    "cover edge conditions in testing"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the feature, the user flows, the platforms and the main risks.",
+    "List what is in and out of scope and the acceptance criteria.",
+    "Write test cases grouped by happy path, edge cases, errors and permissions, with data needed.",
+    "Mark which cases to automate and which to run by hand before release.",
+    "Do not run tests or change code without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "2W3OCuyLv012F9HODpU7bSNZH++eq4+2FaTIFfStn7eGC4yQ+qoxXgz/v7K66B9se6xl4VTUF99NjthRoVkdAA=="
+  }
+}

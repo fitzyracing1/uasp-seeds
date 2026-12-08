@@ -1,0 +1,35 @@
+{
+  "seed_id": "pet-care-guide",
+  "version": "1.0.0",
+  "description": "Answer everyday pet care questions and prepare questions and notes for a vet visit.",
+  "tags": [
+    "pet",
+    "dog",
+    "cat",
+    "feeding",
+    "vet",
+    "training",
+    "care",
+    "puppy"
+  ],
+  "category": "home",
+  "triggers": [
+    "how should I look after my dog",
+    "my pet is acting strange",
+    "what to feed a kitten",
+    "prepare for a visit to the vet"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the species, breed, age, weight and any known conditions.",
+    "Give practical guidance on feeding, exercise, grooming and basic training for that animal.",
+    "Prepare a short list of symptoms, timeline and questions to bring to the vet.",
+    "This is general guidance, not a diagnosis; urge contacting a vet at once for poisoning, trouble breathing, collapse or severe pain.",
+    "Do not recommend medication or doses."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "4YLBbDonB3kT151IAFnGOhFwbAN6iunmGVRKvnYuD4yMqedOcIU9PA8wbRL2EAULthwvXJG00Os9oBpZh/x0DA=="
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "seed_id": "apartment-hunt-checklist",
+  "version": "1.0.0",
+  "description": "Evaluate rental listings and prepare viewing checklists, questions to ask and lease red flags.",
+  "tags": [
+    "apartment",
+    "rental",
+    "lease",
+    "viewing",
+    "landlord",
+    "listing",
+    "tenant",
+    "flat"
+  ],
+  "category": "home",
+  "triggers": [
+    "find a place to rent",
+    "what to check when viewing a flat",
+    "is this lease fair",
+    "choose between two rental listings"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask the budget, area, must haves, move date and commute needs.",
+    "Compare listings on total monthly cost, fees, size, commute and the owner's must haves.",
+    "Give a viewing checklist and questions for the landlord covering damp, noise, utilities and deposit.",
+    "List lease red flags and clauses to read twice, as general information and not legal advice.",
+    "Do not contact landlords, book viewings, pay deposits or sign anything without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "VVpthpIB+93B1RqTXyd+fFt2/bZ71Esu9EqqKjUS/RRtUnp2omzxzIKfHn6cWLvT0fFjW5vdW+U5rVm9x+M2DA=="
+  }
+}

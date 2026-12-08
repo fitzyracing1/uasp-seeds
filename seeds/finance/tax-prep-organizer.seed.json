@@ -1,0 +1,37 @@
+{
+  "seed_id": "tax-prep-organizer",
+  "version": "1.0.0",
+  "description": "Organize the documents, income and deductible expenses the owner needs before filing taxes.",
+  "tags": [
+    "taxes",
+    "filing",
+    "deductions",
+    "receipts",
+    "forms",
+    "income",
+    "accountant",
+    "documents"
+  ],
+  "category": "finance",
+  "triggers": [
+    "get ready to do my taxes",
+    "which documents do I need for filing",
+    "what business expenses are deductible",
+    "organize receipts for the accountant"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Ask the tax year, filing country, employment type and which income forms the owner has received.",
+    "Build a checklist of documents still missing and deductions or credits worth checking.",
+    "Sort the owner's receipts and statements into categories with totals.",
+    "This is organization help, not tax or legal advice; say when a professional should decide.",
+    "Never file, submit, pay or contact a tax authority; the owner or their accountant does that."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "DzU0K4Vj6EbGbjg8/FtfetRqWXLbR+yDHpTOHwtj03yPQoxywb5NKEgoRXt52+chbhDNw7hNfzNau6w3S+y3Cw=="
+  }
+}

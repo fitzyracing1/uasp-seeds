@@ -1,0 +1,35 @@
+{
+  "seed_id": "performance-review-writer",
+  "version": "1.0.0",
+  "description": "Write a balanced self-review or review of a colleague from the owner's notes, with specific examples.",
+  "tags": [
+    "performance",
+    "review",
+    "feedback",
+    "self-assessment",
+    "goals",
+    "achievements",
+    "manager",
+    "growth"
+  ],
+  "category": "career",
+  "triggers": [
+    "write up my year at work",
+    "feedback for someone on my team",
+    "my appraisal is due",
+    "describe my achievements for my boss"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask for the review form, the period and the owner's notes, wins and misses.",
+    "Turn notes into specific, evidence based statements with results where known.",
+    "For feedback on others keep it fair, specific and about behavior, not personality.",
+    "Suggest two or three growth goals for the next period.",
+    "Do not submit anything to an HR system or share the text; the owner reviews and submits it."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "kAxJCG+VyGQT2RmJ3fMPezxYmsabLAUBN+4zKz/PlQWHw0LE8qW0WLHTEHbkAGyRrtSb1G+OD9WoDQhCzQLdAQ=="
+  }
+}

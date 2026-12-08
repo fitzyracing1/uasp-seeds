@@ -1,0 +1,35 @@
+{
+  "seed_id": "survey-question-designer",
+  "version": "1.0.0",
+  "description": "Design short, unbiased survey questions and answer scales that match the research goal.",
+  "tags": [
+    "survey",
+    "questionnaire",
+    "poll",
+    "questions",
+    "bias",
+    "likert",
+    "responses",
+    "feedback"
+  ],
+  "category": "research",
+  "triggers": [
+    "ask people what they think",
+    "gather feedback with a form",
+    "write fair questions for respondents",
+    "measure opinions in my group"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the decision the survey informs, the audience and how it will be sent.",
+    "Write the fewest questions needed, avoiding leading, double-barreled and loaded wording.",
+    "Choose answer scales and order questions from easy to sensitive.",
+    "Suggest a pilot with five people and what to check in their answers.",
+    "Do not send the survey or collect personal data without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "4JwbYMzBCHiBJ00ReMUGgoVfMpq54DVIVd51Z+ey9U3RmASXf7GXpDSpmMpc4sbWw2GTTUFPA8ogmuJLiCAlDw=="
+  }
+}

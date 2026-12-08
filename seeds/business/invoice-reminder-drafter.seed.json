@@ -1,0 +1,35 @@
+{
+  "seed_id": "invoice-reminder-drafter",
+  "version": "1.0.0",
+  "description": "Draft polite and firm payment reminders for late invoices, escalating step by step.",
+  "tags": [
+    "invoice",
+    "payment",
+    "overdue",
+    "reminder",
+    "collections",
+    "client",
+    "billing",
+    "late"
+  ],
+  "category": "email",
+  "triggers": [
+    "get paid by a slow customer",
+    "chase an unpaid bill",
+    "money is owed to me",
+    "past due notice wording"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the invoice number, amount, due date, the client relationship and the payment terms.",
+    "Draft a friendly first nudge, a firmer second reminder and a final notice that states next steps.",
+    "Keep each message factual, include how to pay, and never threaten anything the owner has not decided to do.",
+    "Note late fees only if they are in the signed terms.",
+    "Draft only; never send a reminder or start collections without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "y/A+Uspbk+VbTbUSl+lWAYO1sxcyWX1GawtHEQ/2ALbXSysrXrdhOANZiifWWcbqeKOE00NeMIvxkVHpd8BkCg=="
+  }
+}

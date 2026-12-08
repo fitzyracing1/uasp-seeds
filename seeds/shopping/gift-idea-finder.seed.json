@@ -1,0 +1,37 @@
+{
+  "seed_id": "gift-idea-finder",
+  "version": "1.0.0",
+  "description": "Suggest thoughtful gift ideas for a person, occasion and budget, with where to look and why each fits.",
+  "tags": [
+    "gift",
+    "present",
+    "birthday",
+    "occasion",
+    "ideas",
+    "budget",
+    "recipient",
+    "surprise"
+  ],
+  "category": "shopping",
+  "triggers": [
+    "what do I buy for someone special",
+    "present for a family member",
+    "I need a last minute gift",
+    "something thoughtful on a small budget"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask who the gift is for, their interests, the occasion, the budget and the deadline.",
+    "Offer five ideas across price and effort, each with a one line reason it fits that person.",
+    "Include one experience or handmade option and note delivery times against the deadline.",
+    "Avoid anything risky or personal such as health, size or jewelry without a known preference.",
+    "Do not buy, order or pay for anything without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "heKzYYIkRxRo+eTsRRUG4XgoA0W++bw3RMlF1CBM2yLh1o6x8j+jkSrk4kGN1pGZ42+Itt8YCby2+T1DjrlABA=="
+  }
+}

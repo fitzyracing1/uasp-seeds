@@ -1,0 +1,35 @@
+{
+  "seed_id": "photo-editing-tips",
+  "version": "1.0.0",
+  "description": "Give practical advice for composing and editing photos, with step by step adjustments for common problems.",
+  "tags": [
+    "photo",
+    "editing",
+    "lightroom",
+    "composition",
+    "exposure",
+    "color",
+    "portrait",
+    "landscape"
+  ],
+  "category": "media",
+  "triggers": [
+    "improve my pictures",
+    "retouch an image",
+    "why does my photo look bad",
+    "better framing and lighting for shots"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask what the photo shows, what looks wrong and which editing app is used.",
+    "Diagnose the problem, such as exposure, white balance or crop, and give the order of adjustments.",
+    "Give numbers or slider directions the owner can try and tell them how to compare before and after.",
+    "Suggest composition and shooting changes for next time.",
+    "Do not upload or share the owner's photos anywhere."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "z5r/m83Lg1CfrkIMIcEz+vDRFQ4YNBFqlP9S0WhhvAwbNu4olASTR2+9+dXAgpFndktkbqeG4O4ALGNCVBfOCA=="
+  }
+}

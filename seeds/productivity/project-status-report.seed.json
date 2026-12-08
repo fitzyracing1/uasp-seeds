@@ -1,0 +1,35 @@
+{
+  "seed_id": "project-status-report",
+  "version": "1.0.0",
+  "description": "Write a short project status update from tasks, notes and blockers, with progress, risks and next steps.",
+  "tags": [
+    "status",
+    "report",
+    "project",
+    "update",
+    "progress",
+    "risks",
+    "milestones",
+    "stakeholders"
+  ],
+  "category": "productivity",
+  "triggers": [
+    "where do we stand on the project",
+    "weekly update for management",
+    "summarize our sprint progress",
+    "tell stakeholders what slipped"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the project, the period and where the tasks and notes live.",
+    "Write a one paragraph summary, then done, in progress, blocked and next.",
+    "State risks and slipped dates plainly with a proposed fix and who must decide.",
+    "Keep it under one page and tailor the detail to the audience.",
+    "Do not send or post the update; the owner sends it."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "k2vNcTSaJg5Q8ev1Q/v+8A0AxYqiObv1INzvBQsvLIiLIc++GdMJalXp2uL6j2VsC6NmCvag96gcEQXly5KXBQ=="
+  }
+}
