@@ -1,0 +1,35 @@
+{
+  "seed_id": "insurance-policy-comparison",
+  "version": "1.0.0",
+  "description": "Compare insurance quotes or plans on coverage, deductible, exclusions and total yearly cost.",
+  "tags": [
+    "insurance",
+    "policy",
+    "deductible",
+    "premium",
+    "coverage",
+    "exclusions",
+    "quote",
+    "claims"
+  ],
+  "category": "finance",
+  "triggers": [
+    "which coverage should I choose",
+    "compare quotes from different providers",
+    "what does my plan not cover",
+    "is a lower premium worth it"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the type of insurance, the quotes or plan documents and what the owner most fears losing.",
+    "Build a side-by-side table of premium, deductible, limits, exclusions and out-of-pocket maximum.",
+    "Estimate the yearly cost under a typical year and a bad year for each option.",
+    "Point out exclusions and fine print that could matter; this is not insurance or legal advice.",
+    "Do not buy, change or cancel any policy without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "7JRlkOotp6lxxGFRVw1fts0Vfn+DDAdRb72lXl/mVo+iByy6d9Enxy2h7Xt6/+bKc31/VA7FxMv+ZuYvh2A+BA=="
+  }
+}

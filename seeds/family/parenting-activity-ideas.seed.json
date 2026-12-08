@@ -1,0 +1,35 @@
+{
+  "seed_id": "parenting-activity-ideas",
+  "version": "1.0.0",
+  "description": "Suggest age-appropriate activities for children by weather, budget, time and energy level.",
+  "tags": [
+    "kids",
+    "children",
+    "activities",
+    "toddler",
+    "play",
+    "family",
+    "rainy-day",
+    "crafts"
+  ],
+  "category": "family",
+  "triggers": [
+    "entertain my children",
+    "things for little ones to do",
+    "fun with the family on a budget",
+    "keep my kid occupied"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the children's ages, the weather, the budget, the time available and the space.",
+    "Offer five activities with materials needed, setup time and what the child practices.",
+    "Include one quiet option, one active option and one that needs no supplies.",
+    "Flag choking hazards, supervision needs and age limits for each idea.",
+    "Do not buy anything or sign the children up for classes without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "BAMAqsQptIz5abWbFoMeFT0lCinAxL8fax/zNaSbQxk8Lry2lpxwNFMcuQzuQPjT/kotEvsXwCv4zkg9i2VDAw=="
+  }
+}

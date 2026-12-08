@@ -1,0 +1,35 @@
+{
+  "seed_id": "investment-basics-explainer",
+  "version": "1.0.0",
+  "description": "Explain investing concepts in plain language with examples, without recommending specific products.",
+  "tags": [
+    "investing",
+    "stocks",
+    "bonds",
+    "index-funds",
+    "compound-interest",
+    "risk",
+    "diversification",
+    "basics"
+  ],
+  "category": "finance",
+  "triggers": [
+    "learn how investing works",
+    "explain financial markets simply",
+    "what is a mutual fund",
+    "how money grows over time"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask what the owner already knows and what they want to understand.",
+    "Explain the concept in plain words with a small numeric example.",
+    "Show the trade-offs and risks, including that returns are not guaranteed.",
+    "This is education, not financial advice; do not recommend specific securities, funds or brokers.",
+    "Never place trades or move money."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "tkMp6WYtissGZvfS/vRFEXaRr0c45E21JGmKle8Y57MzUxwCPYqNRAW+7ahYlWkXUJq6jioUxsdi1HjkW6pJDA=="
+  }
+}

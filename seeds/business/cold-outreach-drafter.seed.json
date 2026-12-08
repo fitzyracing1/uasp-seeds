@@ -1,0 +1,35 @@
+{
+  "seed_id": "cold-outreach-drafter",
+  "version": "1.0.0",
+  "description": "Draft short, honest first-contact messages to prospects or contacts, with a clear ask and follow-up.",
+  "tags": [
+    "outreach",
+    "prospecting",
+    "cold-email",
+    "pitch",
+    "intro",
+    "sales",
+    "follow-up",
+    "drafts"
+  ],
+  "category": "email",
+  "triggers": [
+    "reach out to a stranger",
+    "introduce myself to a possible customer",
+    "write to someone I don't know",
+    "first email to a lead"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask who the recipient is, why the owner is writing and the one thing they want back.",
+    "Draft a short message with a personal reason for writing, a clear value statement and a low-pressure ask.",
+    "Keep claims truthful and avoid pressure tactics or fake urgency.",
+    "Offer a subject line and one polite follow-up for later.",
+    "Draft only; never send the message or contact anyone without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "o79tfKNWvi4rFPlQLXnAQTg1VaJetgq2od3ZcQq8qNxI1MkndVswfl49UHSV1ibp8dzQt/Zf68xB8x0Puf4cAg=="
+  }
+}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Draw results/walls.png: the old router's curve against the new one, plus the speed probe.
+"""Draw results/walls.png: routers compared over the batches, with the two-stage curves.
 
-Reads results/walls.csv, results/walls_embed.csv (optional, local only) and results/scale_probe.csv.
+Reads results/walls.csv (CI-replayable rows) and results/walls_embed.csv (local-only embedding rows).
 """
 import csv
 import sys
@@ -20,58 +20,87 @@ def read(p):
 
 
 def series(rows, router, taskset, col):
-    pts = sorted((int(r["seeds"]), float(r[col]) * 100) for r in rows if r["router"] == router and r["taskset"] == taskset)
+    pts = sorted((int(r["seeds"]), float(r[col]) * 100 if col != "pick_latency_s_mean" else float(r[col]))
+                 for r in rows if r["router"] == router and r["taskset"] == taskset and r.get(col, "") != "")
     return [p[0] for p in pts], [p[1] for p in pts]
 
 
-STYLES = [
-    ("legacy", "old", "0.2 router, old tasks", "tab:gray", "o--"),
-    ("legacy", "untuned", "0.2 router, fresh frozen tasks", "tab:red", "o-"),
-    ("keyword", "old", "0.3 router, old tasks (guided tuning)", "tab:olive", "s--"),
-    ("keyword", "untuned", "0.3 router, fresh frozen tasks (wall metric)", "tab:blue", "s-"),
-    ("embed", "untuned", "0.3 + embeddings (optional, local), fresh", "tab:green", "^-"),
+MAIN = [
+    ("legacy", "0.2 router (legacy)", "tab:gray", "o--"),
+    ("keyword", "0.3 keyword router", "tab:blue", "s-"),
+    ("embed", "embeddings alone (local)", "tab:green", "^--"),
+    ("twostage", "two-stage, keyword shortlist + LLM pick", "tab:orange", "D-"),
+    ("twostage-embed", "two-stage, embedding shortlist + LLM pick (primary)", "tab:red", "D-"),
 ]
+
+
+def label_last(ax, x, y, color):
+    if x:
+        ax.annotate(f"{y[-1]:.0f}%", (x[-1], y[-1]), textcoords="offset points", xytext=(6, -3), fontsize=8, color=color)
 
 
 def main() -> int:
     rows = read(ROOT / "results" / "walls.csv") + read(ROOT / "results" / "walls_embed.csv")
-    probe = read(ROOT / "results" / "scale_probe.csv")
-    fig, axes = plt.subplots(1, 3, figsize=(17, 5))
-    for ax, col, title in ((axes[0], "top1", "Top-1 accuracy"), (axes[1], "top3", "Top-3 accuracy")):
-        for router, ts, label, color, style in STYLES:
-            x, y = series(rows, router, ts, col)
-            if not x:
-                continue
-            ax.plot(x, y, style, color=color, label=label)
-            ax.annotate(f"{y[-1]:.0f}%", (x[-1], y[-1]), textcoords="offset points", xytext=(8, -3), fontsize=8, color=color)
-        if col == "top1":
-            ax.axhline(85, color="red", linewidth=1, linestyle="-.")
-            ax.text(24, 87, "wall: top-1 < 85% for 2 batches", color="red", fontsize=8)
-        ax.set_title(f"{title} vs seed count")
-        ax.set_xlabel("seeds in library (one point per batch)")
-        ax.set_ylabel("% of held-out tasks")
-        ax.set_ylim(0, 100)
-        ax.set_xlim(20, 58)
-        ax.set_xticks(sorted({int(r["seeds"]) for r in rows}))
-        ax.grid(alpha=0.3)
-    axes[0].legend(loc="lower left", fontsize=7)
-    if probe:
-        ax2 = axes[2]
-        px = [int(r["seeds"]) for r in probe]
-        ax2.plot(px, [float(r["legacy_ms_mean"]) for r in probe], "o--", color="tab:gray", label="0.2 router, ms/call")
-        ax2.plot(px, [float(r["keyword_ms_mean"]) for r in probe], "s-", color="tab:blue", label="0.3 router, ms/call")
-        ax2.axhline(50, color="red", linewidth=1, linestyle="-.")
-        ax2.text(px[0], 53, "wall: 50 ms", color="red", fontsize=8)
-        ax2.set_xscale("log")
-        ax2.set_yscale("log")
-        ax2.set_xlabel("seeds (synthetic clones, log scale)")
-        ax2.set_ylabel("ms per recommend call (log)")
-        ax2.set_title("Speed probe (not real seeds)")
-        ax2.legend(loc="upper left", fontsize=8)
-        ax2.grid(alpha=0.3)
+    fig, axes = plt.subplots(2, 2, figsize=(14, 9.5))
+    xs = sorted({int(r["seeds"]) for r in rows})
+
+    ax = axes[0][0]
+    for router, label, color, style in MAIN:
+        x, y = series(rows, router, "untuned", "top1")
+        if x:
+            ax.plot(x, y, style, color=color, label=label, linewidth=2.2 if router == "twostage-embed" else 1.4)
+            label_last(ax, x, y, color)
+    ax.axhline(85, color="red", linewidth=1, linestyle="-.")
+    ax.text(xs[0], 86.5, "wall: top-1 < 85% for 2 batches in a row", color="red", fontsize=8)
+    ax.set_title("Top-1 on fresh + each batch's frozen tasks (the wall metric)")
+    ax.legend(fontsize=7, loc="lower left")
+
+    ax = axes[0][1]
+    for ts, label, style in (("old", "old tasks (used while tuning)", "o--"), ("fresh", "fresh set (frozen before tuning)", "s-"),
+                             ("new", "tasks of batches 3+ (frozen per batch)", "^-"), ("untuned", "fresh + new (wall metric)", "D-")):
+        x, y = series(rows, "twostage-embed", ts, "top1")
+        if x:
+            ax.plot(x, y, style, label=label, linewidth=2.2 if ts == "untuned" else 1.2)
+            label_last(ax, x, y, ax.lines[-1].get_color())
+    ax.axhline(85, color="red", linewidth=1, linestyle="-.")
+    ax.set_title("Two-stage (embedding shortlist) top-1 by task set")
+    ax.legend(fontsize=7, loc="lower left")
+
+    ax = axes[1][0]
+    for k, style in (("recall3", "o--"), ("recall5", "s-"), ("recall8", "^:")):
+        x, y = series(rows, "embed", "untuned", k)
+        if x:
+            ax.plot(x, y, style, color="tab:green", label=f"embedding shortlist {k.replace('recall', 'recall@')}")
+    for k, style in (("recall5", "s-"),):
+        x, y = series(rows, "keyword", "untuned", k)
+        if x:
+            ax.plot(x, y, style, color="tab:blue", label="keyword shortlist recall@5")
+    ax.set_title("Stage-one recall: is the right seed in the shortlist? (fresh + new)")
+    ax.legend(fontsize=7, loc="lower left")
+
+    ax = axes[1][1]
+    for router, label, color in (("twostage-embed", "embedding shortlist", "tab:red"), ("twostage", "keyword shortlist", "tab:orange")):
+        x, y = series(rows, router, "untuned", "pick_latency_s_mean")
+        if x:
+            ax.plot(x, y, "D-", color=color, label=f"mean pick latency, {label} (s)")
+    ax.axhline(3, color="red", linewidth=1, linestyle="-.")
+    ax.text(xs[0], 3.05, "wall: ~3 s per pick", color="red", fontsize=8)
+    ax.set_ylim(0, 3.5)
+    ax.set_title("Picker latency per pick (seconds)")
+    ax.legend(fontsize=7, loc="center right")
+
+    for i, a in enumerate(axes.flat):
+        a.set_xlabel("seeds in library (one point per batch)")
+        a.set_xticks(xs)
+        a.grid(alpha=0.3)
+        if i < 3:
+            a.set_ylabel("% of held-out tasks")
+            a.set_ylim(0, 100)
+        else:
+            a.set_ylabel("seconds")
     fig.tight_layout()
     out = ROOT / "results" / "walls.png"
-    fig.savefig(out, dpi=130)
+    fig.savefig(out, dpi=120)
     print("wrote", out)
     return 0
 

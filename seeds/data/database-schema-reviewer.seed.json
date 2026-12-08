@@ -1,0 +1,35 @@
+{
+  "seed_id": "database-schema-reviewer",
+  "version": "1.0.0",
+  "description": "Review a database schema for normalization, keys, indexes and naming, with concrete improvements.",
+  "tags": [
+    "database",
+    "schema",
+    "tables",
+    "normalization",
+    "indexes",
+    "foreign-keys",
+    "relational",
+    "design"
+  ],
+  "category": "data-analysis",
+  "triggers": [
+    "is my data model good",
+    "design tables for an app",
+    "restructure how information is stored",
+    "review my relational layout"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the database engine, the schema or table definitions and the main queries.",
+    "Check keys, relationships, duplication, data types, nulls and naming.",
+    "Suggest indexes for the stated queries and explain the trade-off for writes.",
+    "Provide the changed definitions and a safe migration order.",
+    "Do not connect to or modify any database; give statements for the owner to review."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "GSREWYLz+8qb86rIAx1WHTv5Ew1o8oiKXJL7KqBi9W/h1fs62E9jHoYk1yMcUX3s2mQ8tcHuRDAx9YODbQr8DQ=="
+  }
+}

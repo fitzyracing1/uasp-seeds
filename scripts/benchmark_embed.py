@@ -14,13 +14,13 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from benchmark import (COLUMNS, ROOT, SETS, load_and_verify, measure_router, measure_twostage, read_batches,  # noqa: E402
+from benchmark import (COLUMNS, ROOT, SETS, load_and_verify, read_csv, wall_reasons, measure_router, measure_twostage, read_batches,  # noqa: E402
                        read_fresh_tasks, read_tasks, task_sets)
 from pickerlib import DEFAULT_K, CachedPicker  # noqa: E402
 from uasp.embed import EmbeddingRouter, SentenceTransformerEmbedder  # noqa: E402
 from uasp.registry import SeedRegistry  # noqa: E402
 
-OUT_COLUMNS = COLUMNS[: COLUMNS.index("pick_prompt_chars_mean") + 1]
+OUT_COLUMNS = COLUMNS  # batch-level columns and the wall verdict are joined in from walls.csv
 
 
 class Cached:
@@ -66,6 +66,18 @@ def main() -> int:
             rows.append({"batch": b, "seeds": len(ids), "router": "twostage-embed", "taskset": setname, **m})
             print(f"batch {b} twostage-emb {setname:<8} n={m['tasks']:<4} top1 {m['top1']:.1%} top3 {m['top3']:.1%} "
                   f"picks {m['picker_calls']} fallback {m['picker_fallback_share']:.1%} latency {m['pick_latency_s_mean']:.2f}s")
+    # Join batch-level measures (scanner, load, duplicates) from walls.csv and apply the wall rules to the
+    # primary series: embedding-shortlist two-stage on fresh + each batch's frozen tasks.
+    base = read_csv()
+    for r in rows:
+        ref = next((x for x in base if x["batch"] == str(r["batch"]) and x["router"] == "keyword" and x["taskset"] == "untuned"), None)
+        if ref:
+            for c in ("scanner_fp_raw", "scanner_fp_high", "scanner_fp_any", "sign_install_s", "load_s", "near_dup_share_batch", "near_dup_pairs_total"):
+                r[c] = ref[c]
+    merged = [x for x in base if x["router"] == "keyword"] + [dict(r, batch=str(r["batch"])) for r in rows]
+    for r in rows:
+        if r["router"] == "twostage-embed" and r["taskset"] == "untuned":
+            r["wall"] = wall_reasons(merged, r["batch"], "twostage-embed")
     if not args.dry_run:
         out = ROOT / "results" / "walls_embed.csv"
         with out.open("w", newline="") as fh:

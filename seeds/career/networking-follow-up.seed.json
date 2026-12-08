@@ -1,0 +1,35 @@
+{
+  "seed_id": "networking-follow-up",
+  "version": "1.0.0",
+  "description": "Write brief, genuine follow-up notes after meeting someone and a light plan to keep the relationship warm.",
+  "tags": [
+    "networking",
+    "follow-up",
+    "thank-you",
+    "contacts",
+    "mentor",
+    "recruiter",
+    "relationship",
+    "events"
+  ],
+  "category": "career",
+  "triggers": [
+    "stay in touch after an introduction",
+    "message someone I just met",
+    "thank a person for their time",
+    "build professional relationships"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask who the person is, where you met, what you talked about and what the owner hopes for.",
+    "Draft a short note that mentions one specific thing from the conversation and a modest next step.",
+    "Suggest when and how to follow up again without being pushy.",
+    "Keep it sincere and never exaggerate the connection.",
+    "Draft only; never send a message without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "cbXOcAomjrZSsi6I6/bf4T3wSed8axDMTFcOWmHKOt/INl4WX0fkY1EETdukA128zJd4qMY5RN7BhHNjLufoCg=="
+  }
+}

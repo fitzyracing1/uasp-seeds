@@ -1,0 +1,35 @@
+{
+  "seed_id": "bug-report-writer",
+  "version": "1.0.0",
+  "description": "Turn messy notes into a clear bug report with steps to reproduce, expected and actual behavior and environment.",
+  "tags": [
+    "bug",
+    "report",
+    "ticket",
+    "reproduce",
+    "issue",
+    "steps",
+    "environment",
+    "defect"
+  ],
+  "category": "coding",
+  "triggers": [
+    "tell the developers about a problem",
+    "document a glitch",
+    "write an issue for the tracker",
+    "describe how to trigger an error"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask what happened, what was expected, the app version, device or browser and the steps taken.",
+    "Write a title that names the symptom, then steps to reproduce, expected result and actual result.",
+    "Add environment details, logs or screenshots the owner provides, and severity with a reason.",
+    "Say what is still unknown and one thing to try to narrow it down.",
+    "Do not file or post the report; the owner submits it."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "0bDBpnZPqIjbgs6/m7uBZAP1Th6rQ2zqvKKbQH4BJbJQlLuwCTj+MQIZQ/kSMwRShXJkkjMcvBmi1QZwd9HaAw=="
+  }
+}

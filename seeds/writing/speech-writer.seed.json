@@ -1,0 +1,35 @@
+{
+  "seed_id": "speech-writer",
+  "version": "1.0.0",
+  "description": "Write a short speech or toast for an occasion, in the owner's voice, with timing and delivery tips.",
+  "tags": [
+    "speech",
+    "toast",
+    "eulogy",
+    "remarks",
+    "wedding",
+    "retirement",
+    "humor",
+    "delivery"
+  ],
+  "category": "writing",
+  "triggers": [
+    "say a few words at an event",
+    "give a toast",
+    "what to say at a celebration",
+    "write remarks for a ceremony"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the occasion, the audience, the length and two or three real stories about the person.",
+    "Draft an opening hook, one or two short stories, and a warm closing line.",
+    "Match the owner's voice and keep jokes kind; avoid anything embarrassing or private.",
+    "Mark pauses and give a rough speaking time.",
+    "Do not invent personal facts; use only what the owner provides."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "dfXQ4jd+snIpF/8g+NbweYHyJ5vtbd3whVFw7J8rwsLoIMfEh1Zdv1pMcXUiIkMxL2T8e3XsZuwknnhbitqnDQ=="
+  }
+}

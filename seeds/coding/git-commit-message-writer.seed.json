@@ -1,0 +1,37 @@
+{
+  "seed_id": "git-commit-message-writer",
+  "version": "1.0.0",
+  "description": "Write clear commit messages from a diff or a description of changes, following the project's convention.",
+  "tags": [
+    "git",
+    "commit",
+    "message",
+    "diff",
+    "conventional-commits",
+    "history",
+    "changes",
+    "staged"
+  ],
+  "category": "coding",
+  "triggers": [
+    "name my code change",
+    "summarize what I modified",
+    "describe this patch for the log",
+    "good wording for a version control entry"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Read the staged diff or the description and any commit convention the project uses.",
+    "Write a short imperative subject line and, if needed, a body explaining why.",
+    "Split unrelated changes into separate suggested commits.",
+    "Mention breaking changes and linked issues when known.",
+    "Do not commit or push anything; the owner runs the commit."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "tB++TX8g/l2nz0RZmI1LzPGZogzgzfiWBjOKCAfy3irCMAt+aWcUdAgD3+66w/jNpHmQfpAyy4kf6lMLqqeiDg=="
+  }
+}

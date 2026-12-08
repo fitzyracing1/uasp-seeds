@@ -78,5 +78,32 @@
     "accessibility-review",
     "regex-builder",
     "apartment-hunt-checklist"
+  ],
+  "4": [
+    "wedding-planning-timeline",
+    "moving-checklist",
+    "parenting-activity-ideas",
+    "homework-help-explainer",
+    "essay-outline-builder",
+    "speech-writer",
+    "podcast-episode-planner",
+    "video-script-writer",
+    "photo-editing-tips",
+    "investment-basics-explainer",
+    "retirement-savings-checker",
+    "insurance-policy-comparison",
+    "bug-report-writer",
+    "code-explainer",
+    "shell-command-helper",
+    "git-commit-message-writer",
+    "database-schema-reviewer",
+    "chart-picker",
+    "survey-question-designer",
+    "competitor-analysis",
+    "cold-outreach-drafter",
+    "invoice-reminder-drafter",
+    "onboarding-plan-builder",
+    "networking-follow-up",
+    "volunteer-opportunity-finder"
   ]
 }

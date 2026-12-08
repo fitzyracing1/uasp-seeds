@@ -1,0 +1,35 @@
+{
+  "seed_id": "video-script-writer",
+  "version": "1.0.0",
+  "description": "Write a short video script with hook, narration, on-screen text and shot suggestions.",
+  "tags": [
+    "video",
+    "script",
+    "narration",
+    "shorts",
+    "youtube",
+    "storyboard",
+    "hook",
+    "voiceover"
+  ],
+  "category": "media",
+  "triggers": [
+    "script for a clip",
+    "write what to say on camera",
+    "plan a short film for social media",
+    "voiceover text for my demo"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the topic, platform, length, audience and the single action viewers should take.",
+    "Open with a hook in the first three seconds, then keep each beat to one idea.",
+    "Write narration with matching on-screen text and a simple shot list.",
+    "Time the script at about two and a half words per second.",
+    "Do not upload or post the video; the owner publishes it."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "IKsNOB0Dgb405diwjGx3dlEU48js/2HNXyP+6soMrAAujKJ1u7r/JzZZM00glaKehZseoxptQjw9C2QxdCVYCw=="
+  }
+}

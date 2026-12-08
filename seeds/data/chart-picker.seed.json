@@ -1,0 +1,35 @@
+{
+  "seed_id": "chart-picker",
+  "version": "1.0.0",
+  "description": "Choose the right chart for a dataset and message, and explain how to label and format it clearly.",
+  "tags": [
+    "chart",
+    "graph",
+    "visualization",
+    "plot",
+    "axes",
+    "dashboard",
+    "comparison",
+    "trend"
+  ],
+  "category": "data-analysis",
+  "triggers": [
+    "how should I visualize numbers",
+    "best way to display my results",
+    "make a figure easier to read",
+    "plot type for categories"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask what the data columns are and the one point the chart should make.",
+    "Recommend a chart type and explain why others would mislead or clutter.",
+    "Give labeling advice: title that states the finding, axis labels, sorting and color use.",
+    "Warn about truncated axes, too many categories and dual axes.",
+    "Do not publish or send the chart; the owner decides where it goes."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "jOwFPWPKDq2f4NdLXTGED9v+cAmzbz03m66lePmweHs2JGDKIq4BL/BzScmg7DvW7jpS9851qo91Mi+y44H2AA=="
+  }
+}

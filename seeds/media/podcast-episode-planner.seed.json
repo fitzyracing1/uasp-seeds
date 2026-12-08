@@ -1,0 +1,35 @@
+{
+  "seed_id": "podcast-episode-planner",
+  "version": "1.0.0",
+  "description": "Plan podcast episodes: topics, guest questions, episode structure and show notes.",
+  "tags": [
+    "podcast",
+    "episode",
+    "guest",
+    "interview",
+    "show-notes",
+    "audio",
+    "outline",
+    "season"
+  ],
+  "category": "media",
+  "triggers": [
+    "ideas for my audio show",
+    "prepare questions for an interview",
+    "start a new series of recordings",
+    "outline a recording session"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the show's topic, audience, episode length and format, solo or interview.",
+    "Propose a season of episode topics with a working title and hook for each.",
+    "For a guest, write research-based questions that start easy and end with a memorable one.",
+    "Draft an episode outline with timings and show notes.",
+    "Do not contact guests or publish anything without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "tB8HLfrIlsq9+DfWbwtq6bqew6bfSlD7fk+hXre5MXCXR0xiNPmTmHuA1VgjsBBOzI7PpimZaOIp0w8eAhR7Bg=="
+  }
+}

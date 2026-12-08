@@ -1,0 +1,35 @@
+{
+  "seed_id": "essay-outline-builder",
+  "version": "1.0.0",
+  "description": "Turn an essay prompt into a thesis, an outline with evidence slots and a plan for drafting.",
+  "tags": [
+    "essay",
+    "outline",
+    "thesis",
+    "argument",
+    "paper",
+    "structure",
+    "academic",
+    "draft"
+  ],
+  "category": "writing",
+  "triggers": [
+    "how do I start my paper",
+    "structure an argument for a class assignment",
+    "come up with a main claim",
+    "plan the sections of my writing"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the prompt, length, level, sources allowed and the deadline.",
+    "Propose two possible theses and let the owner choose.",
+    "Outline the introduction, body paragraphs with topic sentences and evidence slots, and the conclusion.",
+    "Suggest what sources to look for and a writing schedule that fits the deadline.",
+    "Do not write the full essay for submission as the owner's own work."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "Q3d/8hIHh5qTsOsASdmYAdNWIA2Vk+xPxJyHh4PIBJZ0eSGhGUwnQi1BJ0RMARCygoUP0PF4h7ApfA+IU6kSCA=="
+  }
+}

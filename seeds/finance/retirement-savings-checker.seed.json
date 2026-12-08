@@ -1,0 +1,35 @@
+{
+  "seed_id": "retirement-savings-checker",
+  "version": "1.0.0",
+  "description": "Estimate whether the owner's retirement saving is on track and show what changes would close a gap.",
+  "tags": [
+    "retirement",
+    "pension",
+    "savings",
+    "401k",
+    "contribution",
+    "projection",
+    "nest-egg",
+    "age"
+  ],
+  "category": "finance",
+  "triggers": [
+    "will I have enough when I stop working",
+    "am I on track for the future",
+    "how much to save for old age",
+    "pension planning check"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask age, target retirement age, current savings, monthly contributions, employer match and expected spending.",
+    "Project the balance under a low, middle and high return assumption and show the gap to the goal.",
+    "Show how raising contributions or retiring later changes the result.",
+    "State every assumption; this is an estimate, not financial advice.",
+    "Never move money, open accounts or change contributions."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "RKMqzVxfGOV72Vyy5yoQnlQVuE1/GtrzFn+q6WgHKVBHgV1MPm5DDMjA9SV/NzuSDi7fYe0O6Iiwt2Tfg4A9CQ=="
+  }
+}
