@@ -1,0 +1,35 @@
+{
+  "seed_id": "home-repair-diagnosis",
+  "version": "1.0.0",
+  "description": "Diagnose common household problems, say what safe fixes to try and when to call a professional.",
+  "tags": [
+    "repair",
+    "plumbing",
+    "leak",
+    "appliance",
+    "diy",
+    "household",
+    "maintenance",
+    "fix"
+  ],
+  "category": "home",
+  "triggers": [
+    "something broke in my house",
+    "how do I fix a leaking pipe",
+    "why is my appliance not working",
+    "is this a DIY job or do I need a pro"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask what is happening, where, since when and what the owner already tried.",
+    "List the likely causes from most to least probable and a safe check for each.",
+    "Give step by step fixes for simple jobs and the tools and parts needed.",
+    "Stop and say to call a licensed professional for gas, mains electricity, structural damage or anything unsafe.",
+    "Do not book tradespeople or order parts without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "V0kVMewrCh+epoG6iVIqEy5SypIUm39wnf3p90koaRCDYvo00oiiGepmy8omJKMzySZM24ewfHh9+FWPROfiCQ=="
+  }
+}

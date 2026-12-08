@@ -1,0 +1,35 @@
+{
+  "seed_id": "regex-builder",
+  "version": "1.0.0",
+  "description": "Write, test and explain regular expressions from examples of what should and should not match.",
+  "tags": [
+    "regex",
+    "regular-expression",
+    "pattern",
+    "matching",
+    "parse",
+    "extract",
+    "validation",
+    "capture"
+  ],
+  "category": "coding",
+  "triggers": [
+    "pattern to match text",
+    "explain this strange expression",
+    "extract values with a regexp",
+    "validate input format with a pattern"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask for the language or tool and several examples that should match and some that should not.",
+    "Write the simplest pattern that satisfies the examples and explain each part.",
+    "Show a test table of inputs with the expected and actual result.",
+    "Warn about edge cases, greedy matching and patterns that could be slow on bad input.",
+    "Do not run patterns against files or systems the owner has not pointed you to."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "eFVkn5Lddpl52ZfW3E6uNv8U4dWCw8ZXlqVhRnrVsqKNldQBymf9PDi/gqhXVz1sW+cSC3/gtYCm+BD+x6zNAw=="
+  }
+}

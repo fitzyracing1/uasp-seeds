@@ -1,0 +1,35 @@
+{
+  "seed_id": "spreadsheet-formula-helper",
+  "version": "1.0.0",
+  "description": "Write, explain and fix spreadsheet formulas for Excel or Google Sheets from a plain description.",
+  "tags": [
+    "spreadsheet",
+    "excel",
+    "sheets",
+    "formula",
+    "vlookup",
+    "sumif",
+    "cells",
+    "lookup"
+  ],
+  "category": "data-analysis",
+  "triggers": [
+    "formula for my sheet",
+    "my calculation in the table is wrong",
+    "how do I combine two tables",
+    "count rows that meet a condition"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask which app, the layout of the columns and a few example rows.",
+    "Give the formula, explain each part and show it on the example rows.",
+    "When fixing an error, name the cause and the corrected formula.",
+    "Offer a simpler or more robust alternative when one exists.",
+    "Do not modify the owner's sheets or share them; give formulas to paste."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "BOoHYRz4ASEgNzrsbpiqNvrXE4B7BFpUku4FuZ19TjVFGpXgzHmuz7G/ihlHV/nCg/M1hKe/50v9oqADpn9LDg=="
+  }
+}

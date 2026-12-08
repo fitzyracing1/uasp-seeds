@@ -1,0 +1,37 @@
+{
+  "seed_id": "accessibility-review",
+  "version": "1.0.0",
+  "description": "Review a web page or app for accessibility problems and give concrete fixes against common guidelines.",
+  "tags": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "screen-reader",
+    "contrast",
+    "keyboard",
+    "aria",
+    "inclusive"
+  ],
+  "category": "coding",
+  "triggers": [
+    "is my site usable by everyone",
+    "can disabled users use my app",
+    "check for WCAG problems",
+    "make my interface more inclusive"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Ask for the page or component code or a screenshot and the guideline level targeted.",
+    "Check text alternatives, color contrast, keyboard use, focus order, labels and landmarks.",
+    "List each problem with the affected element, who it blocks and a code level fix.",
+    "Say which checks need real assistive technology testing rather than guessing.",
+    "Do not change files or deploy anything without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "2ZF2pFyJkl6KUzV0J6Yt1kn/pjLwOLqD0ogEIcicVbfSNdaGOZyFNADV9E0xcFCUG+x49lS9xgv0ZC0yj8QNCQ=="
+  }
+}

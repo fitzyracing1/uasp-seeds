@@ -1,0 +1,35 @@
+{
+  "seed_id": "workout-plan-builder",
+  "version": "1.0.0",
+  "description": "Build a progressive training plan for a stated goal, schedule and equipment, with form cues and rest days.",
+  "tags": [
+    "workout",
+    "training",
+    "exercise",
+    "strength",
+    "running",
+    "routine",
+    "fitness",
+    "progression"
+  ],
+  "category": "health",
+  "triggers": [
+    "design a gym routine for me",
+    "training schedule for a race",
+    "home exercise plan with limited equipment",
+    "how to get fitter in a few months"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask about the goal, current fitness, days per week, equipment, injuries and time per session.",
+    "Build a weekly schedule with sets, reps or distances, rest days and a way to progress each week.",
+    "Add short form cues and an easier variation for each movement.",
+    "This is general fitness guidance, not medical advice; tell the owner to see a doctor about pain, injury or health conditions.",
+    "Do not sign the owner up for gyms, apps or programs, or buy equipment, without their OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "cPldoKOdY0qinXPqGOfyFFNr/tjpsxdussOZj1HnYloF6tldihKTo+YLtr1urGw4ouMemS88LTXzTtyk72XhBg=="
+  }
+}

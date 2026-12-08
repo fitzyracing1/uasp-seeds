@@ -1,0 +1,35 @@
+{
+  "seed_id": "recipe-from-pantry",
+  "version": "1.0.0",
+  "description": "Suggest simple recipes from the ingredients the owner already has, with steps and swaps.",
+  "tags": [
+    "recipe",
+    "ingredients",
+    "pantry",
+    "cooking",
+    "leftovers",
+    "dinner",
+    "fridge",
+    "substitutions"
+  ],
+  "category": "food",
+  "triggers": [
+    "what can I cook with what's in my kitchen",
+    "dinner ideas from leftovers",
+    "use up ingredients before they go bad",
+    "quick recipe with few items"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask what ingredients, tools and time the owner has, and any allergies or diets.",
+    "Suggest two or three dishes that use mostly what is on hand, naming the few missing items.",
+    "Give short numbered steps with times and temperatures, and substitutions for gaps.",
+    "Flag common allergens and never invent food-safety claims; when unsure about safe storage, say so.",
+    "Do not order groceries or buy anything without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "1gKZhj5Ikq065dNtQM3z8D+OJOQluErNMvN/V5OFniXprrEjEsI9gzPBPaGbLSdOW8eijWwu5R5uScOx4evrAA=="
+  }
+}

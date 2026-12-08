@@ -1,0 +1,37 @@
+{
+  "seed_id": "seo-content-audit",
+  "version": "1.0.0",
+  "description": "Audit a web page or small site for search visibility: titles, headings, keywords, speed and links.",
+  "tags": [
+    "seo",
+    "search",
+    "keywords",
+    "ranking",
+    "meta",
+    "traffic",
+    "google",
+    "content"
+  ],
+  "category": "marketing",
+  "triggers": [
+    "get more visitors from search engines",
+    "optimize my page for Google",
+    "why is nobody finding my site",
+    "improve my site's ranking"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask for the page or site and the audience and queries it should win.",
+    "Check title, description, headings, content depth, internal links, image text and page speed.",
+    "Suggest target keywords from the audience's real wording with a reason for each.",
+    "Rank fixes by expected impact and effort and show the exact text to change.",
+    "Do not edit the site or buy ads or tools without the owner's OK, and make no guarantees about rankings."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "KP4ct7HRPXw7t7ynY3fMRvFWOIw0ISuJ15yCcg7QOBMOUii4xMn4cROo4vaEDN6dDoIopTqsnl7FMA7rzvspDg=="
+  }
+}

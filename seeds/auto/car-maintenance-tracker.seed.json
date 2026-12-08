@@ -1,0 +1,35 @@
+{
+  "seed_id": "car-maintenance-tracker",
+  "version": "1.0.0",
+  "description": "Track a car's service history and explain what maintenance is due and what warning lights mean.",
+  "tags": [
+    "car",
+    "maintenance",
+    "service",
+    "oil-change",
+    "mileage",
+    "tires",
+    "dashboard",
+    "mechanic"
+  ],
+  "category": "home",
+  "triggers": [
+    "what service does my vehicle need",
+    "how often does my vehicle need servicing",
+    "what does this warning light mean",
+    "keep track of my car repairs"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask make, model, year, mileage and the date and type of the last services.",
+    "Compare against typical service intervals and list what is due now and soon.",
+    "Explain dashboard warning lights in plain words and which ones mean stop driving.",
+    "Give questions to ask a mechanic and rough price ranges, labelled as estimates.",
+    "Do not book services or buy parts, and defer to the owner's manual and a qualified mechanic for safety issues."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "z4osK+lZmPcVnY35ed/VVUZXbRgSDNi0h0d5zhGEqQY4n2fJbLPwUCCB+9k2/HmDMW7N6yfBnKvmsoozuDAbAg=="
+  }
+}

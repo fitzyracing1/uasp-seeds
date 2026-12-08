@@ -1,0 +1,35 @@
+{
+  "seed_id": "event-planning-checklist",
+  "version": "1.0.0",
+  "description": "Build a checklist and countdown timeline for a party or event, with budget and guest tracking.",
+  "tags": [
+    "event",
+    "party",
+    "checklist",
+    "timeline",
+    "guests",
+    "venue",
+    "catering",
+    "budget"
+  ],
+  "category": "events",
+  "triggers": [
+    "organize a celebration",
+    "how to plan a big party",
+    "things to do before the big day",
+    "timeline for hosting an event"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the occasion, date, guest count, budget and venue.",
+    "Build a countdown timeline from now to the day with tasks, owners and rough costs.",
+    "Cover venue, food and drink, invitations, decorations, music and a rain or no-show backup.",
+    "Keep a guest and budget table the owner can paste into a sheet.",
+    "Do not book vendors, send invitations or spend money without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "r4I+Dg1J8xMK1cLAiT+IEKvwpNfyjDxuWf62q2eKARl6OpGRIhuZ4xABH62ObgD7bWKPT7TToPPZjheFs38VCA=="
+  }
+}

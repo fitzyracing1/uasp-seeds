@@ -1,0 +1,37 @@
+{
+  "seed_id": "garden-planner",
+  "version": "1.0.0",
+  "description": "Plan what to plant and when for the owner's climate, light and space, with a simple care calendar.",
+  "tags": [
+    "garden",
+    "planting",
+    "vegetables",
+    "seeds",
+    "soil",
+    "balcony",
+    "seasonal",
+    "calendar"
+  ],
+  "category": "home",
+  "triggers": [
+    "what should I grow this year",
+    "when do I plant in my area",
+    "design a small vegetable patch",
+    "plants that work in low light"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask the location or climate zone, sun hours, space, soil and what the owner wants to grow.",
+    "Check local frost dates and suggest plants that fit the light and space.",
+    "Lay out beds or containers with spacing and companions, and a month by month sowing and care calendar.",
+    "Note plants that are toxic to pets or children when the owner mentions them.",
+    "Do not order plants, seeds or supplies without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "l78YjkNgXJG/3Yov6c9b86CmHFgM5v3V35dsbVnW7ozoauox1QDXrjw/PcWkQB02b6VaQbQJM9N5H2LNPWYPDA=="
+  }
+}

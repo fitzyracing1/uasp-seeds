@@ -51,5 +51,32 @@
     "secret-leak-review",
     "learn-by-flashcards",
     "reply-to-social-thread"
+  ],
+  "3": [
+    "recipe-from-pantry",
+    "meal-plan-builder",
+    "workout-plan-builder",
+    "sleep-habit-coach",
+    "tax-prep-organizer",
+    "debt-payoff-planner",
+    "language-practice-partner",
+    "translation-reviewer",
+    "home-repair-diagnosis",
+    "garden-planner",
+    "car-maintenance-tracker",
+    "pet-care-guide",
+    "event-planning-checklist",
+    "gift-idea-finder",
+    "privacy-settings-audit",
+    "password-hygiene-review",
+    "spreadsheet-formula-helper",
+    "presentation-outline-builder",
+    "performance-review-writer",
+    "project-status-report",
+    "customer-support-reply",
+    "seo-content-audit",
+    "accessibility-review",
+    "regex-builder",
+    "apartment-hunt-checklist"
   ]
 }

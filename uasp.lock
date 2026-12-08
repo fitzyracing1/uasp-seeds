@@ -1,6 +1,18 @@
 {
   "lockfile_version": 1,
   "seeds": {
+    "accessibility-review": {
+      "version": "1.0.0",
+      "sha256": "21e737e4f91dfd9aefea3db7e8f03d0e1b22e50c42282c04d9b808305c8320df",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/coding/accessibility-review.seed.json"
+    },
+    "apartment-hunt-checklist": {
+      "version": "1.0.0",
+      "sha256": "655eda78a4004e3069e3648d723376b9f2db5e60e48a195967ccfca25df67c41",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/housing/apartment-hunt-checklist.seed.json"
+    },
     "api-docs-writer": {
       "version": "1.0.0",
       "sha256": "1cb8c77e3dd779636155691dbe56a6d6935501ec3f4eaf2864274436e9e26283",
@@ -24,6 +36,12 @@
       "sha256": "2bc57eb2dff1db2218bb8e8f99d800a675647036386d6b5e71d9313e10cdf4c7",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/scheduling/calendar-conflict-check.seed.json"
+    },
+    "car-maintenance-tracker": {
+      "version": "1.0.0",
+      "sha256": "a796507f53703acde3944cc0720e23fa5f7c4353d0f04422cb5ee804d7ca9884",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/auto/car-maintenance-tracker.seed.json"
     },
     "ci-failure-diagnosis": {
       "version": "1.0.0",
@@ -61,6 +79,18 @@
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/data/csv-data-exploration.seed.json"
     },
+    "customer-support-reply": {
+      "version": "1.0.0",
+      "sha256": "371cf233db754c029ee3115ee22d3a1d5dbbf4bfb6db41766f3619d6c0ca05a2",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/support/customer-support-reply.seed.json"
+    },
+    "debt-payoff-planner": {
+      "version": "1.0.0",
+      "sha256": "da7ddad2b5c421dc5237a943f63e286127585f3f54a7d75f5a85038f70be2deb",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/finance/debt-payoff-planner.seed.json"
+    },
     "dependency-vulnerability-review": {
       "version": "1.0.0",
       "sha256": "3384939560e6928f3d4c6cb3f4f729837804f9aea3e8228a4b45f06a36afb310",
@@ -85,6 +115,12 @@
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/email/email-reply-drafting.seed.json"
     },
+    "event-planning-checklist": {
+      "version": "1.0.0",
+      "sha256": "2818638d8aaba1e63c9528e3a21e5ded7ecb12df8a9129d72cee2deb800c79ba",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/events/event-planning-checklist.seed.json"
+    },
     "expense-categorizer": {
       "version": "1.0.0",
       "sha256": "aa7935981a046434e6e577e82d94b5c60dc116213ae26f06d46495c4fc3da972",
@@ -96,6 +132,18 @@
       "sha256": "155ac279db724efc9b46cb9fbbff2a5b0d53ec06512ebf8667720b1b90c8a580",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/travel/flight-search-comparison.seed.json"
+    },
+    "garden-planner": {
+      "version": "1.0.0",
+      "sha256": "04f80b69b15f20f5ed3e544ffdde6413803b87eb00dceea4024c9af1f8c03ec1",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/home/garden-planner.seed.json"
+    },
+    "gift-idea-finder": {
+      "version": "1.0.0",
+      "sha256": "a39aa924b749adb963dfe9ec91aa9a6c16f7f944ca917c52c90c3739e27bf6f2",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/shopping/gift-idea-finder.seed.json"
     },
     "git-conflict-resolver": {
       "version": "1.0.0",
@@ -115,6 +163,12 @@
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/health/health-info-explainer.seed.json"
     },
+    "home-repair-diagnosis": {
+      "version": "1.0.0",
+      "sha256": "05187c075843cd041c524b114e1e95cd93b6c6f5466ecdd53153571ea5fada24",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/home/home-repair-diagnosis.seed.json"
+    },
     "interview-prep": {
       "version": "1.0.0",
       "sha256": "d9a9a7ec6e8ead44893d8abe9b4bd954533dd5c0a24cc317c29f3cb59e0dc63b",
@@ -126,6 +180,12 @@
       "sha256": "d534f694e0acc99ff74cbaa2cbe75cbe9d0df9399f83920e2179adde91ae0e1f",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/jobs/job-posting-finder.seed.json"
+    },
+    "language-practice-partner": {
+      "version": "1.0.0",
+      "sha256": "4f5407bfd0b5935165167b05448194ba62ba06b26eae914892cd0bdd5a350828",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/learning/language-practice-partner.seed.json"
     },
     "learn-by-flashcards": {
       "version": "1.0.0",
@@ -144,6 +204,12 @@
       "sha256": "336b785b66ae09dc390a0f3a2cafb55e13f048e181e10fc035099be78f104531",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/ops/log-anomaly-review.seed.json"
+    },
+    "meal-plan-builder": {
+      "version": "1.0.0",
+      "sha256": "5bc6c6d6f808e0fb0b0cdb909b3437fc30b97edf40400c8c705305efde4fb831",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/cooking/meal-plan-builder.seed.json"
     },
     "meeting-notes-summarizer": {
       "version": "1.0.0",
@@ -175,11 +241,35 @@
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/travel/packing-list-builder.seed.json"
     },
+    "password-hygiene-review": {
+      "version": "1.0.0",
+      "sha256": "8a2d32fefa1369928e7ac28f7a89afebd3e7137f16dbe3f6c727c88a24047ae4",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/security/password-hygiene-review.seed.json"
+    },
     "performance-profiling": {
       "version": "1.0.0",
       "sha256": "092e41e72e239b9b35c7cd8368345830ea5f897c2f404b4f475180efc5ba373e",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/coding/performance-profiling.seed.json"
+    },
+    "performance-review-writer": {
+      "version": "1.0.0",
+      "sha256": "e59cbd899e4272f1cad823ad6ab37040cb1626b98f3d457e2e3c8acd2277bed0",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/career/performance-review-writer.seed.json"
+    },
+    "pet-care-guide": {
+      "version": "1.0.0",
+      "sha256": "1da75da51caba39c622a677398d3b3e9f08445e9f7e1e836d21d3b543d614d55",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/pets/pet-care-guide.seed.json"
+    },
+    "presentation-outline-builder": {
+      "version": "1.0.0",
+      "sha256": "ce80e13e7a1f5bf7916eab07bf9664adbaac1944a2ece490a3a133f699cbfb0f",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/productivity/presentation-outline-builder.seed.json"
     },
     "price-drop-watch": {
       "version": "1.0.0",
@@ -187,11 +277,23 @@
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/shopping/price-drop-watch.seed.json"
     },
+    "privacy-settings-audit": {
+      "version": "1.0.0",
+      "sha256": "3db9bf2402f301616d539522f7e7f091c835a790a859653048bffab883f2e41f",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/security/privacy-settings-audit.seed.json"
+    },
     "product-comparison": {
       "version": "1.0.0",
       "sha256": "31761321b58b06416ffc054815b6cd495f9f3eff42183ad951ed09d333b675b7",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/shopping/product-comparison.seed.json"
+    },
+    "project-status-report": {
+      "version": "1.0.0",
+      "sha256": "00eaf9f7199237d41acb1d39992c99a4845ae748a48c4ec2261df0c207cb3643",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/productivity/project-status-report.seed.json"
     },
     "pull-request-review": {
       "version": "1.0.0",
@@ -211,11 +313,23 @@
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/docs/readme-writer.seed.json"
     },
+    "recipe-from-pantry": {
+      "version": "1.0.0",
+      "sha256": "1a270473af3088de1434e627701d58589031964aed4543f4a146790f9d08ec18",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/cooking/recipe-from-pantry.seed.json"
+    },
     "refactor-planner": {
       "version": "1.0.0",
       "sha256": "17de4ae9768b10be0181e60f455de6efc662d6e8e6ac4f10462f4c886ff57aab",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/coding/refactor-planner.seed.json"
+    },
+    "regex-builder": {
+      "version": "1.0.0",
+      "sha256": "95a6369e51d65dfdb571f7da88c69d46f316f7d5beb3c8cd8740bedddc901124",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/coding/regex-builder.seed.json"
     },
     "release-notes-writer": {
       "version": "1.0.0",
@@ -247,11 +361,29 @@
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/security/secret-leak-review.seed.json"
     },
+    "seo-content-audit": {
+      "version": "1.0.0",
+      "sha256": "ee32517a99c84d5539505e99c5058535cf6456773f6d26c2737ce6aff35c626b",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/marketing/seo-content-audit.seed.json"
+    },
+    "sleep-habit-coach": {
+      "version": "1.0.0",
+      "sha256": "99784dbcccbad4de3cf872f25c8c81523d37956370c2a2d4b605205147a7fcb6",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/wellbeing/sleep-habit-coach.seed.json"
+    },
     "social-post-drafting": {
       "version": "1.0.0",
       "sha256": "92bcb6fb43790367e5908921ec1cd682fb0c0fa6d16b1707acce34a5059cc363",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/social/social-post-drafting.seed.json"
+    },
+    "spreadsheet-formula-helper": {
+      "version": "1.0.0",
+      "sha256": "d9598c19e6bf45733aba5382ec376c424308e163073f24bcc52907c520a3cad9",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/data/spreadsheet-formula-helper.seed.json"
     },
     "sql-query-helper": {
       "version": "1.0.0",
@@ -271,11 +403,23 @@
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/finance/subscription-audit.seed.json"
     },
+    "tax-prep-organizer": {
+      "version": "1.0.0",
+      "sha256": "2832bcbde4c7298bb418f177094e77fff88e81986bfde49834adcb38b68812c2",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/finance/tax-prep-organizer.seed.json"
+    },
     "threat-modeling": {
       "version": "1.0.0",
       "sha256": "9e6049ced33241dc2711ec358e6e95bf814dcc5de6d3d3231f7ee35383fcce41",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/security/threat-modeling.seed.json"
+    },
+    "translation-reviewer": {
+      "version": "1.0.0",
+      "sha256": "40ec0790f45baa1b2f1c6c8ce3567c96220605dc9543174d0a6521686df6fcdc",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/writing/translation-reviewer.seed.json"
     },
     "trip-itinerary-planner": {
       "version": "1.0.0",
@@ -294,6 +438,12 @@
       "sha256": "47bb1780feea67dafc25909cd99b9a32fb46396b3dc96b0b19fc532713f782b6",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/ops/uptime-incident-triage.seed.json"
+    },
+    "workout-plan-builder": {
+      "version": "1.0.0",
+      "sha256": "40e321684d8b42219f48f142c4c3d0e4a4b6dd7d210bb01f66af9c1f2122c19b",
+      "signer": "ed25519:a9c174d604b16fef",
+      "source": "seeds/fitness/workout-plan-builder.seed.json"
     }
   }
 }

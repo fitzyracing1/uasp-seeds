@@ -1,0 +1,35 @@
+{
+  "seed_id": "presentation-outline-builder",
+  "version": "1.0.0",
+  "description": "Turn a topic and audience into a slide outline with a clear flow and speaker notes.",
+  "tags": [
+    "presentation",
+    "slides",
+    "deck",
+    "talk",
+    "outline",
+    "speaker-notes",
+    "pitch",
+    "audience"
+  ],
+  "category": "productivity",
+  "triggers": [
+    "structure my talk",
+    "build a pitch for investors",
+    "what goes on each slide",
+    "prepare for speaking in front of a group"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the topic, audience, time limit and the one thing the audience should remember.",
+    "Propose a story arc and one slide per point with a title that states the takeaway.",
+    "Add speaker notes with timing and suggest a visual for each slide.",
+    "Keep slides sparse and move detail to the notes or an appendix.",
+    "Do not publish or send the deck; the owner decides who sees it."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "RxTODZEe4zWEdPWVQJ3OF+0xBlnekEihSZHEi8b2dfCtqfyA6B78I6S5oin82Vv3V06jM/dJ6pAMrOumXqmjDQ=="
+  }
+}
