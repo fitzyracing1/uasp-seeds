@@ -12,6 +12,14 @@
     "supporters",
     "tiers"
   ],
+  "category": "open-source",
+  "triggers": [
+    "get funding for my open source project",
+    "how do maintainers earn donations",
+    "set up sponsorship for my repos",
+    "attract supporters to my code",
+    "write a funding page for my libraries"
+  ],
   "required_permissions": [
     "github.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "0AA+5TMXziwSPy7cYB2n33WWA192BYeQIy57m4cC928UxMQVmt1oUmXdMpL8KN1DEGBo73PV5+4WyT3ACXEZBw=="
+    "value": "zgb+haFTAouZHs5bdk13FfGF7iK2iWpIkjBh+MKKjpeW7lXxfkoWXQkzMAOQTMgi7Xfh54q+eoU5YcdDZiTJAw=="
   }
 }

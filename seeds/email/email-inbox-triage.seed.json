@@ -13,6 +13,14 @@
     "clean-up",
     "mail"
   ],
+  "category": "email",
+  "triggers": [
+    "go through my emails and prioritize",
+    "what messages need my attention",
+    "clear out my inbox",
+    "which emails can wait",
+    "sort my unread mail by importance"
+  ],
   "required_permissions": [
     "email.read"
   ],
@@ -26,6 +34,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "l8AhH8SHfm50IdlmUtMhFVhjWofrcVCRRooO5osUx18VBZwEEV1wL/oBBqZZQ5qMnjMYRWw9MlwcSzG4c39HAQ=="
+    "value": "NV2pC4gHXDGm7WMVWz45bc2CwhkKpxBNzmVCvBUIO25duMiqQrJsIiMBd5KLdqyFQ7CviB1C0V3ltVD9YZQdDA=="
   }
 }

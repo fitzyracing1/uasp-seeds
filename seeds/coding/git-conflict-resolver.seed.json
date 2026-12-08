@@ -12,6 +12,14 @@
     "history",
     "commits"
   ],
+  "category": "coding",
+  "triggers": [
+    "resolve merge conflicts",
+    "my rebase went wrong",
+    "git shows conflict markers",
+    "help me combine two branches",
+    "fix a messy git situation"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "OtgfWNc/tow3zbDFU8gV6qUQ7eFxqihAFPvixQurODzD2Dbao5zVbx+8CKMvawi5uZ1FkNG5VQAxxXh77sjBDg=="
+    "value": "AX8UGpEpFRbmRqMSwMdyiT9bkRVNWFR1bjF2Y5XPfVbkIuOH0yjLHl3ZVPdxq9tX7jO4TYO8cGpQVGuEpWbPBg=="
   }
 }

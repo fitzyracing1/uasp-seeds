@@ -12,6 +12,14 @@
     "experience",
     "rewrite"
   ],
+  "category": "career",
+  "triggers": [
+    "adapt my resume for this job",
+    "make my cv match the job description",
+    "rewrite my experience to highlight the right skills",
+    "improve my resume for an ats",
+    "update my resume bullets for a specific role"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "PVqSGXv/V2bfmHKXi1CIuULSK/uDornZaY5caasC1t6woRYWMoo744m6b4BFgfJnNsZU9dWxXvRj7VfIK482DQ=="
+    "value": "xEy1E0HgI2DDAtEtmqxxnCyKsgY/J+j7byO10Be8+60MCxe48IAX+ttvbRDrp7RT3wYDjSWJQx7o2ArOsluDAA=="
   }
 }

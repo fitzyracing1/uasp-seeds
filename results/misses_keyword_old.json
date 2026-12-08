@@ -1,0 +1,473 @@
+{
+  "router": "keyword",
+  "taskset": "old",
+  "tasks": 147,
+  "misses": 40,
+  "categories": {
+    "wrong-winner": 27,
+    "vocab-gap": 8,
+    "no-result": 2,
+    "tie-lost": 3
+  },
+  "details": [
+    {
+      "task": "are there any machine learning engineer jobs near Boston right now",
+      "expected": "job-posting-finder",
+      "expected_score": 6.32,
+      "winner": "resume-tailoring",
+      "winner_score": 12.816,
+      "winner_matched": [
+        "job",
+        "right"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "look for freelance contract gigs building AI agents",
+      "expected": "job-posting-finder",
+      "expected_score": 7.9,
+      "winner": "expense-categorizer",
+      "winner_score": 12.43,
+      "winner_matched": [
+        "freelanc",
+        "build"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "update my spreadsheet, I heard back from Stripe and they want a call",
+      "expected": "application-tracker",
+      "expected_score": 6.837,
+      "winner": "csv-data-exploration",
+      "winner_score": 7.9,
+      "winner_matched": [
+        "spreadsheet"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "I have a system design interview on Thursday, help me get ready",
+      "expected": "interview-prep",
+      "expected_score": 14.761,
+      "winner": "threat-modeling",
+      "winner_score": 15.8,
+      "winner_matched": [
+        "system",
+        "design"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "my script keeps throwing a KeyError and I can't figure out why",
+      "expected": "python-bug-triage",
+      "expected_score": 1.975,
+      "winner": "salary-negotiation",
+      "winner_score": 6.837,
+      "winner_matched": [
+        "figur"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "here's the traceback from my flask app, what's going wrong",
+      "expected": "python-bug-triage",
+      "expected_score": 7.9,
+      "winner": "log-anomaly-review",
+      "winner_score": 10.834,
+      "winner_matched": [
+        "traceback",
+        "wrong"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "this function returns None sometimes and it breaks everything downstream",
+      "expected": "python-bug-triage",
+      "expected_score": 5.774,
+      "winner": "api-docs-writer",
+      "winner_score": 7.327,
+      "winner_matched": [
+        "function",
+        "return"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "what's the latest research on sparse model weights",
+      "expected": "literature-scan",
+      "expected_score": 7.9,
+      "winner": "threat-modeling",
+      "winner_score": 8.546,
+      "winner_matched": [
+        "model"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "double check the numbers in this article before I share it",
+      "expected": "claim-fact-check",
+      "expected_score": 4.132,
+      "winner": "calendar-conflict-check",
+      "winner_score": 12.032,
+      "winner_matched": [
+        "doubl",
+        "check"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "I need about 800 words on lessons from shipping my first app",
+      "expected": "blog-post-drafting",
+      "expected_score": 1.178,
+      "winner": "learn-by-flashcards",
+      "winner_score": 7.924,
+      "winner_matched": [
+        "lesson",
+        "app"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "tighten up my cover note, it rambles",
+      "expected": "copy-editing",
+      "expected_score": 3.95,
+      "winner": "cover-letter-drafting",
+      "winner_score": 8.154,
+      "winner_matched": [
+        "cover",
+        "note"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "plan five days in Lisbon for two people on a medium budget",
+      "expected": "trip-itinerary-planner",
+      "expected_score": 8.259,
+      "winner": "monthly-budget-review",
+      "winner_score": 8.946,
+      "winner_matched": [
+        "two",
+        "budget"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "what should we do on a long weekend in Montreal",
+      "expected": "trip-itinerary-planner",
+      "expected_score": 0.0,
+      "winner": null,
+      "winner_score": 0,
+      "winner_matched": [],
+      "category": "no-result"
+    },
+    {
+      "task": "which laptop should I get for programming under 1200",
+      "expected": "product-comparison",
+      "expected_score": 0.0,
+      "winner": "performance-profiling",
+      "winner_score": 6.837,
+      "winner_matched": [
+        "program"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "is the Sony or the Bose better for noise cancelling headphones",
+      "expected": "product-comparison",
+      "expected_score": 0.0,
+      "winner": null,
+      "winner_score": 0,
+      "winner_matched": [],
+      "category": "no-result"
+    },
+    {
+      "task": "go through my credit card export and show me what I overspent on",
+      "expected": "monthly-budget-review",
+      "expected_score": 3.418,
+      "winner": "learn-by-flashcards",
+      "winner_score": 6.837,
+      "winner_matched": [
+        "card"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "the API is returning 500s and pagerduty is blowing up",
+      "expected": "uptime-incident-triage",
+      "expected_score": 0.0,
+      "winner": "api-docs-writer",
+      "winner_score": 10.1,
+      "winner_matched": [
+        "api",
+        "return"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "our site went down about twenty minutes ago, help me work out why",
+      "expected": "uptime-incident-triage",
+      "expected_score": 7.9,
+      "winner": "meeting-notes-summarizer",
+      "winner_score": 7.9,
+      "winner_matched": [
+        "minut"
+      ],
+      "category": "tie-lost"
+    },
+    {
+      "task": "latency doubled after the deploy, what do I check first",
+      "expected": "uptime-incident-triage",
+      "expected_score": 9.373,
+      "winner": "calendar-conflict-check",
+      "winner_score": 12.032,
+      "winner_matched": [
+        "doubl",
+        "check"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "which of my dependencies are out of date and risky",
+      "expected": "dependency-vulnerability-review",
+      "expected_score": 7.769,
+      "winner": "contract-summarizer",
+      "winner_score": 7.9,
+      "winner_matched": [
+        "risky"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "i have a big spreadsheet of sales, what does it say",
+      "expected": "csv-data-exploration",
+      "expected_score": 7.9,
+      "winner": "price-drop-watch",
+      "winner_score": 7.9,
+      "winner_matched": [
+        "sale"
+      ],
+      "category": "tie-lost"
+    },
+    {
+      "task": "I want to learn linear algebra in two months",
+      "expected": "study-plan-builder",
+      "expected_score": 7.393,
+      "winner": "learn-by-flashcards",
+      "winner_score": 7.769,
+      "winner_matched": [
+        "learn"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "how should I teach myself guitar if I only have 30 minutes a day",
+      "expected": "study-plan-builder",
+      "expected_score": 6.215,
+      "winner": "literature-scan",
+      "winner_score": 8.741,
+      "winner_matched": [
+        "teach",
+        "minut"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "what does it mean when your resting heart rate is high",
+      "expected": "health-info-explainer",
+      "expected_score": 1.709,
+      "winner": "copy-editing",
+      "winner_score": 3.418,
+      "winner_matched": [
+        "mean"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "i've had a headache for three days, what could cause that",
+      "expected": "health-info-explainer",
+      "expected_score": 6.215,
+      "winner": "python-bug-triage",
+      "winner_score": 6.215,
+      "winner_matched": [
+        "caus"
+      ],
+      "category": "tie-lost"
+    },
+    {
+      "task": "write a tweet announcing my new open source project",
+      "expected": "social-post-drafting",
+      "expected_score": 18.042,
+      "winner": "github-sponsors-growth",
+      "winner_score": 22.169,
+      "winner_matched": [
+        "writ",
+        "tweet",
+        "open",
+        "sourc",
+        "project"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "give me a short thread about what I learned this week",
+      "expected": "social-post-drafting",
+      "expected_score": 6.215,
+      "winner": "learn-by-flashcards",
+      "winner_score": 7.769,
+      "winner_matched": [
+        "learn"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "the docs for my library are confusing new users, rewrite the front page",
+      "expected": "readme-writer",
+      "expected_score": 12.611,
+      "winner": "github-sponsors-growth",
+      "winner_score": 14.8,
+      "winner_matched": [
+        "doc",
+        "library",
+        "user",
+        "page"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "document all the routes in my express server",
+      "expected": "api-docs-writer",
+      "expected_score": 6.215,
+      "winner": "log-anomaly-review",
+      "winner_score": 7.9,
+      "winner_matched": [
+        "server"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "why does every build reinstall all the dependencies",
+      "expected": "dockerfile-review",
+      "expected_score": 4.53,
+      "winner": "dependency-vulnerability-review",
+      "winner_score": 7.769,
+      "winner_matched": [
+        "dependency"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "my python script takes ten minutes, where is the time going",
+      "expected": "performance-profiling",
+      "expected_score": 1.056,
+      "winner": "python-bug-triage",
+      "winner_score": 12.906,
+      "winner_matched": [
+        "python",
+        "script",
+        "time"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "I need a short intro note to go with my application",
+      "expected": "cover-letter-drafting",
+      "expected_score": 7.152,
+      "winner": "application-tracker",
+      "winner_score": 8.705,
+      "winner_matched": [
+        "note",
+        "application"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "boil down these long emails from Substack into a few bullets",
+      "expected": "newsletter-digest",
+      "expected_score": 5.774,
+      "winner": "email-inbox-triage",
+      "winner_score": 7.9,
+      "winner_matched": [
+        "email"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "look at my calendar and tell me if tomorrow is too packed",
+      "expected": "calendar-conflict-check",
+      "expected_score": 8.546,
+      "winner": "packing-list-builder",
+      "winner_score": 9.875,
+      "winner_matched": [
+        "pack"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "compare direct versus one stop to Denver next month",
+      "expected": "flight-search-comparison",
+      "expected_score": 13.674,
+      "winner": "product-comparison",
+      "winner_score": 14.737,
+      "winner_matched": [
+        "compar",
+        "versus"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "tell me when the price of this camera goes down",
+      "expected": "price-drop-watch",
+      "expected_score": 6.789,
+      "winner": "uptime-incident-triage",
+      "winner_score": 7.9,
+      "winner_matched": [
+        "down"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "what am I paying for every month that I don't use",
+      "expected": "subscription-audit",
+      "expected_score": 1.133,
+      "winner": "salary-negotiation",
+      "winner_score": 7.9,
+      "winner_matched": [
+        "pay"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "scan the last hour of logs for anything weird",
+      "expected": "log-anomaly-review",
+      "expected_score": 6.44,
+      "winner": "literature-scan",
+      "winner_score": 6.789,
+      "winner_matched": [
+        "scan"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "when did these timeout errors start",
+      "expected": "log-anomaly-review",
+      "expected_score": 4.915,
+      "winner": "python-bug-triage",
+      "winner_score": 7.9,
+      "winner_matched": [
+        "error"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "i pushed a .env file by mistake, what do I need to do",
+      "expected": "secret-leak-review",
+      "expected_score": 1.092,
+      "winner": "csv-data-exploration",
+      "winner_score": 4.368,
+      "winner_matched": [
+        "file"
+      ],
+      "category": "vocab-gap"
+    }
+  ]
+}

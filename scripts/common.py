@@ -12,6 +12,8 @@ from uasp.secure import SeedStore
 ROOT = Path(__file__).resolve().parents[1]
 SEEDS_DIR = ROOT / "seeds"
 TASKS = ROOT / "tests" / "tasks.jsonl"
+TASKS_FRESH = ROOT / "tests" / "tasks_fresh.jsonl"
+FRESH_SHA = ROOT / "results" / "tasks_fresh.sha256"
 BATCHES = ROOT / "results" / "batches.json"
 CSV = ROOT / "results" / "walls.csv"
 TIMINGS = ROOT / "results" / "timings.json"
@@ -32,6 +34,12 @@ def read_tasks() -> list[dict]:
     if not TASKS.exists():
         return []
     return [json.loads(line) for line in TASKS.read_text().splitlines() if line.strip()]
+
+
+def read_fresh_tasks() -> list[dict]:
+    if not TASKS_FRESH.exists():
+        return []
+    return [json.loads(line) for line in TASKS_FRESH.read_text().splitlines() if line.strip()]
 
 
 def read_batches() -> dict[str, list[str]]:

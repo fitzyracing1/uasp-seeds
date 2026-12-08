@@ -1,145 +1,2400 @@
 {
-  "batch": 1,
-  "confused_pairs": [
-    {
-      "pair": [
-        "application-tracker",
-        "uptime-incident-triage"
-      ],
-      "count": 2
-    },
-    {
-      "pair": [
-        "contract-summarizer",
-        "job-posting-finder"
-      ],
-      "count": 1
-    },
-    {
-      "pair": [
-        "ci-failure-diagnosis",
-        "python-bug-triage"
-      ],
-      "count": 1
-    },
-    {
-      "pair": [
-        "blog-post-drafting",
-        "claim-fact-check"
-      ],
-      "count": 1
-    },
-    {
-      "pair": [
-        "application-tracker",
-        "copy-editing"
-      ],
-      "count": 1
-    },
-    {
-      "pair": [
-        "ci-failure-diagnosis",
-        "uptime-incident-triage"
-      ],
-      "count": 1
-    },
-    {
-      "pair": [
-        "claim-fact-check",
-        "uptime-incident-triage"
-      ],
-      "count": 1
-    },
-    {
-      "pair": [
-        "csv-data-exploration",
-        "email-inbox-triage"
-      ],
-      "count": 1
-    },
-    {
-      "pair": [
-        "study-plan-builder",
-        "trip-itinerary-planner"
-      ],
-      "count": 1
-    },
-    {
-      "pair": [
-        "claim-fact-check",
-        "health-info-explainer"
-      ],
-      "count": 1
-    },
-    {
-      "pair": [
-        "health-info-explainer",
-        "trip-itinerary-planner"
-      ],
-      "count": 1
-    }
-  ],
-  "directed": [
-    {
-      "expected": "job-posting-finder",
-      "got": "contract-summarizer",
-      "count": 1
-    },
-    {
-      "expected": "application-tracker",
-      "got": "uptime-incident-triage",
-      "count": 1
-    },
-    {
-      "expected": "python-bug-triage",
-      "got": "ci-failure-diagnosis",
-      "count": 1
-    },
-    {
-      "expected": "claim-fact-check",
-      "got": "blog-post-drafting",
-      "count": 1
-    },
-    {
-      "expected": "copy-editing",
-      "got": "application-tracker",
-      "count": 1
-    },
-    {
-      "expected": "uptime-incident-triage",
-      "got": "application-tracker",
-      "count": 1
-    },
-    {
-      "expected": "uptime-incident-triage",
-      "got": "ci-failure-diagnosis",
-      "count": 1
-    },
-    {
-      "expected": "uptime-incident-triage",
-      "got": "claim-fact-check",
-      "count": 1
-    },
-    {
-      "expected": "csv-data-exploration",
-      "got": "email-inbox-triage",
-      "count": 1
-    },
-    {
-      "expected": "study-plan-builder",
-      "got": "trip-itinerary-planner",
-      "count": 1
-    },
-    {
-      "expected": "health-info-explainer",
-      "got": "claim-fact-check",
-      "count": 1
-    },
-    {
-      "expected": "health-info-explainer",
-      "got": "trip-itinerary-planner",
-      "count": 1
-    }
-  ],
+  "legacy/old": {
+    "confused_pairs": [
+      {
+        "pair": [
+          "application-tracker",
+          "uptime-incident-triage"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "contract-summarizer",
+          "job-posting-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "claim-fact-check"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "copy-editing"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "uptime-incident-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "uptime-incident-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "csv-data-exploration",
+          "email-inbox-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "study-plan-builder",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "health-info-explainer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "health-info-explainer",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      }
+    ],
+    "directed": [
+      {
+        "expected": "job-posting-finder",
+        "got": "contract-summarizer",
+        "count": 1
+      },
+      {
+        "expected": "application-tracker",
+        "got": "uptime-incident-triage",
+        "count": 1
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "ci-failure-diagnosis",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "copy-editing",
+        "got": "application-tracker",
+        "count": 1
+      },
+      {
+        "expected": "uptime-incident-triage",
+        "got": "application-tracker",
+        "count": 1
+      },
+      {
+        "expected": "uptime-incident-triage",
+        "got": "ci-failure-diagnosis",
+        "count": 1
+      },
+      {
+        "expected": "uptime-incident-triage",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "csv-data-exploration",
+        "got": "email-inbox-triage",
+        "count": 1
+      },
+      {
+        "expected": "study-plan-builder",
+        "got": "trip-itinerary-planner",
+        "count": 1
+      },
+      {
+        "expected": "health-info-explainer",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "health-info-explainer",
+        "got": "trip-itinerary-planner",
+        "count": 1
+      }
+    ]
+  },
+  "keyword/old": {
+    "confused_pairs": [
+      {
+        "pair": [
+          "job-posting-finder",
+          "resume-tailoring"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "contract-summarizer",
+          "job-posting-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "csv-data-exploration"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "python-bug-triage",
+          "uptime-incident-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "claim-fact-check"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "study-plan-builder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "copy-editing",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "product-comparison",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "literature-scan",
+          "study-plan-builder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "copy-editing",
+          "health-info-explainer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "health-info-explainer",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "social-post-drafting",
+          "study-plan-builder"
+        ],
+        "count": 1
+      }
+    ],
+    "directed": [
+      {
+        "expected": "job-posting-finder",
+        "got": "resume-tailoring",
+        "count": 1
+      },
+      {
+        "expected": "job-posting-finder",
+        "got": "contract-summarizer",
+        "count": 1
+      },
+      {
+        "expected": "application-tracker",
+        "got": "csv-data-exploration",
+        "count": 1
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "uptime-incident-triage",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "blog-post-drafting",
+        "got": "study-plan-builder",
+        "count": 1
+      },
+      {
+        "expected": "copy-editing",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "product-comparison",
+        "got": "python-bug-triage",
+        "count": 1
+      },
+      {
+        "expected": "study-plan-builder",
+        "got": "literature-scan",
+        "count": 1
+      },
+      {
+        "expected": "health-info-explainer",
+        "got": "copy-editing",
+        "count": 1
+      },
+      {
+        "expected": "health-info-explainer",
+        "got": "python-bug-triage",
+        "count": 1
+      },
+      {
+        "expected": "social-post-drafting",
+        "got": "study-plan-builder",
+        "count": 1
+      }
+    ]
+  },
+  "hierarchical/old": {
+    "confused_pairs": [
+      {
+        "pair": [
+          "job-posting-finder",
+          "resume-tailoring"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "contract-summarizer",
+          "job-posting-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "csv-data-exploration"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "python-bug-triage",
+          "uptime-incident-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "claim-fact-check"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "study-plan-builder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "copy-editing"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "product-comparison",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "literature-scan",
+          "study-plan-builder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "copy-editing",
+          "health-info-explainer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "health-info-explainer",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "social-post-drafting",
+          "study-plan-builder"
+        ],
+        "count": 1
+      }
+    ],
+    "directed": [
+      {
+        "expected": "job-posting-finder",
+        "got": "resume-tailoring",
+        "count": 1
+      },
+      {
+        "expected": "job-posting-finder",
+        "got": "contract-summarizer",
+        "count": 1
+      },
+      {
+        "expected": "application-tracker",
+        "got": "csv-data-exploration",
+        "count": 1
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "uptime-incident-triage",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "blog-post-drafting",
+        "got": "study-plan-builder",
+        "count": 1
+      },
+      {
+        "expected": "copy-editing",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "product-comparison",
+        "got": "python-bug-triage",
+        "count": 1
+      },
+      {
+        "expected": "study-plan-builder",
+        "got": "literature-scan",
+        "count": 1
+      },
+      {
+        "expected": "health-info-explainer",
+        "got": "copy-editing",
+        "count": 1
+      },
+      {
+        "expected": "health-info-explainer",
+        "got": "python-bug-triage",
+        "count": 1
+      },
+      {
+        "expected": "social-post-drafting",
+        "got": "study-plan-builder",
+        "count": 1
+      }
+    ]
+  },
+  "legacy/fresh": {
+    "confused_pairs": [
+      {
+        "pair": [
+          "claim-fact-check",
+          "dependency-vulnerability-review"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "copy-editing",
+          "email-inbox-triage"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "monthly-budget-review",
+          "product-comparison"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "pull-request-review",
+          "python-bug-triage"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "claim-fact-check"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "csv-data-exploration",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "email-inbox-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "health-info-explainer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "job-posting-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "literature-scan",
+          "product-comparison"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "literature-scan"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "dependency-vulnerability-review",
+          "pull-request-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "job-posting-finder",
+          "resume-tailoring"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "study-plan-builder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "job-posting-finder",
+          "study-plan-builder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "product-comparison",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "study-plan-builder",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      }
+    ],
+    "directed": [
+      {
+        "expected": "copy-editing",
+        "got": "email-inbox-triage",
+        "count": 2
+      },
+      {
+        "expected": "monthly-budget-review",
+        "got": "product-comparison",
+        "count": 2
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "pull-request-review",
+        "count": 2
+      },
+      {
+        "expected": "application-tracker",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "blog-post-drafting",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "ci-failure-diagnosis",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "dependency-vulnerability-review",
+        "count": 1
+      },
+      {
+        "expected": "csv-data-exploration",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "dependency-vulnerability-review",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "email-inbox-triage",
+        "got": "ci-failure-diagnosis",
+        "count": 1
+      },
+      {
+        "expected": "health-info-explainer",
+        "got": "application-tracker",
+        "count": 1
+      },
+      {
+        "expected": "job-posting-finder",
+        "got": "ci-failure-diagnosis",
+        "count": 1
+      },
+      {
+        "expected": "literature-scan",
+        "got": "product-comparison",
+        "count": 1
+      },
+      {
+        "expected": "literature-scan",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "pull-request-review",
+        "got": "dependency-vulnerability-review",
+        "count": 1
+      },
+      {
+        "expected": "resume-tailoring",
+        "got": "job-posting-finder",
+        "count": 1
+      },
+      {
+        "expected": "study-plan-builder",
+        "got": "ci-failure-diagnosis",
+        "count": 1
+      },
+      {
+        "expected": "study-plan-builder",
+        "got": "job-posting-finder",
+        "count": 1
+      },
+      {
+        "expected": "trip-itinerary-planner",
+        "got": "product-comparison",
+        "count": 1
+      },
+      {
+        "expected": "trip-itinerary-planner",
+        "got": "study-plan-builder",
+        "count": 1
+      }
+    ]
+  },
+  "keyword/fresh": {
+    "confused_pairs": [
+      {
+        "pair": [
+          "job-posting-finder",
+          "resume-tailoring"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "social-post-drafting"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "literature-scan"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "blog-post-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "pull-request-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "interview-prep"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "contract-summarizer",
+          "health-info-explainer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "copy-editing"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "csv-data-exploration",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "dependency-vulnerability-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "contract-summarizer",
+          "dependency-vulnerability-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "dependency-vulnerability-review",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "email-reply-drafting",
+          "social-post-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "email-reply-drafting",
+          "interview-prep"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "interview-prep",
+          "meeting-time-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "literature-scan",
+          "meeting-time-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "monthly-budget-review",
+          "product-comparison"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "monthly-budget-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "pull-request-review",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "python-bug-triage",
+          "unit-test-writer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "resume-tailoring",
+          "social-post-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "meeting-time-finder",
+          "study-plan-builder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "product-comparison",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "study-plan-builder",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "email-reply-drafting",
+          "uptime-incident-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "trip-itinerary-planner",
+          "uptime-incident-triage"
+        ],
+        "count": 1
+      }
+    ],
+    "directed": [
+      {
+        "expected": "resume-tailoring",
+        "got": "job-posting-finder",
+        "count": 2
+      },
+      {
+        "expected": "application-tracker",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "application-tracker",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "blog-post-drafting",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "blog-post-drafting",
+        "got": "social-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "ci-failure-diagnosis",
+        "got": "pull-request-review",
+        "count": 1
+      },
+      {
+        "expected": "ci-failure-diagnosis",
+        "got": "interview-prep",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "python-bug-triage",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "literature-scan",
+        "count": 1
+      },
+      {
+        "expected": "contract-summarizer",
+        "got": "health-info-explainer",
+        "count": 1
+      },
+      {
+        "expected": "copy-editing",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "csv-data-exploration",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "dependency-vulnerability-review",
+        "got": "ci-failure-diagnosis",
+        "count": 1
+      },
+      {
+        "expected": "dependency-vulnerability-review",
+        "got": "contract-summarizer",
+        "count": 1
+      },
+      {
+        "expected": "email-reply-drafting",
+        "got": "dependency-vulnerability-review",
+        "count": 1
+      },
+      {
+        "expected": "email-reply-drafting",
+        "got": "social-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "email-reply-drafting",
+        "got": "interview-prep",
+        "count": 1
+      },
+      {
+        "expected": "interview-prep",
+        "got": "meeting-time-finder",
+        "count": 1
+      },
+      {
+        "expected": "job-posting-finder",
+        "got": "resume-tailoring",
+        "count": 1
+      },
+      {
+        "expected": "literature-scan",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "meeting-time-finder",
+        "got": "literature-scan",
+        "count": 1
+      },
+      {
+        "expected": "monthly-budget-review",
+        "got": "product-comparison",
+        "count": 1
+      },
+      {
+        "expected": "monthly-budget-review",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "pull-request-review",
+        "count": 1
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "unit-test-writer",
+        "count": 1
+      },
+      {
+        "expected": "resume-tailoring",
+        "got": "social-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "social-post-drafting",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "study-plan-builder",
+        "got": "meeting-time-finder",
+        "count": 1
+      },
+      {
+        "expected": "trip-itinerary-planner",
+        "got": "product-comparison",
+        "count": 1
+      },
+      {
+        "expected": "trip-itinerary-planner",
+        "got": "study-plan-builder",
+        "count": 1
+      },
+      {
+        "expected": "uptime-incident-triage",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "uptime-incident-triage",
+        "got": "trip-itinerary-planner",
+        "count": 1
+      }
+    ]
+  },
+  "hierarchical/fresh": {
+    "confused_pairs": [
+      {
+        "pair": [
+          "job-posting-finder",
+          "resume-tailoring"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "social-post-drafting"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "literature-scan"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "blog-post-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "pull-request-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "interview-prep"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "contract-summarizer",
+          "health-info-explainer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "copy-editing"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "copy-editing",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "csv-data-exploration",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "dependency-vulnerability-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "contract-summarizer",
+          "dependency-vulnerability-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "dependency-vulnerability-review",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "email-reply-drafting",
+          "social-post-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "email-reply-drafting",
+          "interview-prep"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "interview-prep",
+          "meeting-time-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "literature-scan",
+          "meeting-time-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "monthly-budget-review",
+          "product-comparison"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "monthly-budget-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "pull-request-review",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "python-bug-triage",
+          "unit-test-writer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "resume-tailoring",
+          "social-post-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "meeting-time-finder",
+          "study-plan-builder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "product-comparison",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "study-plan-builder",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "email-reply-drafting",
+          "uptime-incident-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "trip-itinerary-planner",
+          "uptime-incident-triage"
+        ],
+        "count": 1
+      }
+    ],
+    "directed": [
+      {
+        "expected": "resume-tailoring",
+        "got": "job-posting-finder",
+        "count": 2
+      },
+      {
+        "expected": "application-tracker",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "application-tracker",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "blog-post-drafting",
+        "got": "social-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "ci-failure-diagnosis",
+        "got": "pull-request-review",
+        "count": 1
+      },
+      {
+        "expected": "ci-failure-diagnosis",
+        "got": "interview-prep",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "python-bug-triage",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "literature-scan",
+        "count": 1
+      },
+      {
+        "expected": "contract-summarizer",
+        "got": "health-info-explainer",
+        "count": 1
+      },
+      {
+        "expected": "copy-editing",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "copy-editing",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "csv-data-exploration",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "dependency-vulnerability-review",
+        "got": "ci-failure-diagnosis",
+        "count": 1
+      },
+      {
+        "expected": "dependency-vulnerability-review",
+        "got": "contract-summarizer",
+        "count": 1
+      },
+      {
+        "expected": "email-reply-drafting",
+        "got": "dependency-vulnerability-review",
+        "count": 1
+      },
+      {
+        "expected": "email-reply-drafting",
+        "got": "social-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "email-reply-drafting",
+        "got": "interview-prep",
+        "count": 1
+      },
+      {
+        "expected": "interview-prep",
+        "got": "meeting-time-finder",
+        "count": 1
+      },
+      {
+        "expected": "job-posting-finder",
+        "got": "resume-tailoring",
+        "count": 1
+      },
+      {
+        "expected": "literature-scan",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "meeting-time-finder",
+        "got": "literature-scan",
+        "count": 1
+      },
+      {
+        "expected": "monthly-budget-review",
+        "got": "product-comparison",
+        "count": 1
+      },
+      {
+        "expected": "monthly-budget-review",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "pull-request-review",
+        "count": 1
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "unit-test-writer",
+        "count": 1
+      },
+      {
+        "expected": "resume-tailoring",
+        "got": "social-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "social-post-drafting",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "study-plan-builder",
+        "got": "meeting-time-finder",
+        "count": 1
+      },
+      {
+        "expected": "trip-itinerary-planner",
+        "got": "product-comparison",
+        "count": 1
+      },
+      {
+        "expected": "trip-itinerary-planner",
+        "got": "study-plan-builder",
+        "count": 1
+      },
+      {
+        "expected": "uptime-incident-triage",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "uptime-incident-triage",
+        "got": "trip-itinerary-planner",
+        "count": 1
+      }
+    ]
+  },
+  "legacy/untuned": {
+    "confused_pairs": [
+      {
+        "pair": [
+          "claim-fact-check",
+          "dependency-vulnerability-review"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "copy-editing",
+          "email-inbox-triage"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "monthly-budget-review",
+          "product-comparison"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "pull-request-review",
+          "python-bug-triage"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "claim-fact-check"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "csv-data-exploration",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "email-inbox-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "health-info-explainer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "job-posting-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "literature-scan",
+          "product-comparison"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "literature-scan"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "dependency-vulnerability-review",
+          "pull-request-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "job-posting-finder",
+          "resume-tailoring"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "study-plan-builder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "job-posting-finder",
+          "study-plan-builder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "product-comparison",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "study-plan-builder",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      }
+    ],
+    "directed": [
+      {
+        "expected": "copy-editing",
+        "got": "email-inbox-triage",
+        "count": 2
+      },
+      {
+        "expected": "monthly-budget-review",
+        "got": "product-comparison",
+        "count": 2
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "pull-request-review",
+        "count": 2
+      },
+      {
+        "expected": "application-tracker",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "blog-post-drafting",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "ci-failure-diagnosis",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "dependency-vulnerability-review",
+        "count": 1
+      },
+      {
+        "expected": "csv-data-exploration",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "dependency-vulnerability-review",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "email-inbox-triage",
+        "got": "ci-failure-diagnosis",
+        "count": 1
+      },
+      {
+        "expected": "health-info-explainer",
+        "got": "application-tracker",
+        "count": 1
+      },
+      {
+        "expected": "job-posting-finder",
+        "got": "ci-failure-diagnosis",
+        "count": 1
+      },
+      {
+        "expected": "literature-scan",
+        "got": "product-comparison",
+        "count": 1
+      },
+      {
+        "expected": "literature-scan",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "pull-request-review",
+        "got": "dependency-vulnerability-review",
+        "count": 1
+      },
+      {
+        "expected": "resume-tailoring",
+        "got": "job-posting-finder",
+        "count": 1
+      },
+      {
+        "expected": "study-plan-builder",
+        "got": "ci-failure-diagnosis",
+        "count": 1
+      },
+      {
+        "expected": "study-plan-builder",
+        "got": "job-posting-finder",
+        "count": 1
+      },
+      {
+        "expected": "trip-itinerary-planner",
+        "got": "product-comparison",
+        "count": 1
+      },
+      {
+        "expected": "trip-itinerary-planner",
+        "got": "study-plan-builder",
+        "count": 1
+      }
+    ]
+  },
+  "keyword/untuned": {
+    "confused_pairs": [
+      {
+        "pair": [
+          "job-posting-finder",
+          "resume-tailoring"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "social-post-drafting"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "literature-scan"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "blog-post-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "pull-request-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "interview-prep"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "contract-summarizer",
+          "health-info-explainer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "copy-editing"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "csv-data-exploration",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "dependency-vulnerability-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "contract-summarizer",
+          "dependency-vulnerability-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "dependency-vulnerability-review",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "email-reply-drafting",
+          "social-post-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "email-reply-drafting",
+          "interview-prep"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "interview-prep",
+          "meeting-time-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "literature-scan",
+          "meeting-time-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "monthly-budget-review",
+          "product-comparison"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "monthly-budget-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "pull-request-review",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "python-bug-triage",
+          "unit-test-writer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "resume-tailoring",
+          "social-post-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "meeting-time-finder",
+          "study-plan-builder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "product-comparison",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "study-plan-builder",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "email-reply-drafting",
+          "uptime-incident-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "trip-itinerary-planner",
+          "uptime-incident-triage"
+        ],
+        "count": 1
+      }
+    ],
+    "directed": [
+      {
+        "expected": "resume-tailoring",
+        "got": "job-posting-finder",
+        "count": 2
+      },
+      {
+        "expected": "application-tracker",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "application-tracker",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "blog-post-drafting",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "blog-post-drafting",
+        "got": "social-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "ci-failure-diagnosis",
+        "got": "pull-request-review",
+        "count": 1
+      },
+      {
+        "expected": "ci-failure-diagnosis",
+        "got": "interview-prep",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "python-bug-triage",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "literature-scan",
+        "count": 1
+      },
+      {
+        "expected": "contract-summarizer",
+        "got": "health-info-explainer",
+        "count": 1
+      },
+      {
+        "expected": "copy-editing",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "csv-data-exploration",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "dependency-vulnerability-review",
+        "got": "ci-failure-diagnosis",
+        "count": 1
+      },
+      {
+        "expected": "dependency-vulnerability-review",
+        "got": "contract-summarizer",
+        "count": 1
+      },
+      {
+        "expected": "email-reply-drafting",
+        "got": "dependency-vulnerability-review",
+        "count": 1
+      },
+      {
+        "expected": "email-reply-drafting",
+        "got": "social-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "email-reply-drafting",
+        "got": "interview-prep",
+        "count": 1
+      },
+      {
+        "expected": "interview-prep",
+        "got": "meeting-time-finder",
+        "count": 1
+      },
+      {
+        "expected": "job-posting-finder",
+        "got": "resume-tailoring",
+        "count": 1
+      },
+      {
+        "expected": "literature-scan",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "meeting-time-finder",
+        "got": "literature-scan",
+        "count": 1
+      },
+      {
+        "expected": "monthly-budget-review",
+        "got": "product-comparison",
+        "count": 1
+      },
+      {
+        "expected": "monthly-budget-review",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "pull-request-review",
+        "count": 1
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "unit-test-writer",
+        "count": 1
+      },
+      {
+        "expected": "resume-tailoring",
+        "got": "social-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "social-post-drafting",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "study-plan-builder",
+        "got": "meeting-time-finder",
+        "count": 1
+      },
+      {
+        "expected": "trip-itinerary-planner",
+        "got": "product-comparison",
+        "count": 1
+      },
+      {
+        "expected": "trip-itinerary-planner",
+        "got": "study-plan-builder",
+        "count": 1
+      },
+      {
+        "expected": "uptime-incident-triage",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "uptime-incident-triage",
+        "got": "trip-itinerary-planner",
+        "count": 1
+      }
+    ]
+  },
+  "hierarchical/untuned": {
+    "confused_pairs": [
+      {
+        "pair": [
+          "job-posting-finder",
+          "resume-tailoring"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "social-post-drafting"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "literature-scan"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "application-tracker",
+          "blog-post-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "pull-request-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "interview-prep"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "contract-summarizer",
+          "health-info-explainer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "blog-post-drafting",
+          "copy-editing"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "copy-editing",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "csv-data-exploration",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "ci-failure-diagnosis",
+          "dependency-vulnerability-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "contract-summarizer",
+          "dependency-vulnerability-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "dependency-vulnerability-review",
+          "email-reply-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "email-reply-drafting",
+          "social-post-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "email-reply-drafting",
+          "interview-prep"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "interview-prep",
+          "meeting-time-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "literature-scan",
+          "meeting-time-finder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "monthly-budget-review",
+          "product-comparison"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "claim-fact-check",
+          "monthly-budget-review"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "pull-request-review",
+          "python-bug-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "python-bug-triage",
+          "unit-test-writer"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "resume-tailoring",
+          "social-post-drafting"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "meeting-time-finder",
+          "study-plan-builder"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "product-comparison",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "study-plan-builder",
+          "trip-itinerary-planner"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "email-reply-drafting",
+          "uptime-incident-triage"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "trip-itinerary-planner",
+          "uptime-incident-triage"
+        ],
+        "count": 1
+      }
+    ],
+    "directed": [
+      {
+        "expected": "resume-tailoring",
+        "got": "job-posting-finder",
+        "count": 2
+      },
+      {
+        "expected": "application-tracker",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "application-tracker",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "blog-post-drafting",
+        "got": "social-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "ci-failure-diagnosis",
+        "got": "pull-request-review",
+        "count": 1
+      },
+      {
+        "expected": "ci-failure-diagnosis",
+        "got": "interview-prep",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "python-bug-triage",
+        "count": 1
+      },
+      {
+        "expected": "claim-fact-check",
+        "got": "literature-scan",
+        "count": 1
+      },
+      {
+        "expected": "contract-summarizer",
+        "got": "health-info-explainer",
+        "count": 1
+      },
+      {
+        "expected": "copy-editing",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "copy-editing",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "csv-data-exploration",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "dependency-vulnerability-review",
+        "got": "ci-failure-diagnosis",
+        "count": 1
+      },
+      {
+        "expected": "dependency-vulnerability-review",
+        "got": "contract-summarizer",
+        "count": 1
+      },
+      {
+        "expected": "email-reply-drafting",
+        "got": "dependency-vulnerability-review",
+        "count": 1
+      },
+      {
+        "expected": "email-reply-drafting",
+        "got": "social-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "email-reply-drafting",
+        "got": "interview-prep",
+        "count": 1
+      },
+      {
+        "expected": "interview-prep",
+        "got": "meeting-time-finder",
+        "count": 1
+      },
+      {
+        "expected": "job-posting-finder",
+        "got": "resume-tailoring",
+        "count": 1
+      },
+      {
+        "expected": "literature-scan",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "meeting-time-finder",
+        "got": "literature-scan",
+        "count": 1
+      },
+      {
+        "expected": "monthly-budget-review",
+        "got": "product-comparison",
+        "count": 1
+      },
+      {
+        "expected": "monthly-budget-review",
+        "got": "claim-fact-check",
+        "count": 1
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "pull-request-review",
+        "count": 1
+      },
+      {
+        "expected": "python-bug-triage",
+        "got": "unit-test-writer",
+        "count": 1
+      },
+      {
+        "expected": "resume-tailoring",
+        "got": "social-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "social-post-drafting",
+        "got": "blog-post-drafting",
+        "count": 1
+      },
+      {
+        "expected": "study-plan-builder",
+        "got": "meeting-time-finder",
+        "count": 1
+      },
+      {
+        "expected": "trip-itinerary-planner",
+        "got": "product-comparison",
+        "count": 1
+      },
+      {
+        "expected": "trip-itinerary-planner",
+        "got": "study-plan-builder",
+        "count": 1
+      },
+      {
+        "expected": "uptime-incident-triage",
+        "got": "email-reply-drafting",
+        "count": 1
+      },
+      {
+        "expected": "uptime-incident-triage",
+        "got": "trip-itinerary-planner",
+        "count": 1
+      }
+    ]
+  },
   "near_duplicate_pairs": []
 }

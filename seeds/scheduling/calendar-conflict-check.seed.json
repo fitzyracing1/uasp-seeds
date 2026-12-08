@@ -12,6 +12,14 @@
     "agenda",
     "busy"
   ],
+  "category": "scheduling",
+  "triggers": [
+    "check my calendar for problems",
+    "do any events overlap",
+    "is my day too full",
+    "look for double bookings",
+    "review my upcoming schedule"
+  ],
   "required_permissions": [
     "calendar.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "WTziR7G9ieaAdg98rQ4FWc6ApXTf/gL8odmQFvIKsKd+tDgKotxlh1k9IL1puzItFadzaOPLrELXkTbK3Q9GDA=="
+    "value": "FjWXZp642TlTf/ElVXED084fOyLWguvvVraWI++/CxjIohBLOws0QMkBvaL0fgk8/r5SZM5ups82YUzOWXduAQ=="
   }
 }

@@ -12,6 +12,14 @@
     "membership",
     "bills"
   ],
+  "category": "finance",
+  "triggers": [
+    "what am I subscribed to",
+    "find recurring payments I forgot",
+    "which memberships can I cancel",
+    "review my monthly bills for waste",
+    "list streaming and app charges"
+  ],
   "required_permissions": [
     "finance.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "jsxwydhcM+Jvn6BcRPmLNiOUfjOKHkqZ+gju0iHJr5fedeBwhcdst4WE+eC9+1UAXy2xqkqRjDPrAhUrcEOsAg=="
+    "value": "y4hpkWkRDXwjj9ALfiss4gG7RI70R1s345+F0IT7fEABBS279PP3SK8qwk7R+Js6ph2i7qd72/fYoc8nn836Ag=="
   }
 }

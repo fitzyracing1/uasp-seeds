@@ -13,6 +13,14 @@
     "destination",
     "holiday"
   ],
+  "category": "travel",
+  "triggers": [
+    "plan my vacation",
+    "build an itinerary for a city",
+    "what should I see and do on my trip",
+    "organize a multi-day travel plan",
+    "suggest things to do at a destination"
+  ],
   "required_permissions": [
     "web.read"
   ],
@@ -26,6 +34,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "wJGb/ZeBhQPvREM1QHENGtf2yeFu/I2fMS3wTTu3LrcF0ht0f4bmQSGBtXA0LEVYu08MDaZNBnFjM4GlA47RDQ=="
+    "value": "Bpm1kLjG2+7jVoQtSlcUKSdZiHabwAoBrHQoZDCRCPbwJrglpGgzWFMYEWDhwLyjFb/Sz5wqEH570WornD/hBw=="
   }
 }

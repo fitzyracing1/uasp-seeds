@@ -12,6 +12,14 @@
     "misinformation",
     "accuracy"
   ],
+  "category": "research",
+  "triggers": [
+    "is this statement true",
+    "verify a claim with sources",
+    "fact check something I read",
+    "debunk a rumor",
+    "check whether these statistics are accurate"
+  ],
   "required_permissions": [
     "web.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "puKEIpQiAvFtnX8LuZDrwiLEFJ24cwpdsHMGkj/+oMSH6CHpToCTtABANTvbAod2szyofo2EUThHcv68Up67Aw=="
+    "value": "zUBL0hat3e6hpwzMK7fWHjwyRXlC2RFmrQnBOk/tUElSb9DNn3B7OrROsJcHfomke256+lkuLdsy2GIsN0IWDQ=="
   }
 }

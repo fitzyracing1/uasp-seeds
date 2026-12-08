@@ -13,6 +13,14 @@
     "red",
     "flaky"
   ],
+  "category": "ci",
+  "triggers": [
+    "my build is failing",
+    "why is the pipeline red",
+    "explain this workflow failure",
+    "tests fail only in continuous integration",
+    "debug a failing github action"
+  ],
   "required_permissions": [
     "github.read"
   ],
@@ -26,6 +34,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "Y9uPJxTU5sy5ZwBSc5jxDaADaSw9ifzZDCCvOWxDIDIY5qOM/UwNCyA7B9rfsJD/dfoXsCB2qkHTvkJgYBqxCg=="
+    "value": "M2u4TbW0Q/vKhb4cwTfQ70ex1oVD04Kz3IamVPm1JgIUhCBNNl67ShEqcOFufpw30ObNn+X5oXxbjee7yj/CDg=="
   }
 }

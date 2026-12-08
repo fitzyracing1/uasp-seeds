@@ -12,6 +12,14 @@
     "fares",
     "airport"
   ],
+  "category": "travel",
+  "triggers": [
+    "find me flights",
+    "compare airfare options",
+    "cheapest way to fly somewhere",
+    "best airline and layover choice",
+    "search plane tickets for specific dates"
+  ],
   "required_permissions": [
     "web.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "i41OR/9AUtN2AS301FNs+tDDRIJ5WbcGGN+5BpUrJZSPbiGKX4eqIGF9nwnZAZks+fHBlJATRm4ylLzPTJTOAw=="
+    "value": "p+0ApoDwNzQSbSjZw5A/KT9QNEvViporFCn302337zpTuePb7rX8+wy03Q0mlugvvTt/Ja91hGpmdVii0gSmCg=="
   }
 }

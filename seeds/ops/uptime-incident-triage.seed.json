@@ -13,6 +13,14 @@
     "on-call",
     "pager"
   ],
+  "category": "operations",
+  "triggers": [
+    "our service is down",
+    "production is broken and users are affected",
+    "investigate an outage",
+    "alerts are firing, what now",
+    "figure out what caused the downtime"
+  ],
   "required_permissions": [
     "logs.read"
   ],
@@ -26,6 +34,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "atl3mOwRjpghSdNmSurBe7PnXMVz8fwGWiw7AOIfBPLPmDXAQk7TManTSZDMkpgiF7yXp/fPwaqD39jYkEp3BQ=="
+    "value": "W8qAeGTRDlWUt7mfPZPpZH78Fdcfjut6feQ29gScBUDT+zMbmlbJ2gNTaOv+N4NiIldbJuqbbtXwP6/qkxnxDg=="
   }
 }

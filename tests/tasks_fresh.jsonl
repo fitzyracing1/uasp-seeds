@@ -1,0 +1,147 @@
+{"id": "api-docs-writer-fresh-1", "seed_id": "api-docs-writer", "set": "fresh", "task": "frontend devs need to know which routes exist and what they return"}
+{"id": "api-docs-writer-fresh-2", "seed_id": "api-docs-writer", "set": "fresh", "task": "write docstrings for every public method in this module"}
+{"id": "api-docs-writer-fresh-3", "seed_id": "api-docs-writer", "set": "fresh", "task": "generate a reference page for our graphql schema"}
+{"id": "application-tracker-fresh-1", "seed_id": "application-tracker", "set": "fresh", "task": "who still owes me an answer after I sent my materials in"}
+{"id": "application-tracker-fresh-2", "seed_id": "application-tracker", "set": "fresh", "task": "mark Datadog as second round and note the date"}
+{"id": "application-tracker-fresh-3", "seed_id": "application-tracker", "set": "fresh", "task": "give me a rundown of my search so far, how many rejections and so on"}
+{"id": "blog-post-drafting-fresh-1", "seed_id": "blog-post-drafting", "set": "fresh", "task": "i want to write something for my website about my first year freelancing"}
+{"id": "blog-post-drafting-fresh-2", "seed_id": "blog-post-drafting", "set": "fresh", "task": "put together a long form piece from my voice memo transcript"}
+{"id": "blog-post-drafting-fresh-3", "seed_id": "blog-post-drafting", "set": "fresh", "task": "need a post about why I switched editors, funny but useful"}
+{"id": "calendar-conflict-check-fresh-1", "seed_id": "calendar-conflict-check", "set": "fresh", "task": "is my schedule realistic next week"}
+{"id": "calendar-conflict-check-fresh-2", "seed_id": "calendar-conflict-check", "set": "fresh", "task": "tell me if any of my appointments clash"}
+{"id": "calendar-conflict-check-fresh-3", "seed_id": "calendar-conflict-check", "set": "fresh", "task": "look through tomorrow and see if I can actually make all of it"}
+{"id": "ci-failure-diagnosis-fresh-1", "seed_id": "ci-failure-diagnosis", "set": "fresh", "task": "the checks on my branch turned red after I rebased"}
+{"id": "ci-failure-diagnosis-fresh-2", "seed_id": "ci-failure-diagnosis", "set": "fresh", "task": "why did the nightly job time out"}
+{"id": "ci-failure-diagnosis-fresh-3", "seed_id": "ci-failure-diagnosis", "set": "fresh", "task": "tests were green yesterday and nothing changed, what broke the build"}
+{"id": "claim-fact-check-fresh-1", "seed_id": "claim-fact-check", "set": "fresh", "task": "my uncle says vaccines cause this, is there anything behind that"}
+{"id": "claim-fact-check-fresh-2", "seed_id": "claim-fact-check", "set": "fresh", "task": "I read that bitcoin uses more power than argentina, real or not"}
+{"id": "claim-fact-check-fresh-3", "seed_id": "claim-fact-check", "set": "fresh", "task": "verify this quote people attribute to Einstein"}
+{"id": "contract-summarizer-fresh-1", "seed_id": "contract-summarizer", "set": "fresh", "task": "my new employer sent over an offer letter with a bunch of legalese"}
+{"id": "contract-summarizer-fresh-2", "seed_id": "contract-summarizer", "set": "fresh", "task": "what am I agreeing to in this app's terms of service"}
+{"id": "contract-summarizer-fresh-3", "seed_id": "contract-summarizer", "set": "fresh", "task": "boil down this twelve page vendor agreement for me"}
+{"id": "copy-editing-fresh-1", "seed_id": "copy-editing", "set": "fresh", "task": "there are probably a ton of mistakes in my essay, clean it up"}
+{"id": "copy-editing-fresh-2", "seed_id": "copy-editing", "set": "fresh", "task": "this email sounds too harsh, soften it without changing the point"}
+{"id": "copy-editing-fresh-3", "seed_id": "copy-editing", "set": "fresh", "task": "shorten this paragraph and keep the meaning"}
+{"id": "cover-letter-drafting-fresh-1", "seed_id": "cover-letter-drafting", "set": "fresh", "task": "the application also asks for a letter explaining why I want to work there"}
+{"id": "cover-letter-drafting-fresh-2", "seed_id": "cover-letter-drafting", "set": "fresh", "task": "write a short note to the hiring team about my fit for the designer position"}
+{"id": "cover-letter-drafting-fresh-3", "seed_id": "cover-letter-drafting", "set": "fresh", "task": "i need a few paragraphs introducing myself for this internship"}
+{"id": "csv-data-exploration-fresh-1", "seed_id": "csv-data-exploration", "set": "fresh", "task": "I exported our survey results, what do the responses look like"}
+{"id": "csv-data-exploration-fresh-2", "seed_id": "csv-data-exploration", "set": "fresh", "task": "find odd values in this table of orders"}
+{"id": "csv-data-exploration-fresh-3", "seed_id": "csv-data-exploration", "set": "fresh", "task": "summarize the columns in this excel sheet and spot outliers"}
+{"id": "dependency-vulnerability-review-fresh-1", "seed_id": "dependency-vulnerability-review", "set": "fresh", "task": "github is warning me about a bunch of packages, which ones matter"}
+{"id": "dependency-vulnerability-review-fresh-2", "seed_id": "dependency-vulnerability-review", "set": "fresh", "task": "is log4j a problem for my java project"}
+{"id": "dependency-vulnerability-review-fresh-3", "seed_id": "dependency-vulnerability-review", "set": "fresh", "task": "check whether my requirements file has anything risky"}
+{"id": "dockerfile-review-fresh-1", "seed_id": "dockerfile-review", "set": "fresh", "task": "can you look at my compose setup, the containers keep restarting"}
+{"id": "dockerfile-review-fresh-2", "seed_id": "dockerfile-review", "set": "fresh", "task": "build takes forever every time I change one file"}
+{"id": "dockerfile-review-fresh-3", "seed_id": "dockerfile-review", "set": "fresh", "task": "make this image smaller and safer"}
+{"id": "email-inbox-triage-fresh-1", "seed_id": "email-inbox-triage", "set": "fresh", "task": "too much mail piled up while I was on vacation, where do I even start"}
+{"id": "email-inbox-triage-fresh-2", "seed_id": "email-inbox-triage", "set": "fresh", "task": "which messages are people actually waiting on me for"}
+{"id": "email-inbox-triage-fresh-3", "seed_id": "email-inbox-triage", "set": "fresh", "task": "sort out the junk from the real stuff in my gmail"}
+{"id": "email-reply-drafting-fresh-1", "seed_id": "email-reply-drafting", "set": "fresh", "task": "my boss asked if I can take on another project, say no nicely"}
+{"id": "email-reply-drafting-fresh-2", "seed_id": "email-reply-drafting", "set": "fresh", "task": "compose an answer to this customer complaint"}
+{"id": "email-reply-drafting-fresh-3", "seed_id": "email-reply-drafting", "set": "fresh", "task": "write back to the hiring manager confirming Tuesday at 3"}
+{"id": "expense-categorizer-fresh-1", "seed_id": "expense-categorizer", "set": "fresh", "task": "I need my receipts organized for my accountant"}
+{"id": "expense-categorizer-fresh-2", "seed_id": "expense-categorizer", "set": "fresh", "task": "label each of these charges as personal or business"}
+{"id": "expense-categorizer-fresh-3", "seed_id": "expense-categorizer", "set": "fresh", "task": "turn my card statement into a ledger with categories"}
+{"id": "flight-search-comparison-fresh-1", "seed_id": "flight-search-comparison", "set": "fresh", "task": "what's the best way to get from NYC to Madrid in june"}
+{"id": "flight-search-comparison-fresh-2", "seed_id": "flight-search-comparison", "set": "fresh", "task": "should I fly out of Providence or Logan to save money"}
+{"id": "flight-search-comparison-fresh-3", "seed_id": "flight-search-comparison", "set": "fresh", "task": "compare Delta and JetBlue for my trip to Austin"}
+{"id": "git-conflict-resolver-fresh-1", "seed_id": "git-conflict-resolver", "set": "fresh", "task": "git says there are unmerged paths and I'm scared to touch anything"}
+{"id": "git-conflict-resolver-fresh-2", "seed_id": "git-conflict-resolver", "set": "fresh", "task": "pulling from upstream left weird arrows all over my files"}
+{"id": "git-conflict-resolver-fresh-3", "seed_id": "git-conflict-resolver", "set": "fresh", "task": "two of us edited the same function, how do we combine it"}
+{"id": "github-sponsors-growth-fresh-1", "seed_id": "github-sponsors-growth", "set": "fresh", "task": "how do open source maintainers actually make money from their libraries"}
+{"id": "github-sponsors-growth-fresh-2", "seed_id": "github-sponsors-growth", "set": "fresh", "task": "set up a donate button and thank-you tiers for my project"}
+{"id": "github-sponsors-growth-fresh-3", "seed_id": "github-sponsors-growth", "set": "fresh", "task": "companies use my package but nobody supports me, what can I do"}
+{"id": "health-info-explainer-fresh-1", "seed_id": "health-info-explainer", "set": "fresh", "task": "why do I get dizzy when I stand up quickly"}
+{"id": "health-info-explainer-fresh-2", "seed_id": "health-info-explainer", "set": "fresh", "task": "what is the difference between type 1 and type 2 diabetes"}
+{"id": "health-info-explainer-fresh-3", "seed_id": "health-info-explainer", "set": "fresh", "task": "is it normal to feel exhausted after a flu shot"}
+{"id": "interview-prep-fresh-1", "seed_id": "interview-prep", "set": "fresh", "task": "they're putting me through a panel next week and I'm nervous"}
+{"id": "interview-prep-fresh-2", "seed_id": "interview-prep", "set": "fresh", "task": "ask me tough questions about my last project like an interviewer would"}
+{"id": "interview-prep-fresh-3", "seed_id": "interview-prep", "set": "fresh", "task": "how do I talk about being laid off when they ask"}
+{"id": "job-posting-finder-fresh-1", "seed_id": "job-posting-finder", "set": "fresh", "task": "anyone hiring a staff-level rust person who can work from home"}
+{"id": "job-posting-finder-fresh-2", "seed_id": "job-posting-finder", "set": "fresh", "task": "i'd like to see what roles are out there for someone with my background"}
+{"id": "job-posting-finder-fresh-3", "seed_id": "job-posting-finder", "set": "fresh", "task": "scour the web for new listings in climate tech startups"}
+{"id": "learn-by-flashcards-fresh-1", "seed_id": "learn-by-flashcards", "set": "fresh", "task": "help me remember the bones of the human body"}
+{"id": "learn-by-flashcards-fresh-2", "seed_id": "learn-by-flashcards", "set": "fresh", "task": "create practice questions from my lecture slides"}
+{"id": "learn-by-flashcards-fresh-3", "seed_id": "learn-by-flashcards", "set": "fresh", "task": "drill me on capital cities"}
+{"id": "literature-scan-fresh-1", "seed_id": "literature-scan", "set": "fresh", "task": "what do people know about why transformers forget things in long contexts"}
+{"id": "literature-scan-fresh-2", "seed_id": "literature-scan", "set": "fresh", "task": "I need five solid sources on microplastics in drinking water"}
+{"id": "literature-scan-fresh-3", "seed_id": "literature-scan", "set": "fresh", "task": "has anyone published on quantizing models below four bits"}
+{"id": "log-anomaly-review-fresh-1", "seed_id": "log-anomaly-review", "set": "fresh", "task": "the server output is full of red lines, what matters"}
+{"id": "log-anomaly-review-fresh-2", "seed_id": "log-anomaly-review", "set": "fresh", "task": "something weird happened at 3am according to the monitoring, dig into it"}
+{"id": "log-anomaly-review-fresh-3", "seed_id": "log-anomaly-review", "set": "fresh", "task": "find repeating failures in this text file from the app"}
+{"id": "meeting-notes-summarizer-fresh-1", "seed_id": "meeting-notes-summarizer", "set": "fresh", "task": "I recorded our planning session, make sense of it"}
+{"id": "meeting-notes-summarizer-fresh-2", "seed_id": "meeting-notes-summarizer", "set": "fresh", "task": "pull out who agreed to do what from this call recording text"}
+{"id": "meeting-notes-summarizer-fresh-3", "seed_id": "meeting-notes-summarizer", "set": "fresh", "task": "recap yesterday's team sync from these scribbles"}
+{"id": "meeting-time-finder-fresh-1", "seed_id": "meeting-time-finder", "set": "fresh", "task": "what slot works for a sync with the Tokyo team"}
+{"id": "meeting-time-finder-fresh-2", "seed_id": "meeting-time-finder", "set": "fresh", "task": "pick three times next week for a coffee chat with a mentor"}
+{"id": "meeting-time-finder-fresh-3", "seed_id": "meeting-time-finder", "set": "fresh", "task": "I need to book 45 minutes with Sara, she's in Berlin"}
+{"id": "monthly-budget-review-fresh-1", "seed_id": "monthly-budget-review", "set": "fresh", "task": "i feel broke and don't know why, look at my bank history"}
+{"id": "monthly-budget-review-fresh-2", "seed_id": "monthly-budget-review", "set": "fresh", "task": "break down what I spent on food versus rent this month"}
+{"id": "monthly-budget-review-fresh-3", "seed_id": "monthly-budget-review", "set": "fresh", "task": "am I saving enough based on my latest statements"}
+{"id": "newsletter-digest-fresh-1", "seed_id": "newsletter-digest", "set": "fresh", "task": "I subscribe to too many mailing lists, tell me what mattered"}
+{"id": "newsletter-digest-fresh-2", "seed_id": "newsletter-digest", "set": "fresh", "task": "give me the highlights from this week's tech briefings"}
+{"id": "newsletter-digest-fresh-3", "seed_id": "newsletter-digest", "set": "fresh", "task": "scan the morning brew emails and give me two minutes of reading"}
+{"id": "packing-list-builder-fresh-1", "seed_id": "packing-list-builder", "set": "fresh", "task": "heading to a wedding in Mexico for four days, what do I bring"}
+{"id": "packing-list-builder-fresh-2", "seed_id": "packing-list-builder", "set": "fresh", "task": "i'm going camping this weekend and always forget something"}
+{"id": "packing-list-builder-fresh-3", "seed_id": "packing-list-builder", "set": "fresh", "task": "what should go in my bag for a ski trip"}
+{"id": "performance-profiling-fresh-1", "seed_id": "performance-profiling", "set": "fresh", "task": "the app freezes whenever I load a big file"}
+{"id": "performance-profiling-fresh-2", "seed_id": "performance-profiling", "set": "fresh", "task": "something in this code is using way too much cpu"}
+{"id": "performance-profiling-fresh-3", "seed_id": "performance-profiling", "set": "fresh", "task": "can we make this endpoint respond faster, it takes four seconds"}
+{"id": "price-drop-watch-fresh-1", "seed_id": "price-drop-watch", "set": "fresh", "task": "should I buy the new MacBook now or hold off until black friday"}
+{"id": "price-drop-watch-fresh-2", "seed_id": "price-drop-watch", "set": "fresh", "task": "alert me if these headphones get cheaper"}
+{"id": "price-drop-watch-fresh-3", "seed_id": "price-drop-watch", "set": "fresh", "task": "is this a real discount or was it always this price"}
+{"id": "product-comparison-fresh-1", "seed_id": "product-comparison", "set": "fresh", "task": "should I buy the iPad or a Surface for note taking"}
+{"id": "product-comparison-fresh-2", "seed_id": "product-comparison", "set": "fresh", "task": "help me choose between these three standing desks"}
+{"id": "product-comparison-fresh-3", "seed_id": "product-comparison", "set": "fresh", "task": "which robot vacuum has the best reviews for pet hair"}
+{"id": "pull-request-review-fresh-1", "seed_id": "pull-request-review", "set": "fresh", "task": "a coworker asked me to take a look at their changes, can you go first"}
+{"id": "pull-request-review-fresh-2", "seed_id": "pull-request-review", "set": "fresh", "task": "does this patch look safe to land"}
+{"id": "pull-request-review-fresh-3", "seed_id": "pull-request-review", "set": "fresh", "task": "give honest comments on my latest commit series before I ask for a review"}
+{"id": "python-bug-triage-fresh-1", "seed_id": "python-bug-triage", "set": "fresh", "task": "pandas keeps raising ValueError when I merge these two frames"}
+{"id": "python-bug-triage-fresh-2", "seed_id": "python-bug-triage", "set": "fresh", "task": "my code works on my laptop but throws an AttributeError in production"}
+{"id": "python-bug-triage-fresh-3", "seed_id": "python-bug-triage", "set": "fresh", "task": "something is wrong with this recursion, it never stops"}
+{"id": "readme-writer-fresh-1", "seed_id": "readme-writer", "set": "fresh", "task": "new contributors keep asking how to run the project, document it"}
+{"id": "readme-writer-fresh-2", "seed_id": "readme-writer", "set": "fresh", "task": "my package page on GitHub looks empty"}
+{"id": "readme-writer-fresh-3", "seed_id": "readme-writer", "set": "fresh", "task": "write the intro and examples for this cli tool"}
+{"id": "refactor-planner-fresh-1", "seed_id": "refactor-planner", "set": "fresh", "task": "this class does way too much, how should I split it"}
+{"id": "refactor-planner-fresh-2", "seed_id": "refactor-planner", "set": "fresh", "task": "the codebase has copy pasted logic everywhere, what's a safe way to consolidate"}
+{"id": "refactor-planner-fresh-3", "seed_id": "refactor-planner", "set": "fresh", "task": "I inherited a spaghetti project and want to tame it step by step"}
+{"id": "release-notes-writer-fresh-1", "seed_id": "release-notes-writer", "set": "fresh", "task": "we're about to ship 1.4, summarize what's different for customers"}
+{"id": "release-notes-writer-fresh-2", "seed_id": "release-notes-writer", "set": "fresh", "task": "what changed between these two tags"}
+{"id": "release-notes-writer-fresh-3", "seed_id": "release-notes-writer", "set": "fresh", "task": "write the what's new blurb for the app store update"}
+{"id": "reply-to-social-thread-fresh-1", "seed_id": "reply-to-social-thread", "set": "fresh", "task": "someone replied to my post disagreeing with me, what should I say"}
+{"id": "reply-to-social-thread-fresh-2", "seed_id": "reply-to-social-thread", "set": "fresh", "task": "there's a big conversation under my announcement and I want to join in"}
+{"id": "reply-to-social-thread-fresh-3", "seed_id": "reply-to-social-thread", "set": "fresh", "task": "a stranger asked a question under my post, answer for me"}
+{"id": "resume-tailoring-fresh-1", "seed_id": "resume-tailoring", "set": "fresh", "task": "this posting wants kubernetes experience, rephrase my past work to show that"}
+{"id": "resume-tailoring-fresh-2", "seed_id": "resume-tailoring", "set": "fresh", "task": "polish the way my work history reads for a platform role"}
+{"id": "resume-tailoring-fresh-3", "seed_id": "resume-tailoring", "set": "fresh", "task": "i'm applying to a startup, rewrite my summary section to match what they ask for"}
+{"id": "salary-negotiation-fresh-1", "seed_id": "salary-negotiation", "set": "fresh", "task": "I got a second offer and want to leverage it with my current employer"}
+{"id": "salary-negotiation-fresh-2", "seed_id": "salary-negotiation", "set": "fresh", "task": "how to ask for more money without sounding greedy"}
+{"id": "salary-negotiation-fresh-3", "seed_id": "salary-negotiation", "set": "fresh", "task": "is it okay to counter their first number"}
+{"id": "secret-leak-review-fresh-1", "seed_id": "secret-leak-review", "set": "fresh", "task": "i think I pasted my aws key into a public commit"}
+{"id": "secret-leak-review-fresh-2", "seed_id": "secret-leak-review", "set": "fresh", "task": "look through my project history for anything sensitive that shouldn't be there"}
+{"id": "secret-leak-review-fresh-3", "seed_id": "secret-leak-review", "set": "fresh", "task": "how do I make sure no passwords are in my code"}
+{"id": "social-post-drafting-fresh-1", "seed_id": "social-post-drafting", "set": "fresh", "task": "i shipped a new feature today and want to tell people"}
+{"id": "social-post-drafting-fresh-2", "seed_id": "social-post-drafting", "set": "fresh", "task": "draft something witty about monday mornings for my followers"}
+{"id": "social-post-drafting-fresh-3", "seed_id": "social-post-drafting", "set": "fresh", "task": "turn this changelog into a few short posts"}
+{"id": "sql-query-helper-fresh-1", "seed_id": "sql-query-helper", "set": "fresh", "task": "how do I find users who signed up but never ordered"}
+{"id": "sql-query-helper-fresh-2", "seed_id": "sql-query-helper", "set": "fresh", "task": "turn this english question into a query against my orders table"}
+{"id": "sql-query-helper-fresh-3", "seed_id": "sql-query-helper", "set": "fresh", "task": "what's the difference between left join and inner join here"}
+{"id": "study-plan-builder-fresh-1", "seed_id": "study-plan-builder", "set": "fresh", "task": "I have a bar exam in four months and no idea how to pace myself"}
+{"id": "study-plan-builder-fresh-2", "seed_id": "study-plan-builder", "set": "fresh", "task": "map out how to get fluent in spanish by next summer"}
+{"id": "study-plan-builder-fresh-3", "seed_id": "study-plan-builder", "set": "fresh", "task": "I want to pick up statistics for my new job in the fall"}
+{"id": "subscription-audit-fresh-1", "seed_id": "subscription-audit", "set": "fresh", "task": "what automatic payments are coming out of my account"}
+{"id": "subscription-audit-fresh-2", "seed_id": "subscription-audit", "set": "fresh", "task": "find the stuff I signed up for and forgot about"}
+{"id": "subscription-audit-fresh-3", "seed_id": "subscription-audit", "set": "fresh", "task": "am I paying for both Hulu and Disney plus"}
+{"id": "threat-modeling-fresh-1", "seed_id": "threat-modeling", "set": "fresh", "task": "what are the ways someone could attack my payment flow"}
+{"id": "threat-modeling-fresh-2", "seed_id": "threat-modeling", "set": "fresh", "task": "we're adding file uploads, what risks should I think about"}
+{"id": "threat-modeling-fresh-3", "seed_id": "threat-modeling", "set": "fresh", "task": "review the design of my api for security gaps before we build it"}
+{"id": "trip-itinerary-planner-fresh-1", "seed_id": "trip-itinerary-planner", "set": "fresh", "task": "we have a long weekend in Rome, what's the best way to spend it"}
+{"id": "trip-itinerary-planner-fresh-2", "seed_id": "trip-itinerary-planner", "set": "fresh", "task": "put together a plan for our honeymoon in Bali"}
+{"id": "trip-itinerary-planner-fresh-3", "seed_id": "trip-itinerary-planner", "set": "fresh", "task": "i'm visiting Chicago for three days, what's worth seeing"}
+{"id": "unit-test-writer-fresh-1", "seed_id": "unit-test-writer", "set": "fresh", "task": "I changed the pricing function and want a safety net before refactoring"}
+{"id": "unit-test-writer-fresh-2", "seed_id": "unit-test-writer", "set": "fresh", "task": "what cases am I not checking in this validator"}
+{"id": "unit-test-writer-fresh-3", "seed_id": "unit-test-writer", "set": "fresh", "task": "get me to 90 percent on this module"}
+{"id": "uptime-incident-triage-fresh-1", "seed_id": "uptime-incident-triage", "set": "fresh", "task": "customers are emailing that checkout is broken right now"}
+{"id": "uptime-incident-triage-fresh-2", "seed_id": "uptime-incident-triage", "set": "fresh", "task": "we're seeing a spike in 502s from the load balancer"}
+{"id": "uptime-incident-triage-fresh-3", "seed_id": "uptime-incident-triage", "set": "fresh", "task": "the database is unreachable and the app is timing out"}

@@ -12,6 +12,14 @@
     "explain",
     "doctor"
   ],
+  "category": "health",
+  "triggers": [
+    "explain a medical term",
+    "what causes these symptoms",
+    "is this normal for my body",
+    "how does this medication work",
+    "general information about a health condition"
+  ],
   "required_permissions": [
     "web.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "fQariZnPaDV2z3j6EnLSTqV2NKWaSUuA1PF9Amp7/m6p26WtPrjfq9TyyTcZLRypaYmcFbt97UW48b6VxP9NDw=="
+    "value": "gWA10HGiUcer1owIeQZw11qCiWkU9TZt7sSLHgk+CE1HRzQsBLrJlYMEQBzAY7rc6o7muR5HXhC3Z4vfWVk+CQ=="
   }
 }

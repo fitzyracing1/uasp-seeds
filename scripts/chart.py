@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Draw results/walls.png from results/walls.csv (+ results/scale_probe.csv if present)."""
+"""Draw results/walls.png: the old router's curve against the new one, plus the speed probe.
+
+Reads results/walls.csv, results/walls_embed.csv (optional, local only) and results/scale_probe.csv.
+"""
 import csv
 import sys
 from pathlib import Path
@@ -16,44 +19,55 @@ def read(p):
     return list(csv.DictReader(p.open())) if p.exists() else []
 
 
+def series(rows, router, taskset, col):
+    pts = sorted((int(r["seeds"]), float(r[col]) * 100) for r in rows if r["router"] == router and r["taskset"] == taskset)
+    return [p[0] for p in pts], [p[1] for p in pts]
+
+
+STYLES = [
+    ("legacy", "old", "0.2 router, old tasks", "tab:gray", "o--"),
+    ("legacy", "untuned", "0.2 router, fresh frozen tasks", "tab:red", "o-"),
+    ("keyword", "old", "0.3 router, old tasks (guided tuning)", "tab:olive", "s--"),
+    ("keyword", "untuned", "0.3 router, fresh frozen tasks (wall metric)", "tab:blue", "s-"),
+    ("embed", "untuned", "0.3 + embeddings (optional, local), fresh", "tab:green", "^-"),
+]
+
+
 def main() -> int:
-    rows = read(ROOT / "results" / "walls.csv")
+    rows = read(ROOT / "results" / "walls.csv") + read(ROOT / "results" / "walls_embed.csv")
     probe = read(ROOT / "results" / "scale_probe.csv")
-    fig, axes = plt.subplots(1, 2 if probe else 1, figsize=(12 if probe else 6.5, 4.6))
-    ax = axes[0] if probe else axes
-    x = [int(r["seeds"]) for r in rows]
-    for col, label, style in [("top1", "top-1 accuracy", "o-"), ("top3", "top-3 accuracy", "s--"),
-                              ("no_seed_share", "no seed returned", "^:")]:
-        ax.plot(x, [float(r[col]) * 100 for r in rows], style, label=label)
-        for xi, r in zip(x, rows):
-            ax.annotate(f"{float(r[col]) * 100:.0f}%", (xi, float(r[col]) * 100), textcoords="offset points",
-                        xytext=(0, 7), ha="center", fontsize=8)
-    ax.axhline(85, color="red", linewidth=1, linestyle="-.")
-    ax.text(x[0], 93, "wall: top-1 < 85% for 2 batches in a row", color="red", fontsize=8)
-    ax.set_xlabel("seeds in library (one point per batch)")
-    ax.set_ylabel("% of held-out tasks")
-    ax.set_title("Router accuracy vs seed count (uasp@d9184db, unchanged)")
-    ax.set_ylim(0, 105)
-    ax.set_xticks(x)
-    ax.grid(alpha=0.3)
-    ax.legend(loc="center right")
+    fig, axes = plt.subplots(1, 3, figsize=(17, 5))
+    for ax, col, title in ((axes[0], "top1", "Top-1 accuracy"), (axes[1], "top3", "Top-3 accuracy")):
+        for router, ts, label, color, style in STYLES:
+            x, y = series(rows, router, ts, col)
+            if not x:
+                continue
+            ax.plot(x, y, style, color=color, label=label)
+            ax.annotate(f"{y[-1]:.0f}%", (x[-1], y[-1]), textcoords="offset points", xytext=(8, -3), fontsize=8, color=color)
+        if col == "top1":
+            ax.axhline(85, color="red", linewidth=1, linestyle="-.")
+            ax.text(24, 87, "wall: top-1 < 85% for 2 batches", color="red", fontsize=8)
+        ax.set_title(f"{title} vs seed count")
+        ax.set_xlabel("seeds in library (one point per batch)")
+        ax.set_ylabel("% of held-out tasks")
+        ax.set_ylim(0, 100)
+        ax.set_xlim(20, 58)
+        ax.set_xticks(sorted({int(r["seeds"]) for r in rows}))
+        ax.grid(alpha=0.3)
+    axes[0].legend(loc="lower left", fontsize=7)
     if probe:
-        ax2 = axes[1]
+        ax2 = axes[2]
         px = [int(r["seeds"]) for r in probe]
-        ax2.plot(px, [float(r["recommend_ms_mean"]) for r in probe], "o-", label="recommend, ms per call")
+        ax2.plot(px, [float(r["legacy_ms_mean"]) for r in probe], "o--", color="tab:gray", label="0.2 router, ms/call")
+        ax2.plot(px, [float(r["keyword_ms_mean"]) for r in probe], "s-", color="tab:blue", label="0.3 router, ms/call")
         ax2.axhline(50, color="red", linewidth=1, linestyle="-.")
         ax2.text(px[0], 53, "wall: 50 ms", color="red", fontsize=8)
         ax2.set_xscale("log")
+        ax2.set_yscale("log")
         ax2.set_xlabel("seeds (synthetic clones, log scale)")
-        ax2.set_ylabel("ms per recommend call")
+        ax2.set_ylabel("ms per recommend call (log)")
         ax2.set_title("Speed probe (not real seeds)")
-        ax3 = ax2.twinx()
-        ax3.plot(px, [float(r["load_s"]) for r in probe], "s--", color="tab:green", label="load + verify, s")
-        ax3.axhline(2, color="tab:green", linewidth=1, linestyle=":")
-        ax3.set_ylabel("seconds to load + verify")
-        h1, l1 = ax2.get_legend_handles_labels()
-        h2, l2 = ax3.get_legend_handles_labels()
-        ax2.legend(h1 + h2, l1 + l2, loc="upper left")
+        ax2.legend(loc="upper left", fontsize=8)
         ax2.grid(alpha=0.3)
     fig.tight_layout()
     out = ROOT / "results" / "walls.png"

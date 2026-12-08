@@ -12,6 +12,14 @@
     "layers",
     "deployment"
   ],
+  "category": "devops",
+  "triggers": [
+    "improve my docker setup",
+    "why is my container image so big",
+    "review this dockerfile",
+    "speed up docker builds",
+    "harden a container configuration"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "jDBJSlX556kD7s11Jv8Y4W556EgFaMTyx6FuOlbvLNdCfoBxcVetXhiqTEYb1Roztwtxvc+Ch0Y94QbJwnTsBg=="
+    "value": "fh8AFH4m2OvxPW44kl6o/iZPN+e6L3t1QUtOoofG2jq2Ud+/5DI/3J4WAGlxZexwbroxbGtxeX5z1tRg2iM8AQ=="
   }
 }

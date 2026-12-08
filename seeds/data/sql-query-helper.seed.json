@@ -13,6 +13,14 @@
     "tables",
     "sqlite"
   ],
+  "category": "data-analysis",
+  "triggers": [
+    "write a database query",
+    "help with sql",
+    "how do I join these tables",
+    "get counts grouped by something from a table",
+    "fix a slow or wrong query"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -26,6 +34,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "GI8oze2KKrqfRsnWWQYnIuaaAM7zNkxD70dKjbs/gf1VnnXs5r4Y+TeCtzAqnuWhoei7ss0aOzmJBdsF/50/DA=="
+    "value": "UrRtbRYKrRxxReAAlW8h4bDZ0RcXk4dzzoReUuAjKYNe8Tj/qOFND7zv/vtRjIQUBEiIJlxwGXLUUq+V3QMICQ=="
   }
 }

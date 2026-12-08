@@ -12,6 +12,14 @@
     "free",
     "appointment"
   ],
+  "category": "scheduling",
+  "triggers": [
+    "find a time that works for everyone",
+    "when can we all meet",
+    "propose slots for a call across time zones",
+    "pick a good time to talk with someone",
+    "check when I'm free to meet"
+  ],
   "required_permissions": [
     "calendar.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "4r+xDIUmA6h6ZDOdrH2gkYo28x2yfXDu9iekZVFHvatsOJNMYp68Am1jXDjyvms4b11UTt7MxPWHpgXu19t6DA=="
+    "value": "ChnM6SXP1h2CrIpSwRkyeeyeLxi2Fiwr4LXn0+hRWGjdc6ugn7XlN0WNGUfRZEoPxaWj3NMzw+iTpp97aWt1AA=="
   }
 }

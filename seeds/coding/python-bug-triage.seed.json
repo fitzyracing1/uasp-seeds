@@ -13,6 +13,14 @@
     "fix",
     "stack"
   ],
+  "category": "coding",
+  "triggers": [
+    "my python code is broken",
+    "debug this exception",
+    "why does this function fail",
+    "find the cause of this traceback",
+    "my program crashes with an error"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -27,6 +35,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "JPJvcE4xRoje9IGM1tTkusIDySYgN//zqC8EYdD/rF9aFbLRm7AXUqEM3bVLw1QnMelhRWyVaaUzNY9vzsNaBw=="
+    "value": "k9edaOd453fY0EitHauJiLXxLawKxIlrSYNTGwwMgB040QY+eQNLP2j5XdtXrJ7oTRuXEkxOHAaV5yNZfdzuDQ=="
   }
 }
