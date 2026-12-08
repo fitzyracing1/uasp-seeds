@@ -13,6 +13,14 @@
     "tone",
     "copyedit"
   ],
+  "category": "writing",
+  "triggers": [
+    "fix the grammar in my text",
+    "proofread this",
+    "make my writing clearer",
+    "rewrite this to sound more professional",
+    "tidy up the wording and typos"
+  ],
   "required_permissions": [],
   "instructions": [
     "Keep the author's meaning and voice; fix errors before restyling.",
@@ -24,6 +32,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "h6a0z0rQUCEndmFWKqOboRnBiL2H3+Ha1tztc/efVIJRt2WqezI/vxxrhGuTX51NDQB0I0tOVXSKRXTUyLj+AQ=="
+    "value": "o5wtqRPnz1RW+IW8JosmowaXPejRrUx96TNlYJq/ByobcJH/inMYu72zdQ5KE3u4vzOdY/f9aqGsua8JenMLDg=="
   }
 }

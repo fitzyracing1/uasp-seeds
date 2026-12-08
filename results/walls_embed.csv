@@ -1,0 +1,7 @@
+batch,seeds,router,taskset,tasks,top1,top3,no_seed_share,confused_pairs,recommend_ms_mean,recommend_ms_p95
+1,25,embed,old,75,0.8667,0.92,0.0533,6,8.651,11.102
+1,25,embed,fresh,75,0.52,0.72,0.1333,25,5.287,8.387
+1,25,embed,untuned,75,0.52,0.72,0.1333,25,0.412,0.485
+2,49,embed,old,147,0.8299,0.9456,0.0204,22,3.65,6.998
+2,49,embed,fresh,147,0.6054,0.7755,0.0408,49,3.816,6.618
+2,49,embed,untuned,147,0.6054,0.7755,0.0408,49,0.767,0.905

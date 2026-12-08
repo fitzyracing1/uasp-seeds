@@ -11,6 +11,14 @@
     "applying",
     "pitch"
   ],
+  "category": "career",
+  "triggers": [
+    "write a cover letter",
+    "draft a letter to accompany my application",
+    "introduce myself to a hiring team",
+    "explain why I'm a good fit in a letter",
+    "personal statement for a position"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -24,6 +32,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "dN0rSzxHO+V0E5qHiEAcMvj55g/m928dq6wmPycRxYL/CBuzBK1FeHg4mq9NZbFQBG+BLOK73Ghoe/OMDtl2Dg=="
+    "value": "zeU2ZQFZURqR0ydNjdgzvbZo4d06z1oHIaEnoDsfk/A8DNYhNQSF0iCcWsepA1dUgmQpwQIKtupvBvay+mdIDQ=="
   }
 }

@@ -1,5 +1,6 @@
 """Repo-level checks: every seed is signed, trusted, locked and clean; tasks are well formed."""
 import csv
+import hashlib
 import json
 import re
 import subprocess
@@ -12,8 +13,9 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from benchmark import DETERMINISTIC, measure, verify_all  # noqa: E402
-from common import load_and_verify, read_batches, read_json, read_tasks, seed_files, TIMINGS  # noqa: E402
+from benchmark import DETERMINISTIC, measure_batch, verify_all  # noqa: E402
+from common import (FRESH_SHA, TASKS_FRESH, TIMINGS, load_and_verify, read_batches, read_fresh_tasks,  # noqa: E402
+                    read_json, read_tasks, seed_files)
 from uasp.permissions import is_high_risk  # noqa: E402
 
 
@@ -41,7 +43,7 @@ def test_signed_by_the_test_key_only(verdicts):
 def test_no_seed_needs_a_high_risk_permission(verdicts):
     for sid, v in verdicts.items():
         for perm in v.loaded.seed.required_permissions:
-            assert not is_high_risk(perm) or perm == "email.read", (sid, perm)
+            assert not is_high_risk(perm), (sid, perm)
 
 
 def test_every_seed_states_a_guard_against_acting_without_owner_ok(verdicts):
@@ -70,14 +72,56 @@ def test_batches_manifest_covers_every_seed_once(verdicts):
     assert sorted(ids) == sorted(verdicts)
 
 
+def _norm(text: str) -> str:
+    return " ".join(re.findall(r"[a-z0-9]+", text.lower()))
+
+
+def test_fresh_task_set_is_frozen_and_complete(verdicts):
+    assert hashlib.sha256(TASKS_FRESH.read_bytes()).hexdigest() == FRESH_SHA.read_text().split()[0]
+    counts = Counter(t["seed_id"] for t in read_fresh_tasks())
+    assert set(counts) >= set(batch_ids(1, 2)) and set(counts.values()) == {3}
+
+
+def batch_ids(*batches):
+    m = read_batches()
+    return [sid for b in batches for sid in m[str(b)]]
+
+
+def test_every_seed_has_category_and_triggers(verdicts):
+    for sid, v in verdicts.items():
+        seed = v.loaded.seed
+        assert seed.category, sid
+        assert 4 <= len(seed.triggers) <= 12, sid
+
+
+def test_triggers_do_not_copy_held_out_task_text(verdicts):
+    """A trigger must not be a held-out task (or contain one), and must not nearly repeat one."""
+    tasks = read_tasks() + read_fresh_tasks()
+    for t in tasks:
+        task_words = set(_norm(t["task"]).split())
+        seed = verdicts[t["seed_id"]].loaded.seed
+        for trig in seed.triggers:
+            n_trig, n_task = _norm(trig), _norm(t["task"])
+            assert n_task not in n_trig, (t["id"], trig)
+            if len(n_trig.split()) >= 4:  # very short phrases like 'proofread this' are naturally contained in tasks
+                assert n_trig not in n_task, (t["id"], trig)
+            words = set(n_trig.split())
+            assert len(words & task_words) / len(words | task_words) < 0.7, (t["id"], trig)
+
+
 def test_benchmark_reproduces_logged_results(verdicts):
-    batches, tasks, timings = read_batches(), read_tasks(), read_json(TIMINGS, {})
+    batches, old, fresh, timings = read_batches(), read_tasks(), read_fresh_tasks(), read_json(TIMINGS, {})
     rows = list(csv.DictReader((ROOT / "results" / "walls.csv").open()))
-    assert len(rows) == len(batches)
-    for b, logged in enumerate(rows, 1):
-        got = measure(b, verdicts, batches, tasks, timings)["row"]
-        for col in DETERMINISTIC:
-            assert float(got[col]) == pytest.approx(float(logged[col])), (b, col)
+    logged = {(r["batch"], r["router"], r["taskset"]): r for r in rows}
+    seen = set()
+    for b in range(1, len(batches) + 1):
+        got_rows, _ = measure_batch(b, verdicts, batches, old, fresh, timings)
+        for got in got_rows:
+            k = (str(got["batch"]), got["router"], got["taskset"])
+            seen.add(k)
+            for col in DETERMINISTIC:
+                assert float(got[col]) == pytest.approx(float(logged[k][col])), (k, col)
+    assert seen == set(logged)
 
 
 def test_no_private_key_material_committed():

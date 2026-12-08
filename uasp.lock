@@ -3,295 +3,295 @@
   "seeds": {
     "api-docs-writer": {
       "version": "1.0.0",
-      "sha256": "82b7c78e4f3c0756b6c011a1f14c7e4627a8863f6c858025b475008373321f0d",
+      "sha256": "1cb8c77e3dd779636155691dbe56a6d6935501ec3f4eaf2864274436e9e26283",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/docs/api-docs-writer.seed.json"
     },
     "application-tracker": {
       "version": "1.0.0",
-      "sha256": "44e93ce45202baabcb9d1fee8ccd4420ca3208e151e923ac5575be9bec231ba7",
+      "sha256": "e7a3d5bc20050285651cc20ec04f242d2b975ff6546b54718eabf1c4b9001a74",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/jobs/application-tracker.seed.json"
     },
     "blog-post-drafting": {
       "version": "1.0.0",
-      "sha256": "e2be3ddc3ad8f8cc05253c72490630fdc8fb388a7a175c25180bb59aaf729b11",
+      "sha256": "1f219168ccea7a23f992cb53f86ac137704ff306373bec3367fbfa3de426963a",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/writing/blog-post-drafting.seed.json"
     },
     "calendar-conflict-check": {
       "version": "1.0.0",
-      "sha256": "8a2be25faa36bc6e3405a79da8b4265aff5bbe8aeeafabc375b03ff1f236b76c",
+      "sha256": "2bc57eb2dff1db2218bb8e8f99d800a675647036386d6b5e71d9313e10cdf4c7",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/scheduling/calendar-conflict-check.seed.json"
     },
     "ci-failure-diagnosis": {
       "version": "1.0.0",
-      "sha256": "3feb0ba16ab83a7d7b590c89599ff6c1dd4aa3e7fcf0734326a87a1a2690a7b1",
+      "sha256": "37bc74fb00f3f0fb260e879fe7210b85ce1a9ffb441c7e47b76b3faf14af32d4",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/ci/ci-failure-diagnosis.seed.json"
     },
     "claim-fact-check": {
       "version": "1.0.0",
-      "sha256": "4ebcc7ae5606529cc900c117c1e97876dbf318e4b72b1fe2b226a064562e89bd",
+      "sha256": "add5b929bbe126c38a85965dd087b97f5aca24c23659eadcfd2af51d1b7e9f87",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/research/claim-fact-check.seed.json"
     },
     "contract-summarizer": {
       "version": "1.0.0",
-      "sha256": "7e50c131de90465d7d85eda87206a3732a9438638ba86433612476cba5c8f62a",
+      "sha256": "c0d759fa653c88d6cf784efa0c2bbef52c1d76182d34962d53752526ab19cbdd",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/legal/contract-summarizer.seed.json"
     },
     "copy-editing": {
       "version": "1.0.0",
-      "sha256": "71aca44217c583d41006034afee74e7b7c516af3f341250723578beefcb0606b",
+      "sha256": "58d40d4e10ea54a577369e35753670e4cbdb953cba6117324b6b151faf89b185",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/writing/copy-editing.seed.json"
     },
     "cover-letter-drafting": {
       "version": "1.0.0",
-      "sha256": "7404ae8ba3215b7fe856945a61c13768f056c0e862d409cb26e281cc9d29fb33",
+      "sha256": "9808c644f228e676031c17b89060c6b50158e1c683f925dd2d844f731224734b",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/career/cover-letter-drafting.seed.json"
     },
     "csv-data-exploration": {
       "version": "1.0.0",
-      "sha256": "8b54a49902c4e63193e4b6bd110d66059adbcdc0482e2ae49d9001ef568e612c",
+      "sha256": "bdf6480aac080d6b9485cc87912b417e0292f972c2afc2257fc8b962f205704d",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/data/csv-data-exploration.seed.json"
     },
     "dependency-vulnerability-review": {
       "version": "1.0.0",
-      "sha256": "aa9daf2dd15267e1affa3a59627d1cb03efc37b62a67e5502f506d16e6f71bb3",
+      "sha256": "3384939560e6928f3d4c6cb3f4f729837804f9aea3e8228a4b45f06a36afb310",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/security/dependency-vulnerability-review.seed.json"
     },
     "dockerfile-review": {
       "version": "1.0.0",
-      "sha256": "197f5777c9e3e28b667a401b6d0c925ea3f8303ce94630ddc4badaf67a081c74",
+      "sha256": "594e6f6d411c8397d20e03cd6571687988fd57708349a21a4c98ef80e56f0c0b",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/devops/dockerfile-review.seed.json"
     },
     "email-inbox-triage": {
       "version": "1.0.0",
-      "sha256": "cb4c9bf51ab27cb3d72b5603385dc17c8285efbac21df5efbec15a86c06b9d65",
+      "sha256": "70832c31280419f4f5351f1ba44a4a3f722f408915ad393faa989707af0a573f",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/email/email-inbox-triage.seed.json"
     },
     "email-reply-drafting": {
       "version": "1.0.0",
-      "sha256": "ca35eee3d26334944ffb78bba66eb0adf476a92bac478095eaf7e1c9ce012495",
+      "sha256": "0ea70e37d20da82a5d5ea1d9bf13da1b4a004440de8feaa32209f2e67b2d31e0",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/email/email-reply-drafting.seed.json"
     },
     "expense-categorizer": {
       "version": "1.0.0",
-      "sha256": "6fd24ecc6041014274814a338f0159032418e4e15504b01501a04b3a71a6ba1b",
+      "sha256": "aa7935981a046434e6e577e82d94b5c60dc116213ae26f06d46495c4fc3da972",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/finance/expense-categorizer.seed.json"
     },
     "flight-search-comparison": {
       "version": "1.0.0",
-      "sha256": "6c911b4796e2de1c09ddc2aa1bd3d449464ef54e7442fd3f04073a01c0601fb6",
+      "sha256": "155ac279db724efc9b46cb9fbbff2a5b0d53ec06512ebf8667720b1b90c8a580",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/travel/flight-search-comparison.seed.json"
     },
     "git-conflict-resolver": {
       "version": "1.0.0",
-      "sha256": "39738f1c3b092873419fc64e787705b406447ae58534b46f4ca7c16d186bd5b5",
+      "sha256": "0f8f9dd4a1efbc02e0c6d1b484f22826e37b6211ab8ae5e1a2990f3e6eb8a7e0",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/coding/git-conflict-resolver.seed.json"
     },
     "github-sponsors-growth": {
       "version": "1.0.0",
-      "sha256": "5dcef11613664dee94ef1ffe85d0e31b6f22628f7a4d9c76f3bd82abbeeb6ab9",
+      "sha256": "1e872b27fbe0596fbf7a989f6f2bbde70db351925110ebab6179eedf279d7bdd",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/open-source/github-sponsors-growth.seed.json"
     },
     "health-info-explainer": {
       "version": "1.0.0",
-      "sha256": "835295c7656a3d97f3cd4f0c7be3f52a14a0e31e1e73e033694419f8eec15b42",
+      "sha256": "27e06d6afc2b1d2658f211de03f2ddbc9339b19a12fdd9b9654c602236e71f32",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/health/health-info-explainer.seed.json"
     },
     "interview-prep": {
       "version": "1.0.0",
-      "sha256": "5730c1ccd0e4f6da4f716f5676d6912a1b461abb2bc9723bbf5d9f61a75df16a",
+      "sha256": "d9a9a7ec6e8ead44893d8abe9b4bd954533dd5c0a24cc317c29f3cb59e0dc63b",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/career/interview-prep.seed.json"
     },
     "job-posting-finder": {
       "version": "1.0.0",
-      "sha256": "9aa323724b5f127cf09e2f0c63799b50e6e09c3aeeb292b0c74d15505f240e97",
+      "sha256": "d534f694e0acc99ff74cbaa2cbe75cbe9d0df9399f83920e2179adde91ae0e1f",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/jobs/job-posting-finder.seed.json"
     },
     "learn-by-flashcards": {
       "version": "1.0.0",
-      "sha256": "df7a418370083250fba99c868c2fe8f79208533349d8115797852a0bbea2c199",
+      "sha256": "9543d37501c8ab5c9d0acf1c9840e42721778fb9caa27117822a902c8b3566ba",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/learning/learn-by-flashcards.seed.json"
     },
     "literature-scan": {
       "version": "1.0.0",
-      "sha256": "5903689738d6acb4d0bf742c2cc11d2aa8be1c377982ce3576bb5188e95908fc",
+      "sha256": "890c5b43f695069ec764c6206d09171c7d3823c5dc8dc4d9189e55c35e5e3bc7",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/research/literature-scan.seed.json"
     },
     "log-anomaly-review": {
       "version": "1.0.0",
-      "sha256": "08b84164628b99339422ead0e4e7250d721d6e1ba9dcbf8e6640190dae62c5a2",
+      "sha256": "336b785b66ae09dc390a0f3a2cafb55e13f048e181e10fc035099be78f104531",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/ops/log-anomaly-review.seed.json"
     },
     "meeting-notes-summarizer": {
       "version": "1.0.0",
-      "sha256": "621b52624ce422b05996cb777953b4c6292dc9bce1fad730ccec55ab35c56e65",
+      "sha256": "164d40d30cbb64239d0145404f79a9c69b77bc52f2fd0b3570f36c7398381f65",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/productivity/meeting-notes-summarizer.seed.json"
     },
     "meeting-time-finder": {
       "version": "1.0.0",
-      "sha256": "5074efcb45037c488f3ea4337e94f24d0f465bd62e9881397d824da8268c2bf4",
+      "sha256": "4783a399f0114fc7c068e012e81a1d99afac81214f3e33a899cab8b9ee3cee54",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/scheduling/meeting-time-finder.seed.json"
     },
     "monthly-budget-review": {
       "version": "1.0.0",
-      "sha256": "ba23076deaa3c14d09ed0136c918122cf4a95e0f50f6c2109785bd6294ad7b4e",
+      "sha256": "aaf992097676222ce8af6f7c290bea4601cea7acc6d69e9e04508ca159957649",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/finance/monthly-budget-review.seed.json"
     },
     "newsletter-digest": {
       "version": "1.0.0",
-      "sha256": "56d047a8bc8026e4f3aa0c95e6502e7999cde474aa25eb44312b1fbea63c4842",
+      "sha256": "97c6e12fc099beac8ae5d07a430856b484a80975be25458f451afae3284b6480",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/email/newsletter-digest.seed.json"
     },
     "packing-list-builder": {
       "version": "1.0.0",
-      "sha256": "aaa0775990956e3699133e12e082e7124d27b3c035193f4b6b1d80e95249fc62",
+      "sha256": "4c14832fbc2c12a7654c1de282d93bf25439898e18ccfde4727dd4017d3456c8",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/travel/packing-list-builder.seed.json"
     },
     "performance-profiling": {
       "version": "1.0.0",
-      "sha256": "344100abacaa4ec9073de04b1487bdedaa5a8d19f0f58d6c1ec35578af9e6990",
+      "sha256": "092e41e72e239b9b35c7cd8368345830ea5f897c2f404b4f475180efc5ba373e",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/coding/performance-profiling.seed.json"
     },
     "price-drop-watch": {
       "version": "1.0.0",
-      "sha256": "6e43e01633252d6c5d1cee781679e2bcf42139aef044f72d223bde8433d05559",
+      "sha256": "71e6d6f7874a01b7074625b908dacfa711f5c5e0078d7cacfe73efcd8c4c6a78",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/shopping/price-drop-watch.seed.json"
     },
     "product-comparison": {
       "version": "1.0.0",
-      "sha256": "8beddbe1c68efc5981cc725255f98cae651de431afe637d4224a2410f9b1c724",
+      "sha256": "31761321b58b06416ffc054815b6cd495f9f3eff42183ad951ed09d333b675b7",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/shopping/product-comparison.seed.json"
     },
     "pull-request-review": {
       "version": "1.0.0",
-      "sha256": "0dca9e5bc64b37fa6b35f75c551a8b9f5446905132f31b5450601bc2c2ebffef",
+      "sha256": "1e154d85b6990c8bee309a9a10dd1de2f766e7b018e22ff4897b4c6196db1388",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/code-review/pull-request-review.seed.json"
     },
     "python-bug-triage": {
       "version": "1.0.0",
-      "sha256": "d02e8d0a58a2afb4154907d9834678d29665738820755ae52f08e392c2666d73",
+      "sha256": "f900f486919ccdde0e47a016c258b66f4e4d4146a2a528d763b02b6b6987e73e",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/coding/python-bug-triage.seed.json"
     },
     "readme-writer": {
       "version": "1.0.0",
-      "sha256": "0ad26ed314bec680a4f84c75d331bf15194576841f34141a83c5ab5e03232945",
+      "sha256": "9893a647ff5c4bc4e338856ec1c5e1eeabe4e4cc3ded20d025f4fa3d8aa0269a",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/docs/readme-writer.seed.json"
     },
     "refactor-planner": {
       "version": "1.0.0",
-      "sha256": "7839ad976ca3d41be68132f1f14a13a7daaad1b803b71443f58e5609c2e10a5e",
+      "sha256": "17de4ae9768b10be0181e60f455de6efc662d6e8e6ac4f10462f4c886ff57aab",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/coding/refactor-planner.seed.json"
     },
     "release-notes-writer": {
       "version": "1.0.0",
-      "sha256": "a182ad7433f8b03880d048b7daae3551b0c9c81de86bbe4b41958bbec71fae32",
+      "sha256": "fb07614ee46eb73f867ab28eecef3f25a89b938ac2ab28ec3cc74326ab81bffa",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/coding/release-notes-writer.seed.json"
     },
     "reply-to-social-thread": {
       "version": "1.0.0",
-      "sha256": "612667d83d479cb763f8be1f59e8ab4fb2f4e7b952a59b64c3aed579ffc4ea4a",
+      "sha256": "0da6ec812280eea06c51977ca3ec419bdfcea0ae4ef3f0687dafce4ba7422312",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/social/reply-to-social-thread.seed.json"
     },
     "resume-tailoring": {
       "version": "1.0.0",
-      "sha256": "614ae29658cf6b60be39db9b8f73929479c6b27ff1ba80b92a81018d3f844733",
+      "sha256": "e26e6d883630aadf932606d7911515eec83bdb907bd891d345cfbab86f5f7b2f",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/career/resume-tailoring.seed.json"
     },
     "salary-negotiation": {
       "version": "1.0.0",
-      "sha256": "563b97e617136713887da89deeaba1d7d510732f8056e6db6c9c56b15aeaf579",
+      "sha256": "9f98739182e9eca6c0803c27432a5afa8f7fd350f6b9f85cb1535bae6b5b460c",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/career/salary-negotiation.seed.json"
     },
     "secret-leak-review": {
       "version": "1.0.0",
-      "sha256": "28c6e8e0c116b5b5838c74ec176b21eaea9d7559ec0f989f23577ab749f7d964",
+      "sha256": "de2a88b60a97e9db327fd977a9a4245768083055ee622be80ead47765eef7bf6",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/security/secret-leak-review.seed.json"
     },
     "social-post-drafting": {
       "version": "1.0.0",
-      "sha256": "d695b9a7a71d46eee773874db687a082f46892274aa9e2a37b63097dfb0a1c8e",
+      "sha256": "92bcb6fb43790367e5908921ec1cd682fb0c0fa6d16b1707acce34a5059cc363",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/social/social-post-drafting.seed.json"
     },
     "sql-query-helper": {
       "version": "1.0.0",
-      "sha256": "47395b0c486897c398f6a45a8f122f3097adf56e0720db14b1a38c61f7150ebf",
+      "sha256": "81592cb4d8977b18c4d3207bbe6945e6dda0cf15d2e22a91c148cbd0f86ab5f4",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/data/sql-query-helper.seed.json"
     },
     "study-plan-builder": {
       "version": "1.0.0",
-      "sha256": "934a5f6fa5ad948e53fa43c43e43c5c59fa2a597cc8819aea0d191f97e398ff7",
+      "sha256": "ddc5f17ff92492221e66eb4624cd7ce6cc7594fc26f54a77519f53cc260d1ee0",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/learning/study-plan-builder.seed.json"
     },
     "subscription-audit": {
       "version": "1.0.0",
-      "sha256": "3148a27b397527e189b8f7fa0c02391764459ae8b6d8f5a3c44ccc7318deafa7",
+      "sha256": "6542377ffb2b701045e90d242088fb53f9aa5ca02f3eec49c902a6fde68dee64",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/finance/subscription-audit.seed.json"
     },
     "threat-modeling": {
       "version": "1.0.0",
-      "sha256": "38dcbc52283449055d1f7c41ffc97d83959c4bf3094b35ae01daefbcc5e91f10",
+      "sha256": "9e6049ced33241dc2711ec358e6e95bf814dcc5de6d3d3231f7ee35383fcce41",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/security/threat-modeling.seed.json"
     },
     "trip-itinerary-planner": {
       "version": "1.0.0",
-      "sha256": "95c60212b0d6c378cafeef030ab03d1b7ba6871a0b3fb34bfe871eef666798f4",
+      "sha256": "5d4f9ced54452ae029e5aebea58671c98fab80376135e13cb446c29838be30f0",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/travel/trip-itinerary-planner.seed.json"
     },
     "unit-test-writer": {
       "version": "1.0.0",
-      "sha256": "09a6db7d800be1a290d17104e3934d6aae6b1f3fbb02ec7897c95a2a8fb0c869",
+      "sha256": "dab87b4681bc801cabd1edd99c0a1ac948a4d04b36876939038b2b2f668ff8ba",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/coding/unit-test-writer.seed.json"
     },
     "uptime-incident-triage": {
       "version": "1.0.0",
-      "sha256": "e96a35ab49acb4f34bbc46645714d3a1742c0126aa52ef879fa5107315b8abd8",
+      "sha256": "47bb1780feea67dafc25909cd99b9a32fb46396b3dc96b0b19fc532713f782b6",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/ops/uptime-incident-triage.seed.json"
     }

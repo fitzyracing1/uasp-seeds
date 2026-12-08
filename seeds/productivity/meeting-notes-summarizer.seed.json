@@ -12,6 +12,14 @@
     "summary",
     "recap"
   ],
+  "category": "productivity",
+  "triggers": [
+    "summarize this meeting",
+    "extract action items from a transcript",
+    "write up what was decided",
+    "turn my notes into minutes",
+    "who is responsible for what after the call"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "3Ywjq9BQrqarolbluv+f1e7guGeVQsoZskpWURByXiWXMROvZIhTvGLAYwhBZJdhOaWaeReHQ3HWzYu8YZxHAA=="
+    "value": "/ne+YnYvttGYtTuyTNqM7xW5bY6dHxG97YutU6Q11QlHERaf4a54VQ5E23ipeG8feq9zGZgWKo1X5UmQNbZKCg=="
   }
 }

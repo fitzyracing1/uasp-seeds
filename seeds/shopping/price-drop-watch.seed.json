@@ -13,6 +13,14 @@
     "history",
     "coupon"
   ],
+  "category": "shopping",
+  "triggers": [
+    "is this a good price",
+    "should I wait for a sale",
+    "track the price of an item",
+    "find a cheaper deal",
+    "has this product been discounted before"
+  ],
   "required_permissions": [
     "web.read"
   ],
@@ -26,6 +34,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "iURXsHeom7vlTlsLW5xJca22355znYyq/tkbgVIVxjni6KFZMCPxh/vnrxEmWSirIm0EvimemK1fdOSEstDzAg=="
+    "value": "tCxubNkBoH1RoEtIs4Jfu0zPZnsd1lEggkhykP6CPIx2u3MOR+Kz4w8wikXPHTgkoTPq+rhSnaplREZPB4xeCQ=="
   }
 }

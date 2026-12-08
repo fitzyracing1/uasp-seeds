@@ -12,6 +12,14 @@
     "simplify",
     "modularize"
   ],
+  "category": "coding",
+  "triggers": [
+    "clean up messy code",
+    "restructure my project safely",
+    "reduce duplication in my codebase",
+    "split a huge function",
+    "plan how to improve legacy code"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "QCxefxYgFRM9YrkSXrEi25/5YJB34C1Ra5oJem+Zyyn/CYD7+h6eQ/B42xYgBb0nPKUO+7aJLZnD16IkOcxtBA=="
+    "value": "eKLxWwJbH7OwaVpG/9Kd4/eYArMBA1heyoKvaPottCsR46Wdqu81duIQHxR4WL4+Mxi50BHKIJtlNEi9pWoSAA=="
   }
 }

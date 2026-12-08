@@ -13,6 +13,14 @@
     "revision",
     "curriculum"
   ],
+  "category": "learning",
+  "triggers": [
+    "make me a learning schedule",
+    "how do I prepare for an exam",
+    "create a roadmap to master a skill",
+    "plan my studying week by week",
+    "help me learn something new on a deadline"
+  ],
   "required_permissions": [],
   "instructions": [
     "Ask for the goal, the deadline, the current level and hours available per week.",
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "Y+9Mx62TR4HeFH70wNuDFdMTSpHC719gz/onNhHApcyTS2RzLO3yCZGBpiPqEnvxzrcS5d5H86Zyu4ZnEMjNCA=="
+    "value": "mEQrf2EKZA69lFDCk5wBtr4dIbjtyeSBUZMA27mXuJZtPckh642Oxev9ZThg6nOOwKW/iyoLtk/zTNDxOWJbCQ=="
   }
 }

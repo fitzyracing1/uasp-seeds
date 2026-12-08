@@ -12,6 +12,14 @@
     "mock",
     "edge-cases"
   ],
+  "category": "coding",
+  "triggers": [
+    "write tests for this code",
+    "add test coverage",
+    "create pytest cases",
+    "which edge cases should I test",
+    "make this function safer to change with tests"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "AfROYQMozlMk27kov74RhDyNWK4iSk15Qx/9LkAsi8GVpU584omfmquTJ88f447fhbaL/T1dQLUbSDEApEBbBg=="
+    "value": "HM51WoagDJDhXK2OjftrSdlxvG80o6Fej9ekSK5AqJACbm1HT3ZbFPKwz/5rzdJesGwnktV/fkOM/WIkue+bAw=="
   }
 }

@@ -12,6 +12,14 @@
     "usage",
     "onboarding"
   ],
+  "category": "documentation",
+  "triggers": [
+    "write documentation for my project homepage",
+    "explain how to install and use my repo",
+    "improve the project description page",
+    "help newcomers get started with my code",
+    "create a good readme"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -26,6 +34,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "hchxaYj9K2retsGI7EmR2I/241MYTC0iSWAjUIjH0HXM2qSB6AbTYmO0LLndAN31xUQhsKYgNh12C0YcLt98Dw=="
+    "value": "QnhlAsDXvy5euNiy0V+IF0vvjmkfsX74gfcgq5DtYZeqLNTKTEuyuz6KG34vLCWzUAjUvHkmYVAftW6dlHAqAw=="
   }
 }

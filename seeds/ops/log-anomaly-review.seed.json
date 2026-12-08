@@ -13,6 +13,14 @@
     "syslog",
     "debugging"
   ],
+  "category": "operations",
+  "triggers": [
+    "read these logs",
+    "find errors in application output",
+    "what went wrong according to the logs",
+    "spot unusual patterns in server messages",
+    "summarize repeating failures"
+  ],
   "required_permissions": [
     "logs.read"
   ],
@@ -26,6 +34,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "1R/dRpqo1MySMQW8lIwNVr24fmzPd7lnra0buwqFzMAeA1DT8BADy7ZIJ9x8f2WZ1uyEfZQoVQY7BoHywXtODQ=="
+    "value": "Ahc+ZVwVQ1a2jV8mhzK0GdNyKgTQg1JmrEqz9v5Wb2Hfdw96hn3/eBAtVvV/QwWzfG7dNsX+Un+pb5thDmZxDA=="
   }
 }

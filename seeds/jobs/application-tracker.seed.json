@@ -12,6 +12,14 @@
     "applied",
     "interviews"
   ],
+  "category": "jobs",
+  "triggers": [
+    "keep track of the jobs I applied to",
+    "which employers haven't answered me",
+    "log a new application",
+    "show my job search status",
+    "remind me to follow up with companies"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "UbCHJqfeQT7XnhW8daiOJHVZygJbTC7+8fjxfgua0UHSWMWREAa7XgaZzz2Pqff8wnZhTRElIpMx9iH+/Z9iAQ=="
+    "value": "la572msQVkDl3NEyEr/fuxWwzrVL/ebKlfjldovUTnUrJZD5rwxnmJ3F+xXFiCNuuIFgl4N9hv9OiTKbk7U2Ag=="
   }
 }

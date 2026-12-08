@@ -12,6 +12,14 @@
     "merge",
     "reviewer"
   ],
+  "category": "code-review",
+  "triggers": [
+    "review this pull request",
+    "look over my teammate's changes",
+    "is this diff ready to merge",
+    "give code review comments",
+    "check this patch for problems"
+  ],
   "required_permissions": [
     "github.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "K155fW9rXMN0lH7yjs9vezPPrgPl3x0apQk2qhCV8/WZUjwT/FtfmtFqcSzw2u2bEhxdWgvpA/W2zib3kgrZAg=="
+    "value": "+647q1zExnfl11d21gGxnDoIcQNx35HiwABOG9sQ3aDHz4vx3XsmVmo5k7ufeocxTVSvO8OvN+Yy4HY/mRgWCw=="
   }
 }

@@ -12,6 +12,14 @@
     "engagement",
     "response"
   ],
+  "category": "social",
+  "triggers": [
+    "answer a comment on my post",
+    "respond to someone online",
+    "join a discussion under my tweet",
+    "write a reply to a thread",
+    "how should I respond to this person's message"
+  ],
   "required_permissions": [
     "web.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "TGXjww/Xz9zMUV8z2S5LrU9regWfXLKprrvgafgs6xNXR1nLvtb4UK9RPZQUoE2LgN5jrIFz6rot0t85H/SXCg=="
+    "value": "yTidFjdRghsS8YHlVL+bGcYAdiORTkBrHR92PhtoNJvywa8EEnpELa68rqkUfPR9aqou12/l5bz82BfgpEGOCg=="
   }
 }

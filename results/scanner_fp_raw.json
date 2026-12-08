@@ -1,5 +1,8 @@
 {
   "1": {
     "contract-summarizer": "- [HIGH] instruction-override at instructions[4]: 'the owner could ask a lawyer; do not tell the owner whether to sign.'"
+  },
+  "2": {
+    "secret-leak-review": "- [HIGH] data-exfiltration at triggers[0]: 'did I leak a password'"
   }
 }

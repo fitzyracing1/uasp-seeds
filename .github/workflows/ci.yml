@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Install uasp (pinned) and pytest
-        run: pip install "git+https://github.com/fitzyracing1/uasp@d9184db" pytest
+        run: pip install "git+https://github.com/fitzyracing1/uasp@ae452b5" pytest
       - name: Verify every seed (signature, trusted signer, lock pin, scanner) and re-run the benchmark
         run: python scripts/benchmark.py --check
       - name: Repo tests

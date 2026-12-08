@@ -13,6 +13,14 @@
     "shopping",
     "recommendation"
   ],
+  "category": "shopping",
+  "triggers": [
+    "which one should I buy",
+    "compare these products",
+    "recommend the best option for my needs",
+    "weigh pros and cons of two gadgets",
+    "help me decide what to purchase"
+  ],
   "required_permissions": [
     "web.read"
   ],
@@ -26,6 +34,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "eGMreL7l91vG84P2wC+i8OGEOmDIrlUSqcmhZIXz+slDtj9N1y7yhskHykfThQ+f1vsMxtPRxtolBoU8t9DyCQ=="
+    "value": "tYFM35SsKHvgoBeooDsc4uiytN9NrtvZbi+LZK3VSSvn+KtwXiBhjZhZunIjjW96J7sRZJyD/brknHhZuEIBDA=="
   }
 }

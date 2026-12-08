@@ -12,6 +12,14 @@
     "studies",
     "academic"
   ],
+  "category": "research",
+  "triggers": [
+    "find academic papers on a topic",
+    "what does the research say about this",
+    "give me a reading list of studies",
+    "summarize recent publications",
+    "look for scientific sources with citations"
+  ],
   "required_permissions": [
     "web.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "+HvF1evvsg8qpW7QSpBAHnRjcVPPcoLU1ypM0F0e5SZ8gdXPpFIauGMwg9UY9er9euXDJQIUpbMaUXJqspVEBA=="
+    "value": "tKqnlzLMgO01PP/Ij/Imku6H+Y367aTjKe35zFCEdLglJkIpnehFsJ/50RhAlWmnayYO97tTM6S2wCrz6Bu9CQ=="
   }
 }

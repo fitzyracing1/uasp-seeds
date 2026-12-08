@@ -13,6 +13,14 @@
     "benchmark",
     "memory"
   ],
+  "category": "coding",
+  "triggers": [
+    "my code is too slow",
+    "find the performance bottleneck",
+    "reduce memory use",
+    "profile and speed up a program",
+    "why does this take so long to run"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -27,6 +35,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "uSKXhY2uPKRe1jk+5lWDwcxFLfxAY7Fc7J1chmqC7bsuicEkaC2OcfX0E0dL5d/ren/rQOpZwfOPLRD7TvM1BQ=="
+    "value": "ByDVk3qvrXc4ITX0p8ATQv+4CrN2j6LymIX4vAdL06FYNT4l6OQ6jNH2btVca4yEGMg0yv+PE9cqjJGdWYgPCg=="
   }
 }

@@ -12,6 +12,14 @@
     "trip",
     "bag"
   ],
+  "category": "travel",
+  "triggers": [
+    "what should I bring on my trip",
+    "make a packing checklist",
+    "list items to pack based on weather",
+    "help me not forget anything when traveling",
+    "luggage list for a few days away"
+  ],
   "required_permissions": [
     "web.read"
   ],
@@ -26,6 +34,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "pl+Mjq9Zs9WZ00tA6FT519Cad4qSInN93xi97Ez+8ysjFxySC8HEh/2l5HEBhkIdqDOnd91f0IQiqhyCvDhoCg=="
+    "value": "X6ZvjYlKd8/edgP9K3in9nUxm/KAjSDHiN4Pf2Q3cgBs31e16hug33WubvMiqftKg486r2VX0xd7TKXURtn9AA=="
   }
 }

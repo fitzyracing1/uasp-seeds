@@ -12,6 +12,14 @@
     "recall",
     "cards"
   ],
+  "category": "learning",
+  "triggers": [
+    "make flashcards",
+    "quiz me on this material",
+    "help me memorize facts",
+    "turn my notes into study cards",
+    "test my recall"
+  ],
   "required_permissions": [],
   "instructions": [
     "Read the notes or chapter the owner gives you.",
@@ -24,6 +32,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "53HJwX9sq+eKCxUkqqq7hKzUu4hfewwCHwjQTclBfJUd8810jmsHSeQLySQoPxA+AXs1ie/wos2eVewJmLIFAA=="
+    "value": "EZR3Vm6IobWZX1sPC1605FEUeLbemmy3SDfHdSVKL0wrz9sSBPeHJHLs2PInM8d6R5CzXkVZVO+WeNn3x8lTBg=="
   }
 }

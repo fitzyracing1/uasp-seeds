@@ -12,6 +12,14 @@
     "ledger",
     "freelance"
   ],
+  "category": "finance",
+  "triggers": [
+    "categorize my transactions",
+    "organize receipts for taxes",
+    "tag each purchase as work or home",
+    "build a ledger from a statement",
+    "which purchases are deductible"
+  ],
   "required_permissions": [
     "finance.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "8mDNqeIDhj2cXIshXeY9RAMeVdBtt4A812VCnOy5zGXdZF1e0n7pPuaohM/oz1WMvIjDHA7HS5NrMDtE9qG3Bw=="
+    "value": "desksrBygIW6Sz6lzWPAxEhvu7W1RujdX0UyQv1wd+3GuObPsJBf1326UzY04gTXVvhGTJVWcOrH7T/AYSEdBA=="
   }
 }

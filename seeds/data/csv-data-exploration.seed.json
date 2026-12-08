@@ -13,6 +13,14 @@
     "explore",
     "pandas"
   ],
+  "category": "data-analysis",
+  "triggers": [
+    "look at this data file",
+    "analyze a spreadsheet",
+    "find patterns and problems in a dataset",
+    "give me statistics for these columns",
+    "explore my table and spot anomalies"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -26,6 +34,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "l651UTBPKTfcotn74ERHG1Ta/dvB5lRG4h2Yc9WkMv5/WfGnf6Vs2unBIPIAkxclZgjbYUZd2hPskua6inFhCw=="
+    "value": "FvfRVf8JygNpjeWKj4/++AIb7fGjpFg61LdJAFvLCOZ+yTXPj07jSDM/rcqfAzCFBG/DOtPgUiaF55inYBxCBw=="
   }
 }

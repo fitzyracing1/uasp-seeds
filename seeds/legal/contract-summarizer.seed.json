@@ -13,6 +13,14 @@
     "nda",
     "document"
   ],
+  "category": "legal",
+  "triggers": [
+    "explain this legal document",
+    "what are the key terms of this agreement",
+    "summarize the fine print",
+    "highlight risky clauses",
+    "translate legalese into plain english"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -26,6 +34,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "egvBUKN73qYpl4atTFeNfQOQ4elWgq27BFuCg/hk64DlK2Q0qszUDG1Dp27FhKkw0OSqvUE7xG7Zoh4QNKyEDg=="
+    "value": "wbLdy5A8wv1z3BtxMe40xfUKZZoZodbem+znoY+/JnU173J5LrvFjZjZiHnDq174Y9/3aBnzG/kXfTUczXtqAA=="
   }
 }

@@ -12,6 +12,14 @@
     "parameters",
     "responses"
   ],
+  "category": "documentation",
+  "triggers": [
+    "document my endpoints",
+    "write reference documentation for functions",
+    "describe request and response formats",
+    "generate docstrings",
+    "explain every method of my library"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "MpJTlaKOq/xQrdTpABWAXONI2gRLQoku0SKEciAaBNZV+grVjAmMYIs+yV1BfZGrVtaENHCORR95+PxhvVnJBQ=="
+    "value": "hXLYGCP3kE0nDeg5svGGZWB5gmgECrB6C/H02xHjTaSuRNRnLFioRCtFJ9mjZXVOW3eCBTJEbHpmMBq6GDNuBQ=="
   }
 }

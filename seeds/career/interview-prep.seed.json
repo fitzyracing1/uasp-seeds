@@ -12,6 +12,14 @@
     "practice",
     "technical"
   ],
+  "category": "career",
+  "triggers": [
+    "help me prepare for an upcoming interview",
+    "practice interview questions with me",
+    "what will they probably ask me",
+    "rehearse my answers",
+    "get me ready for a hiring panel"
+  ],
   "required_permissions": [],
   "instructions": [
     "Ask for the company, role, interview format and the owner's background.",
@@ -24,6 +32,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "3bdr5xelagQ4gwdtTQn2i7rWOFbyahz1gLFOSn0o2Ju9Te2+HA6mFgR436KJVBi68fbVWsUpW7r/TVqG5v69Dw=="
+    "value": "at4XYP4yLFOZVd3XED6mdGiZrT+fEvBzX/5WiNPpP711AUqI/5xuvElSX2/Bu+SmtetPitkLMB7dLekezUlaBQ=="
   }
 }

@@ -12,6 +12,14 @@
     "roundup",
     "briefing"
   ],
+  "category": "email",
+  "triggers": [
+    "summarize my newsletters",
+    "give me the highlights of what I subscribed to",
+    "short digest of long emails",
+    "what did I miss in my reading list",
+    "condense the weekly roundups"
+  ],
   "required_permissions": [
     "email.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "MOH8LHkOmO6LnGko4Yu4XEzzJyWjg1Q2Pmz2whauxiHwegQ/qyg3heLW+8C1Rdh0JqCcAYVIRNslmcztL93mAQ=="
+    "value": "HBw/L0Fsoql1QQr7Lt71TeuzXaVm1Nfv9jDu7xQz5ENau5n+o1yV+D2SU3RZZpPODcd51ergu8VEWJKlkPRmBQ=="
   }
 }

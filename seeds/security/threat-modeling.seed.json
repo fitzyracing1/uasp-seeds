@@ -12,6 +12,14 @@
     "assets",
     "mitigations"
   ],
+  "category": "security",
+  "triggers": [
+    "how could my system be attacked",
+    "identify security risks in a design",
+    "model threats before launch",
+    "find weak points in my architecture",
+    "what are the attack surfaces here"
+  ],
   "required_permissions": [
     "files.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "u2KREzo4XXLGIVocyG1CP5GJXemlMLoC2iIdZBHid+ddUnHuXyaYWXaPcslQRFP1HjIojRidIm373Yq4QfN4Cg=="
+    "value": "QQjHSZBZ9PFypTzWmFNeEvsSbZnrhV4K+eNiLFMjcLaNPxMbfi4Glk4SbwnBuCS85uH3Q7ExyzuaLdbvC2bjDw=="
   }
 }

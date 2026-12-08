@@ -12,6 +12,14 @@
     "whats-new",
     "tag"
   ],
+  "category": "coding",
+  "triggers": [
+    "write release notes",
+    "summarize recent changes for users",
+    "draft a changelog for the new version",
+    "list what was fixed and added",
+    "announce a software update"
+  ],
   "required_permissions": [
     "github.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "N+5VEKYqpXIN+QfbPkC0f8y5VWlbzLGFOv4wlCLYh/1w5jyXPO6/VronMBab4malV4dazVv6eru4EEhrs6ydAA=="
+    "value": "30/bCQ3WuCV+qybcHW3hAYFBYaLE7BebYqOsgsxLYWq+NFxM2iYKFEj0vaIEXxLK6b8bFt4SFOv6mT+kkI95DQ=="
   }
 }

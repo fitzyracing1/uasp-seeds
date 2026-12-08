@@ -12,6 +12,14 @@
     "response",
     "write-back"
   ],
+  "category": "email",
+  "triggers": [
+    "write an email response",
+    "reply to this message for me",
+    "help me word a polite answer",
+    "draft a note back to someone",
+    "say no to a request in an email"
+  ],
   "required_permissions": [
     "email.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "Y93WqrTwfL7VygxfSgNmgqsJGJUZM5pWP3dOblu1NJrScFMlHakpaMpS+v8rF4+x4g7Hv+AAbLYn6XqMjBNAAQ=="
+    "value": "qLk/1MS//2/gBz5PkpBW7+R9GaBay+yfFQHUH5abcym0uqn445pV8C+saW93na9x9luEzZ1rw4BRzsaB22CJBw=="
   }
 }

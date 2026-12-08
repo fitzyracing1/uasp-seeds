@@ -1,13 +1,15 @@
 # uasp-seeds
 
 A library of signed, ready-to-use seeds for [uasp](https://github.com/fitzyracing1/uasp), plus a benchmark that
-finds where uasp's keyword router stops being able to pick the right seed.
+finds where uasp's router stops being able to pick the right seed.
 
-**Result: the accuracy wall came first, at 49 seeds.** Top-1 routing accuracy was 76.0% at 25 seeds and 68.0% at
-49 seeds, below the 85% line twice in a row, so the run stopped there. See [results/WALL.md](results/WALL.md)
-and the chart [results/walls.png](results/walls.png).
+**Result (round 2): the accuracy wall is still at 49 seeds, but the new router moves the numbers a lot.** On 147
+fresh tasks that were frozen before any tuning, uasp's old router got 31.3% top-1 and the new default router gets
+50.3% (top-3: 44.9% to 66.0%); the optional embedding backend reaches 60.5% / 77.5%. All of them are under the 85% line,
+so the run stops where it did in round 1. See [results/WALL.md](results/WALL.md) and the chart
+[results/walls.png](results/walls.png).
 
-![router accuracy vs seed count](results/walls.png)
+![old router vs new router](results/walls.png)
 
 ## Signed with a TEST key. Re-sign with your own.
 
@@ -23,7 +25,7 @@ python scripts/sign_and_lock.py --key my-publisher.key --all   # re-sign every s
 ## Install and use
 
 ```bash
-pip install git+https://github.com/fitzyracing1/uasp@d9184db
+pip install git+https://github.com/fitzyracing1/uasp@ae452b5   # head of uasp PR #2, see note below
 git clone https://github.com/fitzyracing1/uasp-seeds && cd uasp-seeds
 
 # install (verify signature + trusted signer + scanner, pin in uasp.lock) and use a seed
@@ -34,22 +36,30 @@ uasp export-prompt job-posting-finder --trust uasp-trust.json                 # 
 ```
 
 Seeds are guidance only. They grant no permissions, and every one says never to send, post, pay, apply or delete
-without the owner's OK. The three seeds that declare `email.read` need `--approve-high-risk <seed>:email.read`
-(uasp treats any permission containing the word "email" as high-risk).
+without the owner's OK. With uasp PR #2 `email.read` is a low-risk permission, so no seed needs a high-risk approval. (On
+uasp 0.2 the three seeds that declare `email.read` need `--approve-high-risk <seed>:email.read`.)
+
+> **Pinned to an unmerged commit.** This repo needs uasp 0.3 (the new router, `triggers` and `category`), which exists
+> only in [uasp PR #2](https://github.com/fitzyracing1/uasp/pull/2), pinned here at `ae452b5` (CI and the install line above).
+> **After that PR is merged, repin to the merge commit on `main`** (edit `.github/workflows/ci.yml` and this README).
+> For the optional embedding router: `pip install "uasp[embed] @ git+https://github.com/fitzyracing1/uasp@ae452b5"`.
 
 ## Layout
 
 | Path | What |
 | --- | --- |
-| `seeds/<domain>/*.seed.json` | 49 signed seeds across 23 domains |
-| `tests/tasks.jsonl` | 3 held-out user-style tasks per seed (147), kept apart from the seeds |
+| `seeds/<domain>/*.seed.json` | 49 signed seeds across 23 domains, each with `category` and `triggers` |
+| `tests/tasks.jsonl` | 3 held-out user-style tasks per seed (147), kept apart from the seeds. Used while tuning the 0.3 router |
+| `tests/tasks_fresh.jsonl` | 3 more per seed (147), frozen before any tuning (hash in `results/tasks_fresh.sha256`, CI-checked) |
 | `uasp.lock` | sha256, version and signer pin for every seed |
 | `uasp-trust.json` | trust store holding the test key's public half |
 | `scripts/benchmark.py` | verifies every seed with uasp's pipeline and measures routing (`--check` re-runs it in CI) |
 | `scripts/sign_and_lock.py` | sign a batch with a key and pin it in `uasp.lock` |
+| `scripts/benchmark_embed.py` | optional local measurement of the embedding router (`uasp[embed]`, not run in CI) |
 | `scripts/analyze_misses.py`, `scale_probe.py`, `chart.py` | why misses happen, synthetic speed probe, the chart |
-| `results/walls.csv` | one row per batch: accuracy, confusions, scanner false positives, timings, duplicates |
-| `results/WALL.md` | what broke and why, with suggested fixes (not implemented) |
+| `results/walls.csv` | one row per batch x router x task set: accuracy, confusions, scanner false positives, timings, duplicates, wall verdict |
+| `results/walls_embed.csv` | the same for the embedding router (local only) |
+| `results/WALL.md` | old router vs new router, what broke and why, next steps |
 
 CI (Python 3.10 to 3.13) installs uasp at the pinned commit, verifies every seed's signature, trusted signer, lock pin
 and scanner result, re-runs the benchmark and checks it reproduces `results/walls.csv`, then runs the repo tests.

@@ -13,6 +13,14 @@
     "followers",
     "x"
   ],
+  "category": "social",
+  "triggers": [
+    "write a short post for my followers",
+    "announce something on social media",
+    "make a catchy caption",
+    "draft a tweet",
+    "compose a quick thread about my work"
+  ],
   "required_permissions": [],
   "instructions": [
     "Ask for the point, the audience and the platform's length limit.",
@@ -24,6 +32,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "GiV/jEM1b3wepOPAGuiJRkBclDTk0wjXMUskE4Qcvrw/jXJnoEhVgs3OSDpfz5x/w/sZ5O1scTam1PqqgoDKBA=="
+    "value": "CMahZd290ReMlN++NyIgVeVrrjx/Ix4/bVAufbh+VieOQCn38ui094Cg38XsGF3JAQlapRd4EmfGsp4DceyPBA=="
   }
 }

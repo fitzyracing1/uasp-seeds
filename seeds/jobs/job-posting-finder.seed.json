@@ -14,6 +14,14 @@
     "remote",
     "gigs"
   ],
+  "category": "jobs",
+  "triggers": [
+    "find job openings for me",
+    "what jobs are available in my field",
+    "look for new positions that match my skills",
+    "search for work I could apply to",
+    "show me fresh listings from companies hiring"
+  ],
   "required_permissions": [
     "web.read"
   ],
@@ -28,6 +36,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "HDO1KhbnIB26uqrOpByp4bvkeGN2qL/OLx+Tked6irWbEjer4E94GOY+zqKcKxcWjX4/3pGbR5iW3gRdciDUDA=="
+    "value": "OWBGPYNEynnHeHgDWe86wq3McqPopHNTgZUHnyuy8a6kumC6bj/hFaLWzWmfTCn6BRK/CyPVYDk+ADc6IsI3Aw=="
   }
 }

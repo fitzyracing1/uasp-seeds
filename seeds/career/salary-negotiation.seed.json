@@ -12,6 +12,14 @@
     "equity",
     "counteroffer"
   ],
+  "category": "career",
+  "triggers": [
+    "what figure should I counter with",
+    "negotiate my compensation",
+    "respond to a job offer",
+    "ask for a raise",
+    "evaluate whether a pay package is fair"
+  ],
   "required_permissions": [
     "web.read"
   ],
@@ -25,6 +33,6 @@
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "wn51C8VxBiB6yParAjjFEn/a/4+zyScQrNZjKy0L26sAZ1usAX+GzEBRCbDfGu2tFocj2AnwHPuKki750tODCw=="
+    "value": "/R9dPm5P4A3tMHd1AompD0cRzSEM9d+Joq6jjW7MR+rN48wlx2uM0p6I8XXAlQQeamLlXc1oOGDIf/1r3i1zCw=="
   }
 }
