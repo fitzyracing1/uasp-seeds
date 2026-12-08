@@ -30,10 +30,19 @@ def read_json(path: Path, default):
     return json.loads(path.read_text()) if path.exists() else default
 
 
+def batch_task_files() -> list[Path]:
+    """Frozen held-out tasks of batches 3+, one file per batch, written before that batch's triggers."""
+    return sorted((ROOT / "tests").glob("tasks_batch*.jsonl"))
+
+
 def read_tasks() -> list[dict]:
-    if not TASKS.exists():
-        return []
-    return [json.loads(line) for line in TASKS.read_text().splitlines() if line.strip()]
+    """The original 147 tasks (batches 1-2) plus every later batch's frozen task file."""
+    out = []
+    if TASKS.exists():
+        out += [json.loads(line) for line in TASKS.read_text().splitlines() if line.strip()]
+    for f in batch_task_files():
+        out += [json.loads(line) for line in f.read_text().splitlines() if line.strip()]
+    return out
 
 
 def read_fresh_tasks() -> list[dict]:

@@ -27,7 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from common import (CSV, FP_RAW, FRESH_SHA, ROOT, TASKS_FRESH, TIMINGS, load_and_verify, read_batches,  # noqa: E402
+from common import (batch_task_files, CSV, FP_RAW, FRESH_SHA, ROOT, TASKS_FRESH, TIMINGS, load_and_verify, read_batches,  # noqa: E402
                     read_fresh_tasks, read_json, read_tasks, seed_files)
 from uasp.legacy import LegacyRouter  # noqa: E402
 from uasp.registry import SeedRegistry  # noqa: E402
@@ -281,6 +281,12 @@ def verify_all() -> list[str]:
     for sid in lock.entries:
         if sid not in files:
             errors.append(f"{sid}: pinned in uasp.lock but no seed file")
+    for f in batch_task_files():
+        sha = ROOT / "results" / (f.stem + ".sha256")
+        if not sha.exists():
+            errors.append(f"{f.name}: no frozen hash in results/{sha.name}")
+        elif sha.read_text().split()[0] != hashlib.sha256(f.read_bytes()).hexdigest():
+            errors.append(f"{f.name} changed after it was frozen")
     if FRESH_SHA.exists():
         want = FRESH_SHA.read_text().split()[0]
         got = hashlib.sha256(TASKS_FRESH.read_bytes()).hexdigest()
