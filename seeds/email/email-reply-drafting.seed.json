@@ -1,0 +1,30 @@
+{
+  "seed_id": "email-reply-drafting",
+  "version": "1.0.0",
+  "description": "Draft a reply to one email in the owner's tone, ready for review before anything is sent.",
+  "tags": [
+    "reply",
+    "respond",
+    "draft",
+    "email",
+    "answer",
+    "message",
+    "response",
+    "write-back"
+  ],
+  "required_permissions": [
+    "email.read"
+  ],
+  "instructions": [
+    "Read the whole thread and identify what the sender is asking for.",
+    "Ask the owner for the decision or facts you do not have rather than guessing.",
+    "Write a short reply: answer first, then details, then the next step.",
+    "Match the owner's usual tone from earlier sent messages if available.",
+    "Present the draft only; the owner sends it. Never send without the owner's explicit OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "Y93WqrTwfL7VygxfSgNmgqsJGJUZM5pWP3dOblu1NJrScFMlHakpaMpS+v8rF4+x4g7Hv+AAbLYn6XqMjBNAAQ=="
+  }
+}

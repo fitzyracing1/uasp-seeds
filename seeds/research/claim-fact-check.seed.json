@@ -1,0 +1,30 @@
+{
+  "seed_id": "claim-fact-check",
+  "version": "1.0.0",
+  "description": "Check a specific claim against primary sources and report what is supported, disputed or unknown.",
+  "tags": [
+    "fact-check",
+    "claim",
+    "verify",
+    "sources",
+    "evidence",
+    "true",
+    "misinformation",
+    "accuracy"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Quote the exact claim and break it into parts that can each be checked.",
+    "Look for primary sources: data, official records, original statements.",
+    "Rate each part as supported, disputed, misleading or unverifiable, with the evidence.",
+    "Note the date of each source, since facts change.",
+    "State plainly what could not be confirmed instead of guessing."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "puKEIpQiAvFtnX8LuZDrwiLEFJ24cwpdsHMGkj/+oMSH6CHpToCTtABANTvbAod2szyofo2EUThHcv68Up67Aw=="
+  }
+}

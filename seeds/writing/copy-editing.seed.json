@@ -1,0 +1,29 @@
+{
+  "seed_id": "copy-editing",
+  "version": "1.0.0",
+  "description": "Proofread and tighten text for grammar, clarity and tone while keeping the author's meaning.",
+  "tags": [
+    "proofread",
+    "edit",
+    "grammar",
+    "typos",
+    "polish",
+    "rewrite",
+    "clarity",
+    "tone",
+    "copyedit"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Keep the author's meaning and voice; fix errors before restyling.",
+    "Correct spelling, grammar and punctuation first.",
+    "Then cut filler, split long sentences and replace vague words with exact ones.",
+    "Show changes as a short list or tracked-style before and after so the author can reject any.",
+    "Flag but do not change facts, names, numbers or quotes."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "h6a0z0rQUCEndmFWKqOboRnBiL2H3+Ha1tztc/efVIJRt2WqezI/vxxrhGuTX51NDQB0I0tOVXSKRXTUyLj+AQ=="
+  }
+}

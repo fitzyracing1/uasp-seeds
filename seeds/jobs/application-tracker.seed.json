@@ -1,0 +1,30 @@
+{
+  "seed_id": "application-tracker",
+  "version": "1.0.0",
+  "description": "Keep a table of job applications with status, dates and follow-up reminders.",
+  "tags": [
+    "applications",
+    "tracker",
+    "pipeline",
+    "follow-up",
+    "status",
+    "spreadsheet",
+    "applied",
+    "interviews"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Read the owner's existing tracker file if there is one and keep its columns.",
+    "Record company, role, date applied, contact, status and next step for each application.",
+    "Flag applications with no reply after ten days and suggest a follow-up date.",
+    "Draft follow-up notes for the owner to review; never send them.",
+    "Show a short summary: how many applied, waiting, interviewing, rejected."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "UbCHJqfeQT7XnhW8daiOJHVZygJbTC7+8fjxfgua0UHSWMWREAa7XgaZzz2Pqff8wnZhTRElIpMx9iH+/Z9iAQ=="
+  }
+}

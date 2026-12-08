@@ -1,0 +1,31 @@
+{
+  "seed_id": "email-inbox-triage",
+  "version": "1.0.0",
+  "description": "Sort an inbox into must-answer, can-wait, newsletters and junk, and summarize what needs attention.",
+  "tags": [
+    "inbox",
+    "email",
+    "triage",
+    "unread",
+    "messages",
+    "priority",
+    "newsletters",
+    "clean-up",
+    "mail"
+  ],
+  "required_permissions": [
+    "email.read"
+  ],
+  "instructions": [
+    "Read the unread and recent messages; do not open attachments or links.",
+    "Sort into four groups: needs a reply soon, needs a reply later, read-only, and junk.",
+    "For the first group give sender, subject, the ask and the deadline in one line each.",
+    "Suggest what to archive or unsubscribe from, as a list for the owner to approve.",
+    "Never reply, forward, archive, delete or unsubscribe on the owner's behalf without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "l8AhH8SHfm50IdlmUtMhFVhjWofrcVCRRooO5osUx18VBZwEEV1wL/oBBqZZQ5qMnjMYRWw9MlwcSzG4c39HAQ=="
+  }
+}

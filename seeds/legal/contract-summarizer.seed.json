@@ -1,0 +1,31 @@
+{
+  "seed_id": "contract-summarizer",
+  "version": "1.0.0",
+  "description": "Summarize a contract or legal document in plain language and highlight key terms; not legal advice.",
+  "tags": [
+    "contract",
+    "legal",
+    "agreement",
+    "terms",
+    "clauses",
+    "summarize",
+    "lease",
+    "nda",
+    "document"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "State first that this is a plain-language summary, not legal advice.",
+    "Summarize parties, term, money, obligations and how to end the agreement.",
+    "Highlight unusual or one-sided clauses: auto-renewal, liability caps, penalties, exclusivity.",
+    "Quote the exact clause text for each highlight, with its section number.",
+    "List questions the owner could ask a lawyer, and leave the decision to sign with the owner."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "egvBUKN73qYpl4atTFeNfQOQ4elWgq27BFuCg/hk64DlK2Q0qszUDG1Dp27FhKkw0OSqvUE7xG7Zoh4QNKyEDg=="
+  }
+}

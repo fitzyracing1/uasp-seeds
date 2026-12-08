@@ -1,0 +1,29 @@
+{
+  "seed_id": "social-post-drafting",
+  "version": "1.0.0",
+  "description": "Draft short social media posts and replies in the owner's voice for review; never post them.",
+  "tags": [
+    "social",
+    "tweet",
+    "post",
+    "twitter",
+    "reply",
+    "caption",
+    "thread",
+    "followers",
+    "x"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask for the point, the audience and the platform's length limit.",
+    "Write two or three short options in the owner's casual voice, within the limit.",
+    "Keep claims accurate and avoid anything that tags or targets a person without a reason.",
+    "Count characters, treating each link as a fixed length.",
+    "Give drafts only. Never post, reply, like or follow without the owner's explicit approval of the exact text."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "GiV/jEM1b3wepOPAGuiJRkBclDTk0wjXMUskE4Qcvrw/jXJnoEhVgs3OSDpfz5x/w/sZ5O1scTam1PqqgoDKBA=="
+  }
+}

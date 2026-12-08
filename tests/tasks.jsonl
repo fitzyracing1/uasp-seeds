@@ -1,0 +1,75 @@
+{"id": "job-posting-finder-1", "seed_id": "job-posting-finder", "batch": 1, "task": "find me remote python developer openings posted this week"}
+{"id": "job-posting-finder-2", "seed_id": "job-posting-finder", "batch": 1, "task": "are there any machine learning engineer jobs near Boston right now"}
+{"id": "job-posting-finder-3", "seed_id": "job-posting-finder", "batch": 1, "task": "look for freelance contract gigs building AI agents"}
+{"id": "application-tracker-1", "seed_id": "application-tracker", "batch": 1, "task": "where do I stand on all the places I applied to"}
+{"id": "application-tracker-2", "seed_id": "application-tracker", "batch": 1, "task": "update my spreadsheet, I heard back from Stripe and they want a call"}
+{"id": "application-tracker-3", "seed_id": "application-tracker", "batch": 1, "task": "which applications haven't replied yet and need a nudge"}
+{"id": "resume-tailoring-1", "seed_id": "resume-tailoring", "batch": 1, "task": "make my resume fit this data engineer posting"}
+{"id": "resume-tailoring-2", "seed_id": "resume-tailoring", "batch": 1, "task": "rework my CV bullets so they pass the ATS for this role"}
+{"id": "resume-tailoring-3", "seed_id": "resume-tailoring", "batch": 1, "task": "my resume feels generic, can you tune it for the Anthropic job"}
+{"id": "interview-prep-1", "seed_id": "interview-prep", "batch": 1, "task": "I have a system design interview on Thursday, help me get ready"}
+{"id": "interview-prep-2", "seed_id": "interview-prep", "batch": 1, "task": "quiz me on behavioral questions for a product manager screen"}
+{"id": "interview-prep-3", "seed_id": "interview-prep", "batch": 1, "task": "what should I ask them at the end of the interview"}
+{"id": "python-bug-triage-1", "seed_id": "python-bug-triage", "batch": 1, "task": "my script keeps throwing a KeyError and I can't figure out why"}
+{"id": "python-bug-triage-2", "seed_id": "python-bug-triage", "batch": 1, "task": "here's the traceback from my flask app, what's going wrong"}
+{"id": "python-bug-triage-3", "seed_id": "python-bug-triage", "batch": 1, "task": "this function returns None sometimes and it breaks everything downstream"}
+{"id": "unit-test-writer-1", "seed_id": "unit-test-writer", "batch": 1, "task": "write tests for my parser module"}
+{"id": "unit-test-writer-2", "seed_id": "unit-test-writer", "batch": 1, "task": "I have zero coverage on the billing code, can you add some tests"}
+{"id": "unit-test-writer-3", "seed_id": "unit-test-writer", "batch": 1, "task": "add pytest cases for the edge conditions in this function"}
+{"id": "pull-request-review-1", "seed_id": "pull-request-review", "batch": 1, "task": "can you look over this PR before I merge it"}
+{"id": "pull-request-review-2", "seed_id": "pull-request-review", "batch": 1, "task": "review the diff on my branch and tell me what could break"}
+{"id": "pull-request-review-3", "seed_id": "pull-request-review", "batch": 1, "task": "give me feedback on the changes my teammate opened"}
+{"id": "ci-failure-diagnosis-1", "seed_id": "ci-failure-diagnosis", "batch": 1, "task": "why is my github actions build red"}
+{"id": "ci-failure-diagnosis-2", "seed_id": "ci-failure-diagnosis", "batch": 1, "task": "the pipeline failed on the test step, what happened"}
+{"id": "ci-failure-diagnosis-3", "seed_id": "ci-failure-diagnosis", "batch": 1, "task": "CI passes locally but fails on main, help me figure out the difference"}
+{"id": "literature-scan-1", "seed_id": "literature-scan", "batch": 1, "task": "what's the latest research on sparse model weights"}
+{"id": "literature-scan-2", "seed_id": "literature-scan", "batch": 1, "task": "find me some good papers about retrieval augmented generation"}
+{"id": "literature-scan-3", "seed_id": "literature-scan", "batch": 1, "task": "I need a quick survey of the studies on sleep and memory"}
+{"id": "claim-fact-check-1", "seed_id": "claim-fact-check", "batch": 1, "task": "is it actually true that we only use ten percent of our brains"}
+{"id": "claim-fact-check-2", "seed_id": "claim-fact-check", "batch": 1, "task": "someone told me this stat about electric cars, can you verify it"}
+{"id": "claim-fact-check-3", "seed_id": "claim-fact-check", "batch": 1, "task": "double check the numbers in this article before I share it"}
+{"id": "blog-post-drafting-1", "seed_id": "blog-post-drafting", "batch": 1, "task": "write a blog post about why I moved my side project to rust"}
+{"id": "blog-post-drafting-2", "seed_id": "blog-post-drafting", "batch": 1, "task": "turn these bullet points into an article"}
+{"id": "blog-post-drafting-3", "seed_id": "blog-post-drafting", "batch": 1, "task": "I need about 800 words on lessons from shipping my first app"}
+{"id": "copy-editing-1", "seed_id": "copy-editing", "batch": 1, "task": "can you proofread this paragraph for typos"}
+{"id": "copy-editing-2", "seed_id": "copy-editing", "batch": 1, "task": "make this sound less stiff and fix the grammar"}
+{"id": "copy-editing-3", "seed_id": "copy-editing", "batch": 1, "task": "tighten up my cover note, it rambles"}
+{"id": "email-inbox-triage-1", "seed_id": "email-inbox-triage", "batch": 1, "task": "what's in my inbox that I actually need to deal with today"}
+{"id": "email-inbox-triage-2", "seed_id": "email-inbox-triage", "batch": 1, "task": "i have 300 unread emails, help me get through them"}
+{"id": "email-inbox-triage-3", "seed_id": "email-inbox-triage", "batch": 1, "task": "go through my mail and tell me what's urgent"}
+{"id": "email-reply-drafting-1", "seed_id": "email-reply-drafting", "batch": 1, "task": "write a reply to my landlord saying I can come Friday"}
+{"id": "email-reply-drafting-2", "seed_id": "email-reply-drafting", "batch": 1, "task": "help me answer this email from a recruiter politely turning it down"}
+{"id": "email-reply-drafting-3", "seed_id": "email-reply-drafting", "batch": 1, "task": "draft a response to the client asking about the delay"}
+{"id": "meeting-time-finder-1", "seed_id": "meeting-time-finder", "batch": 1, "task": "find a time next week when me and Priya in London can talk for an hour"}
+{"id": "meeting-time-finder-2", "seed_id": "meeting-time-finder", "batch": 1, "task": "when am i free on Thursday afternoon"}
+{"id": "meeting-time-finder-3", "seed_id": "meeting-time-finder", "batch": 1, "task": "set up a call with the whole team across three time zones"}
+{"id": "trip-itinerary-planner-1", "seed_id": "trip-itinerary-planner", "batch": 1, "task": "plan five days in Lisbon for two people on a medium budget"}
+{"id": "trip-itinerary-planner-2", "seed_id": "trip-itinerary-planner", "batch": 1, "task": "I'm going to Japan in April, can you build me an itinerary"}
+{"id": "trip-itinerary-planner-3", "seed_id": "trip-itinerary-planner", "batch": 1, "task": "what should we do on a long weekend in Montreal"}
+{"id": "product-comparison-1", "seed_id": "product-comparison", "batch": 1, "task": "which laptop should I get for programming under 1200"}
+{"id": "product-comparison-2", "seed_id": "product-comparison", "batch": 1, "task": "compare these two vacuum cleaners for me"}
+{"id": "product-comparison-3", "seed_id": "product-comparison", "batch": 1, "task": "is the Sony or the Bose better for noise cancelling headphones"}
+{"id": "monthly-budget-review-1", "seed_id": "monthly-budget-review", "batch": 1, "task": "where did my money go last month"}
+{"id": "monthly-budget-review-2", "seed_id": "monthly-budget-review", "batch": 1, "task": "go through my credit card export and show me what I overspent on"}
+{"id": "monthly-budget-review-3", "seed_id": "monthly-budget-review", "batch": 1, "task": "help me make a budget from my recent transactions"}
+{"id": "uptime-incident-triage-1", "seed_id": "uptime-incident-triage", "batch": 1, "task": "the API is returning 500s and pagerduty is blowing up"}
+{"id": "uptime-incident-triage-2", "seed_id": "uptime-incident-triage", "batch": 1, "task": "our site went down about twenty minutes ago, help me work out why"}
+{"id": "uptime-incident-triage-3", "seed_id": "uptime-incident-triage", "batch": 1, "task": "latency doubled after the deploy, what do I check first"}
+{"id": "dependency-vulnerability-review-1", "seed_id": "dependency-vulnerability-review", "batch": 1, "task": "are any of my npm packages vulnerable"}
+{"id": "dependency-vulnerability-review-2", "seed_id": "dependency-vulnerability-review", "batch": 1, "task": "run a security audit on the libraries in this repo"}
+{"id": "dependency-vulnerability-review-3", "seed_id": "dependency-vulnerability-review", "batch": 1, "task": "which of my dependencies are out of date and risky"}
+{"id": "csv-data-exploration-1", "seed_id": "csv-data-exploration", "batch": 1, "task": "take a look at this csv and tell me what's interesting"}
+{"id": "csv-data-exploration-2", "seed_id": "csv-data-exploration", "batch": 1, "task": "i have a big spreadsheet of sales, what does it say"}
+{"id": "csv-data-exploration-3", "seed_id": "csv-data-exploration", "batch": 1, "task": "clean up this dataset and show me the basic stats"}
+{"id": "study-plan-builder-1", "seed_id": "study-plan-builder", "batch": 1, "task": "I want to learn linear algebra in two months"}
+{"id": "study-plan-builder-2", "seed_id": "study-plan-builder", "batch": 1, "task": "make me a plan to study for the AWS certification"}
+{"id": "study-plan-builder-3", "seed_id": "study-plan-builder", "batch": 1, "task": "how should I teach myself guitar if I only have 30 minutes a day"}
+{"id": "health-info-explainer-1", "seed_id": "health-info-explainer", "batch": 1, "task": "what does it mean when your resting heart rate is high"}
+{"id": "health-info-explainer-2", "seed_id": "health-info-explainer", "batch": 1, "task": "explain how ibuprofen works and the usual cautions"}
+{"id": "health-info-explainer-3", "seed_id": "health-info-explainer", "batch": 1, "task": "i've had a headache for three days, what could cause that"}
+{"id": "contract-summarizer-1", "seed_id": "contract-summarizer", "batch": 1, "task": "can you summarize this lease before I sign it"}
+{"id": "contract-summarizer-2", "seed_id": "contract-summarizer", "batch": 1, "task": "what does this NDA actually say"}
+{"id": "contract-summarizer-3", "seed_id": "contract-summarizer", "batch": 1, "task": "read the terms of this freelance contract and flag anything weird"}
+{"id": "social-post-drafting-1", "seed_id": "social-post-drafting", "batch": 1, "task": "write a tweet announcing my new open source project"}
+{"id": "social-post-drafting-2", "seed_id": "social-post-drafting", "batch": 1, "task": "draft a funny reply to this post about python"}
+{"id": "social-post-drafting-3", "seed_id": "social-post-drafting", "batch": 1, "task": "give me a short thread about what I learned this week"}

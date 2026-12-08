@@ -1,0 +1,29 @@
+{
+  "1": [
+    "job-posting-finder",
+    "application-tracker",
+    "resume-tailoring",
+    "interview-prep",
+    "python-bug-triage",
+    "unit-test-writer",
+    "pull-request-review",
+    "ci-failure-diagnosis",
+    "literature-scan",
+    "claim-fact-check",
+    "blog-post-drafting",
+    "copy-editing",
+    "email-inbox-triage",
+    "email-reply-drafting",
+    "meeting-time-finder",
+    "trip-itinerary-planner",
+    "product-comparison",
+    "monthly-budget-review",
+    "uptime-incident-triage",
+    "dependency-vulnerability-review",
+    "csv-data-exploration",
+    "study-plan-builder",
+    "health-info-explainer",
+    "contract-summarizer",
+    "social-post-drafting"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "seed_id": "trip-itinerary-planner",
+  "version": "1.0.0",
+  "description": "Plan a day-by-day trip itinerary with sensible routes, timing and a budget range.",
+  "tags": [
+    "trip",
+    "itinerary",
+    "travel",
+    "vacation",
+    "plan",
+    "sightseeing",
+    "days",
+    "destination",
+    "holiday"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask for dates, budget, who is going, pace and must-see items.",
+    "Group each day's stops by area to cut travel time and leave slack for meals.",
+    "Check opening days and hours, and note anything that needs booking ahead.",
+    "Give a rough cost range per day and in total.",
+    "Do not book or pay for anything; list booking links for the owner to use."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "wJGb/ZeBhQPvREM1QHENGtf2yeFu/I2fMS3wTTu3LrcF0ht0f4bmQSGBtXA0LEVYu08MDaZNBnFjM4GlA47RDQ=="
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "seed_id": "meeting-time-finder",
+  "version": "1.0.0",
+  "description": "Find meeting times that fit everyone's calendar and time zones, and propose a short list.",
+  "tags": [
+    "meeting",
+    "schedule",
+    "availability",
+    "calendar",
+    "time-zone",
+    "slots",
+    "free",
+    "appointment"
+  ],
+  "required_permissions": [
+    "calendar.read"
+  ],
+  "instructions": [
+    "Collect attendees, duration, date range, and each person's time zone.",
+    "Read the owner's calendar for free blocks and avoid back-to-back meetings.",
+    "Propose three options in every attendee's local time, noting daylight-saving changes.",
+    "Prefer working hours and flag anything before 8am or after 6pm for someone.",
+    "Never create, move or cancel events or send invites without the owner's explicit OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "4r+xDIUmA6h6ZDOdrH2gkYo28x2yfXDu9iekZVFHvatsOJNMYp68Am1jXDjyvms4b11UTt7MxPWHpgXu19t6DA=="
+  }
+}
