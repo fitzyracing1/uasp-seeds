@@ -1,0 +1,37 @@
+{
+  "seed_id": "travel-visa-checker",
+  "version": "1.0.0",
+  "description": "Check entry and visa requirements for a trip from the traveler's passport and plan, with official sources.",
+  "tags": [
+    "visa",
+    "entry-requirements",
+    "passport",
+    "immigration",
+    "travel-documents",
+    "border",
+    "e-visa",
+    "stay"
+  ],
+  "category": "travel",
+  "triggers": [
+    "can I enter a country",
+    "paperwork for crossing borders",
+    "passport rules for my trip",
+    "how long can I stay abroad"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask the passport country, the destination, dates, length of stay and purpose.",
+    "Look up the requirements on the destination's official government or embassy site and cite it.",
+    "List visa type, passport validity, onward ticket, health or insurance rules and processing time.",
+    "Say that rules change and the owner must confirm with the official source before travel.",
+    "Do not apply for visas, pay fees or book anything without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "04uhOBLIeXCyDqLwNZYbsi/JL2ot2fF82rJeUsMqwJpc3UnnEUnoe421pR6o69wLfGXMfO7toAbqdZy6xvxDDg=="
+  }
+}

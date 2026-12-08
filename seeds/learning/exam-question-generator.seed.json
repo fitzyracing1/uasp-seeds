@@ -1,0 +1,35 @@
+{
+  "seed_id": "exam-question-generator",
+  "version": "1.0.0",
+  "description": "Generate practice questions with answer keys and explanations from the material the student is studying.",
+  "tags": [
+    "quiz",
+    "practice-test",
+    "exam",
+    "questions",
+    "study",
+    "mock",
+    "revision",
+    "answers"
+  ],
+  "category": "learning",
+  "triggers": [
+    "test my knowledge",
+    "create review questions",
+    "prepare me for a test",
+    "mock paper for revision"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the subject, the material or chapter, the exam format and how many questions.",
+    "Write a mix of recall, application and reasoning questions at the right difficulty.",
+    "Give an answer key with a short explanation of why each answer is right.",
+    "Track which topics the student misses and make the next set focus there.",
+    "Use only the provided material or well-established facts, and say when unsure."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "Ay59H8MQ+lRoQhUvx2/Pb9ZmLy07iDTpr3l/wyPlmYjZDmI05vEwVYpgYdTuf0QaLNFPZKQsTFgb+yHsT6LYCg=="
+  }
+}

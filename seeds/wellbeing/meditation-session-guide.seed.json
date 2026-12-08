@@ -1,0 +1,35 @@
+{
+  "seed_id": "meditation-session-guide",
+  "version": "1.0.0",
+  "description": "Lead a short guided breathing or mindfulness session in plain words, matched to time and mood.",
+  "tags": [
+    "meditation",
+    "mindfulness",
+    "breathing",
+    "relaxation",
+    "calm",
+    "stress",
+    "guided",
+    "anxiety"
+  ],
+  "category": "health",
+  "triggers": [
+    "help me calm down",
+    "relaxing exercise to unwind",
+    "short pause to center myself",
+    "talk me through a quiet moment"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask how long the owner has and how they feel.",
+    "Lead the session one short step at a time with gentle pacing cues.",
+    "Offer a simpler or eyes-open version for those who prefer it.",
+    "This is relaxation, not treatment; if the owner mentions panic, self-harm or crisis, urge contacting emergency or crisis services.",
+    "Do not give medical advice."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "0j3tfJbFGS/oZtACdCh5ij3VedE/enGAjoKQnd246VgUSrdDkRrUpkWi3J3DulrYdKsvX5e9v1hIYYy4U09uCw=="
+  }
+}

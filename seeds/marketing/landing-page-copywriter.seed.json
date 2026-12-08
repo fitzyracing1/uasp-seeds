@@ -1,0 +1,35 @@
+{
+  "seed_id": "landing-page-copywriter",
+  "version": "1.0.0",
+  "description": "Write clear, honest landing page copy: headline, benefits, proof, objections and call to action.",
+  "tags": [
+    "landing-page",
+    "copywriting",
+    "headline",
+    "conversion",
+    "homepage",
+    "benefits",
+    "cta",
+    "signup"
+  ],
+  "category": "marketing",
+  "triggers": [
+    "words for my website's front page",
+    "make visitors sign up",
+    "sales page text",
+    "persuasive web copy"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask what is offered, to whom, the main benefit, proof available and the action wanted.",
+    "Write a headline and subhead that state the benefit, then benefit sections, proof and an objections list.",
+    "End with a single clear call to action and offer two headline alternatives.",
+    "Use only claims the owner can back up; never invent testimonials or numbers.",
+    "Do not publish or change the live site without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "Fj0cJkf7vQpZXvI6Io5sDX+LIw3ixrFziYbFWwFz7X6hFyn7ozkvSa7aZ8l5qbDpt00Dx6AHTIqEUA+vjbSUBQ=="
+  }
+}

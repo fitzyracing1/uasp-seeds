@@ -1,0 +1,35 @@
+{
+  "seed_id": "email-newsletter-writer",
+  "version": "1.0.0",
+  "description": "Write an engaging newsletter issue with subject lines, sections and a clear call to action.",
+  "tags": [
+    "newsletter",
+    "subscribers",
+    "mailing-list",
+    "issue",
+    "subject-line",
+    "campaign",
+    "audience",
+    "content"
+  ],
+  "category": "marketing",
+  "triggers": [
+    "compose this month's mailer",
+    "write to my readers",
+    "issue for my email list",
+    "content for a periodic bulletin"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the audience, the tone, the issue's main topic and what readers should do next.",
+    "Offer three subject lines and a short preview text.",
+    "Draft an intro, two or three sections with one idea each, and a single call to action.",
+    "Keep claims truthful and include an unsubscribe reminder in the footer notes.",
+    "Draft only; never send the newsletter to a list without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "+p+1DGmF0emhW12AEz8idu/BxcIeJYf+B9Ubf6jzrQBu7ETOXH3kKYUWDAO+QxvFif6wEhEA1gnwvdW8YX2ZCQ=="
+  }
+}

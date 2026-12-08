@@ -1,0 +1,35 @@
+{
+  "seed_id": "habit-tracker-setup",
+  "version": "1.0.0",
+  "description": "Design small habits with cues, a tiny first step and a simple way to track and recover from misses.",
+  "tags": [
+    "habits",
+    "routine",
+    "tracking",
+    "consistency",
+    "cue",
+    "streak",
+    "motivation",
+    "behavior"
+  ],
+  "category": "health",
+  "triggers": [
+    "build better routines",
+    "make something stick",
+    "keep a daily streak",
+    "change my behavior gradually"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the habit the owner wants, why it matters and when in the day it could fit.",
+    "Shrink it to a two minute version and attach it to an existing cue.",
+    "Set up a very simple tracker and a rule for what to do after a missed day.",
+    "Review after two weeks and adjust size or timing.",
+    "Keep goals safe and realistic; for health conditions suggest checking with a professional."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "iByOhVOA06se2g3UMj6eeqLK94JZQH3h23LerYN/uJoeMnWNGB8CQm9l2UYUj0Oca3N4mEUmQle7JmV6S0UPBA=="
+  }
+}

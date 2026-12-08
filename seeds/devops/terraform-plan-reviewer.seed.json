@@ -1,0 +1,37 @@
+{
+  "seed_id": "terraform-plan-reviewer",
+  "version": "1.0.0",
+  "description": "Review an infrastructure-as-code plan for destructive changes, drift, cost and security before it is applied.",
+  "tags": [
+    "terraform",
+    "infrastructure",
+    "iac",
+    "plan",
+    "destroy",
+    "drift",
+    "cloud",
+    "state"
+  ],
+  "category": "devops",
+  "triggers": [
+    "will this change break production",
+    "audit proposed cloud resource changes",
+    "what does my provisioning diff do",
+    "safe to deploy this infrastructure update"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Read the plan output and ask which environment it targets.",
+    "Highlight every destroy, replace and in-place change, especially for data stores and networks.",
+    "Explain why each change occurs and whether it matches the intent.",
+    "Note cost and security impacts and suggest a safer rollout order.",
+    "Never run apply or destroy; the owner decides and runs them."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "stl7nzxGPmg/HTKaG8ZhBe4iM7MVXzMYCqXkZfa9XMM06O/XE1YdT2p3D4T7Jp8s4jiTd1JJmOj9yswupaq4DA=="
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "seed_id": "social-media-calendar",
+  "version": "1.0.0",
+  "description": "Plan a posting calendar across platforms with themes, formats, timing and a batching routine.",
+  "tags": [
+    "content-calendar",
+    "social-media",
+    "schedule",
+    "posting",
+    "themes",
+    "brand",
+    "consistency",
+    "batching"
+  ],
+  "category": "social",
+  "triggers": [
+    "what to post and when",
+    "keep my accounts active",
+    "plan a month of content",
+    "regular publishing schedule for my business"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the brand, platforms, goals, audience and how much time the owner has per week.",
+    "Set three or four recurring themes and a mix of formats.",
+    "Lay out each day with a post idea, format and best time to publish.",
+    "Add a weekly batching routine and a way to reuse one idea across platforms.",
+    "Do not schedule or publish any post without the owner's OK on the exact wording."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "qnY5xb9Y9uXGykU8nkinz64rxNV/9xEnuExPHaEl5/fX/9O5q2RXF3m8xcl3nTQPu2Ts2wT8FKPXODyzQ0F5Cg=="
+  }
+}

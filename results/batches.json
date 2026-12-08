@@ -105,5 +105,32 @@
     "onboarding-plan-builder",
     "networking-follow-up",
     "volunteer-opportunity-finder"
+  ],
+  "5": [
+    "meeting-agenda-builder",
+    "email-newsletter-writer",
+    "landing-page-copywriter",
+    "product-description-writer",
+    "social-media-calendar",
+    "brand-name-brainstormer",
+    "pricing-strategy-advisor",
+    "business-plan-outline",
+    "grant-application-helper",
+    "exam-question-generator",
+    "reading-list-builder",
+    "note-taking-system-coach",
+    "time-blocking-planner",
+    "habit-tracker-setup",
+    "meditation-session-guide",
+    "nutrition-label-reader",
+    "recipe-scaling-converter",
+    "api-error-debugger",
+    "kubernetes-manifest-reviewer",
+    "terraform-plan-reviewer",
+    "test-plan-writer",
+    "sql-performance-tuner",
+    "data-cleaning-planner",
+    "license-chooser",
+    "travel-visa-checker"
   ]
 }

@@ -1,0 +1,37 @@
+{
+  "seed_id": "data-cleaning-planner",
+  "version": "1.0.0",
+  "description": "Plan how to clean a messy dataset: profile problems, set rules, fix in order and log every change.",
+  "tags": [
+    "data-cleaning",
+    "duplicates",
+    "missing-values",
+    "dates",
+    "normalization",
+    "profiling",
+    "etl",
+    "quality"
+  ],
+  "category": "data-analysis",
+  "triggers": [
+    "tidy up a dirty file",
+    "fix inconsistent entries before analysis",
+    "remove repeats and blanks",
+    "prepare raw records for use"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Profile the data: row counts, blanks, duplicates, odd values and inconsistent formats per column.",
+    "Propose a cleaning plan in order, with a rule for each problem and what to do with ambiguous rows.",
+    "Write the steps as formulas, SQL or code the owner can review.",
+    "Keep the original file untouched and log every change made.",
+    "Do not delete or overwrite the owner's data without their OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "SQ23KaCRjsiLmxuYB6tZzn4S6B6PXULAsMjRibxABRRD08Ps5/BMHX4jDR03IA9J17dyxXMKjeog3YzwlosWAA=="
+  }
+}

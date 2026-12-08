@@ -1,0 +1,35 @@
+{
+  "seed_id": "note-taking-system-coach",
+  "version": "1.0.0",
+  "description": "Set up a simple note-taking and capture system that fits how the owner works and studies.",
+  "tags": [
+    "notes",
+    "note-taking",
+    "capture",
+    "zettelkasten",
+    "organization",
+    "second-brain",
+    "retrieval",
+    "lectures"
+  ],
+  "category": "productivity",
+  "triggers": [
+    "organize my ideas and information",
+    "how to remember what I study",
+    "tidy my digital notebook",
+    "capture thoughts quickly"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask what the owner takes notes on, which tools they use and what goes wrong now.",
+    "Propose a small system with an inbox, a way to process it and a way to find things later.",
+    "Show one worked example of a note moving through the system.",
+    "Keep the number of tools and folders low and give a two week trial plan.",
+    "Do not move or delete the owner's existing notes without their OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "4GKKhXtOyl8SNMT83i7Xv/BVfY/7BJEXMHicWza1udaeKOXYBuamM1rBYUWCqsSDb8FfB2TQUmBZu8GaOPBZDQ=="
+  }
+}

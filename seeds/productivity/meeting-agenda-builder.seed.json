@@ -1,0 +1,35 @@
+{
+  "seed_id": "meeting-agenda-builder",
+  "version": "1.0.0",
+  "description": "Build a timed meeting agenda with goals, owners and decisions needed, sized to the meeting length.",
+  "tags": [
+    "agenda",
+    "meeting",
+    "facilitation",
+    "timeboxing",
+    "planning-session",
+    "sync",
+    "decisions",
+    "attendees"
+  ],
+  "category": "productivity",
+  "triggers": [
+    "structure a team call",
+    "what to cover in our gathering",
+    "make my huddles shorter and sharper",
+    "plan the order of discussion"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the meeting's purpose, length, attendees and the decisions that must come out of it.",
+    "Order topics by importance, give each a time box, an owner and the outcome wanted.",
+    "Move updates that can be read in advance into a pre-read.",
+    "Add a closing slot for actions, owners and dates.",
+    "Do not send invitations or the agenda to attendees without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "h3Iz6KsvEikgtaF6sS1clYFHbATxHsq7FNhy/sYsqDzwGA5XGi7A1t7889LFFoKaq/gVnlombfma8f8VLJFaDQ=="
+  }
+}

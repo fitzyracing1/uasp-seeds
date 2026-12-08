@@ -1,0 +1,35 @@
+{
+  "seed_id": "product-description-writer",
+  "version": "1.0.0",
+  "description": "Write accurate, appealing product listings with titles, bullet points and search-friendly wording.",
+  "tags": [
+    "product",
+    "listing",
+    "ecommerce",
+    "title",
+    "bullets",
+    "marketplace",
+    "specs",
+    "catalog"
+  ],
+  "category": "shopping",
+  "triggers": [
+    "describe the item I'm selling",
+    "shop page wording",
+    "make my goods sound good online",
+    "write copy for each item in my store"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the product, materials, sizes, who it is for and the platform's length rules.",
+    "Write a clear title, five benefit-led bullets and a short description using real specs.",
+    "Suggest search terms shoppers would use and keep claims factual.",
+    "Flag anything that needs a legal or safety statement, such as materials or age limits.",
+    "Do not publish listings or change prices without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "2UeygWfXZcIEOWvFx5rPWrE6efExzJa/OpW/0fxfiYMf3uAA9T9lNzeWnlShA6Nmz/6HrkFt4YIU12cqbIMKBQ=="
+  }
+}

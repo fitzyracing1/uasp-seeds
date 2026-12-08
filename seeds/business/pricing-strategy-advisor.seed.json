@@ -1,0 +1,35 @@
+{
+  "seed_id": "pricing-strategy-advisor",
+  "version": "1.0.0",
+  "description": "Help set prices by working through costs, value, competitors and tier design, with a test plan.",
+  "tags": [
+    "pricing",
+    "tiers",
+    "margin",
+    "value",
+    "subscription",
+    "freelance",
+    "rates",
+    "willingness-to-pay"
+  ],
+  "category": "business",
+  "triggers": [
+    "what is a fair rate",
+    "set a fee for my service",
+    "am I undercharging",
+    "design plans for my subscription"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the costs, the customer's alternatives, what the product saves or earns them and the goal.",
+    "Compute a floor from costs and target margin, and a ceiling from the customer's value.",
+    "Propose two or three price points or tiers and what differs between them.",
+    "Suggest a simple way to test the price and what result would change it.",
+    "This is planning help, not financial advice; do not change real prices without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "Y0b9vRK1RG9Jc8wSGcCNAa/3lLKd7/KJyury/bK80XV8PGWAuJ1fFLRPvY2AjEEdZ50n27sXJPY8ZWTw8iQdBQ=="
+  }
+}

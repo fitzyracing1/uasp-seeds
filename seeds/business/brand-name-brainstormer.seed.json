@@ -1,0 +1,37 @@
+{
+  "seed_id": "brand-name-brainstormer",
+  "version": "1.0.0",
+  "description": "Brainstorm names for a business, product or project and screen them for clarity, spelling and conflicts.",
+  "tags": [
+    "naming",
+    "brand",
+    "startup",
+    "product-name",
+    "domain",
+    "trademark",
+    "tagline",
+    "ideas"
+  ],
+  "category": "business",
+  "triggers": [
+    "think of something to call my company",
+    "label my new venture",
+    "memorable title for a product",
+    "is this a good handle for my brand"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask what it is, who it is for, the feeling the name should give and styles to avoid.",
+    "Offer twenty names in groups, such as descriptive, invented and metaphor, with a line on each.",
+    "Check the best five for easy spelling, awkward meanings in other languages and obvious existing uses.",
+    "Say that a trademark or domain search is only a first screen, not legal clearance.",
+    "Do not register domains or trademarks, or spend money, without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "L4TbJl5FpEu8cmhcFAkBg1yuUOGnv4xgR9mAnCFeosVT7Edmjqihuh9H0rxstH9KprQEtTcgRH72ykHAU3bxDg=="
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "seed_id": "grant-application-helper",
+  "version": "1.0.0",
+  "description": "Help prepare grant applications: fit check, narrative sections, budget and a submission checklist.",
+  "tags": [
+    "grant",
+    "funding",
+    "proposal",
+    "nonprofit",
+    "budget-narrative",
+    "foundation",
+    "application",
+    "deadline"
+  ],
+  "category": "community",
+  "triggers": [
+    "win money for our organization",
+    "improve my application for support funds",
+    "fill in a foundation form",
+    "fundraising paperwork help"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask the organization, the project, the funder and the guidelines and deadline.",
+    "Check the project against the funder's priorities and eligibility before writing.",
+    "Draft the need, goals, methods, outcomes and a budget narrative that matches the numbers.",
+    "Build a checklist of required attachments and dates.",
+    "Do not submit applications or make claims the organization can't support; the owner reviews everything."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "7A5wWHvzNSX30Yc8Z7QwctEAohn8zRyJpIHQDeL6iUj441yICAlBFJwUSIxeOH0fnj0A5XI4Dc5YEuTq2Vh6CQ=="
+  }
+}

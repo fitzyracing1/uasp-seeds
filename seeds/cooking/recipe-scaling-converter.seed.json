@@ -1,0 +1,35 @@
+{
+  "seed_id": "recipe-scaling-converter",
+  "version": "1.0.0",
+  "description": "Scale recipes up or down and convert units and temperatures, adjusting pans and cooking times.",
+  "tags": [
+    "scaling",
+    "conversion",
+    "units",
+    "grams",
+    "servings",
+    "baking",
+    "pan-size",
+    "temperature"
+  ],
+  "category": "food",
+  "triggers": [
+    "change the portions of a dish",
+    "metric versus imperial in the kitchen",
+    "feed a crowd with this method",
+    "make a smaller batch"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask the recipe, the original and target servings and the units the owner prefers.",
+    "Scale each ingredient and show a table in both volume and weight when possible.",
+    "Adjust pan size, cooking time and temperature and warn about ingredients that do not scale linearly, like yeast and spices.",
+    "Round to practical measures and say what to check for doneness.",
+    "Do not make food-safety claims beyond standard guidance."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "grB7RYcc3iXpzhOGRe5Lwy1yAYkogT17WwvO68kPtPRFJM1/OyjTdA+Y6PZ/Jt8DmB5qvk3zzx3F1tJ61pG5DA=="
+  }
+}
