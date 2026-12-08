@@ -1,0 +1,33 @@
+{
+  "seed_id": "job-posting-finder",
+  "version": "1.0.0",
+  "description": "Find real, current job postings that match a short candidate profile and report only new ones.",
+  "tags": [
+    "jobs",
+    "job",
+    "openings",
+    "postings",
+    "hiring",
+    "roles",
+    "positions",
+    "listings",
+    "remote",
+    "gigs"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Read the candidate profile: target roles, skills, location or remote, work type, pay floor, deal-breakers.",
+    "Ask for any blank pay floor or deal-breaker before filtering on it.",
+    "Search job boards and company careers pages, not only one site.",
+    "Report only real postings with the posting's own link, company, location, pay if listed, and one line on fit.",
+    "Keep a list of postings already shown so later runs surface only new ones.",
+    "Never apply, message a recruiter, or submit a form without the owner's explicit OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "HDO1KhbnIB26uqrOpByp4bvkeGN2qL/OLx+Tked6irWbEjer4E94GOY+zqKcKxcWjX4/3pGbR5iW3gRdciDUDA=="
+  }
+}

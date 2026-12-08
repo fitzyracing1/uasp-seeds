@@ -1,0 +1,145 @@
+{
+  "batch": 1,
+  "confused_pairs": [
+    {
+      "pair": [
+        "application-tracker",
+        "uptime-incident-triage"
+      ],
+      "count": 2
+    },
+    {
+      "pair": [
+        "contract-summarizer",
+        "job-posting-finder"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "ci-failure-diagnosis",
+        "python-bug-triage"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "blog-post-drafting",
+        "claim-fact-check"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "application-tracker",
+        "copy-editing"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "ci-failure-diagnosis",
+        "uptime-incident-triage"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "claim-fact-check",
+        "uptime-incident-triage"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "csv-data-exploration",
+        "email-inbox-triage"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "study-plan-builder",
+        "trip-itinerary-planner"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "claim-fact-check",
+        "health-info-explainer"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "health-info-explainer",
+        "trip-itinerary-planner"
+      ],
+      "count": 1
+    }
+  ],
+  "directed": [
+    {
+      "expected": "job-posting-finder",
+      "got": "contract-summarizer",
+      "count": 1
+    },
+    {
+      "expected": "application-tracker",
+      "got": "uptime-incident-triage",
+      "count": 1
+    },
+    {
+      "expected": "python-bug-triage",
+      "got": "ci-failure-diagnosis",
+      "count": 1
+    },
+    {
+      "expected": "claim-fact-check",
+      "got": "blog-post-drafting",
+      "count": 1
+    },
+    {
+      "expected": "copy-editing",
+      "got": "application-tracker",
+      "count": 1
+    },
+    {
+      "expected": "uptime-incident-triage",
+      "got": "application-tracker",
+      "count": 1
+    },
+    {
+      "expected": "uptime-incident-triage",
+      "got": "ci-failure-diagnosis",
+      "count": 1
+    },
+    {
+      "expected": "uptime-incident-triage",
+      "got": "claim-fact-check",
+      "count": 1
+    },
+    {
+      "expected": "csv-data-exploration",
+      "got": "email-inbox-triage",
+      "count": 1
+    },
+    {
+      "expected": "study-plan-builder",
+      "got": "trip-itinerary-planner",
+      "count": 1
+    },
+    {
+      "expected": "health-info-explainer",
+      "got": "claim-fact-check",
+      "count": 1
+    },
+    {
+      "expected": "health-info-explainer",
+      "got": "trip-itinerary-planner",
+      "count": 1
+    }
+  ],
+  "near_duplicate_pairs": []
+}

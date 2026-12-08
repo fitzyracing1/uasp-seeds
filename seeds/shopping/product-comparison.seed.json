@@ -1,0 +1,31 @@
+{
+  "seed_id": "product-comparison",
+  "version": "1.0.0",
+  "description": "Compare a few products against the owner's needs using specs, real reviews and price history.",
+  "tags": [
+    "compare",
+    "product",
+    "buy",
+    "review",
+    "price",
+    "best",
+    "versus",
+    "shopping",
+    "recommendation"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask what the product is for, the budget and the deal-breakers.",
+    "Build a short comparison table of the candidates on the things the owner cares about.",
+    "Read independent reviews and recurring complaints, not only star ratings.",
+    "Check the current price and whether it is usually cheaper at another time.",
+    "Recommend one and say why. Do not add to a cart, buy or enter payment details."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "eGMreL7l91vG84P2wC+i8OGEOmDIrlUSqcmhZIXz+slDtj9N1y7yhskHykfThQ+f1vsMxtPRxtolBoU8t9DyCQ=="
+  }
+}

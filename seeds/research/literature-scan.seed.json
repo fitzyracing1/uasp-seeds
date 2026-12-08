@@ -1,0 +1,30 @@
+{
+  "seed_id": "literature-scan",
+  "version": "1.0.0",
+  "description": "Find and summarize recent papers on a research question, with real citations only.",
+  "tags": [
+    "papers",
+    "literature",
+    "research",
+    "arxiv",
+    "citations",
+    "survey",
+    "studies",
+    "academic"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Restate the research question and note the time window and fields to cover.",
+    "Search for primary sources, preferring the paper itself over blog summaries.",
+    "For each paper give title, authors, year, link, the main finding and its limits.",
+    "Group papers by approach and point out where they disagree.",
+    "Never invent a citation; if a paper can't be found say so."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "+HvF1evvsg8qpW7QSpBAHnRjcVPPcoLU1ypM0F0e5SZ8gdXPpFIauGMwg9UY9er9euXDJQIUpbMaUXJqspVEBA=="
+  }
+}

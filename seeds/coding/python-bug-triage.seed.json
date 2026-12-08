@@ -1,0 +1,32 @@
+{
+  "seed_id": "python-bug-triage",
+  "version": "1.0.0",
+  "description": "Reproduce and isolate a Python bug from a traceback or failing behavior before proposing a fix.",
+  "tags": [
+    "python",
+    "bug",
+    "traceback",
+    "exception",
+    "debug",
+    "error",
+    "crash",
+    "fix",
+    "stack"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Read the full traceback and the code it points to before guessing.",
+    "Reproduce the failure with the smallest possible script or test.",
+    "Form one hypothesis at a time and check it with a print, assert or test.",
+    "Explain the root cause in plain words, then propose the smallest fix.",
+    "Add a regression test that fails before the fix and passes after.",
+    "Do not edit files outside the project or push anything without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "JPJvcE4xRoje9IGM1tTkusIDySYgN//zqC8EYdD/rF9aFbLRm7AXUqEM3bVLw1QnMelhRWyVaaUzNY9vzsNaBw=="
+  }
+}

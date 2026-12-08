@@ -1,0 +1,31 @@
+{
+  "seed_id": "uptime-incident-triage",
+  "version": "1.0.0",
+  "description": "Triage a service outage or alert: scope, likely cause, timeline and a safe next step.",
+  "tags": [
+    "outage",
+    "incident",
+    "alert",
+    "uptime",
+    "monitoring",
+    "down",
+    "latency",
+    "on-call",
+    "pager"
+  ],
+  "required_permissions": [
+    "logs.read"
+  ],
+  "instructions": [
+    "Confirm what is affected, since when, and how many users.",
+    "Read recent logs, metrics and deploys; list what changed just before it began.",
+    "Rank likely causes and the quickest check for each.",
+    "Keep a timestamped incident log of what was seen and tried.",
+    "Recommend a mitigation such as rollback, but do not restart services, roll back or change config without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "atl3mOwRjpghSdNmSurBe7PnXMVz8fwGWiw7AOIfBPLPmDXAQk7TManTSZDMkpgiF7yXp/fPwaqD39jYkEp3BQ=="
+  }
+}

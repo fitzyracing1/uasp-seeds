@@ -1,0 +1,32 @@
+{
+  "seed_id": "performance-profiling",
+  "version": "1.0.0",
+  "description": "Find why a program is slow by measuring first, then fixing the biggest bottleneck.",
+  "tags": [
+    "performance",
+    "slow",
+    "profiling",
+    "speed",
+    "optimize",
+    "bottleneck",
+    "latency",
+    "benchmark",
+    "memory"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Define what is slow, how slow, and what fast enough looks like.",
+    "Measure with a profiler or timing code before changing anything.",
+    "Rank hot spots by share of total time; ignore tiny ones.",
+    "Fix the biggest one, then measure again to prove the gain.",
+    "Report before and after numbers; keep optimizations that hurt readability only when the gain is large.",
+    "Do not change code, install tools or run anything long or destructive without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "uSKXhY2uPKRe1jk+5lWDwcxFLfxAY7Fc7J1chmqC7bsuicEkaC2OcfX0E0dL5d/ren/rQOpZwfOPLRD7TvM1BQ=="
+  }
+}

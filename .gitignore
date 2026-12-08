@@ -1,0 +1,12 @@
+# private keys: never commit
+*.key
+*.pem
+keys/
+
+# local installs and caches
+.uasp/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/

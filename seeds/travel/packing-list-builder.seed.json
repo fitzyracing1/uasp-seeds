@@ -1,0 +1,31 @@
+{
+  "seed_id": "packing-list-builder",
+  "version": "1.0.0",
+  "description": "Build a packing list for a trip from the destination, weather, length and activities.",
+  "tags": [
+    "packing",
+    "luggage",
+    "suitcase",
+    "checklist",
+    "carry-on",
+    "essentials",
+    "trip",
+    "bag"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask for destination, dates, activities, laundry access and bag limits.",
+    "Check the forecast for the dates.",
+    "Group items into clothes, toiletries, electronics, documents and extras.",
+    "Scale quantities to the trip length and mark what to wear on the plane.",
+    "Add a reminder list of documents and chargers to check before leaving.",
+    "Do not book, buy or pay for anything; the list is for the owner to act on."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "pl+Mjq9Zs9WZ00tA6FT519Cad4qSInN93xi97Ez+8ysjFxySC8HEh/2l5HEBhkIdqDOnd91f0IQiqhyCvDhoCg=="
+  }
+}

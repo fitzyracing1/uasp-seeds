@@ -1,0 +1,30 @@
+{
+  "seed_id": "refactor-planner",
+  "version": "1.0.0",
+  "description": "Plan a safe refactor of messy code in small steps that keep the tests green.",
+  "tags": [
+    "refactor",
+    "cleanup",
+    "legacy",
+    "technical-debt",
+    "restructure",
+    "messy",
+    "simplify",
+    "modularize"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Read the code and its tests; if tests are missing, plan characterization tests first.",
+    "Name the specific problems: duplication, long functions, tangled dependencies, unclear names.",
+    "Break the refactor into small steps, each of which keeps behavior identical.",
+    "Order the steps from lowest risk to highest and say how to check each one.",
+    "Plan only; do not change files or commit without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "QCxefxYgFRM9YrkSXrEi25/5YJB34C1Ra5oJem+Zyyn/CYD7+h6eQ/B42xYgBb0nPKUO+7aJLZnD16IkOcxtBA=="
+  }
+}

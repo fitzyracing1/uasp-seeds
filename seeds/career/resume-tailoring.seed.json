@@ -1,0 +1,30 @@
+{
+  "seed_id": "resume-tailoring",
+  "version": "1.0.0",
+  "description": "Rewrite resume bullets to fit one specific job posting without inventing experience.",
+  "tags": [
+    "resume",
+    "cv",
+    "tailor",
+    "bullets",
+    "ats",
+    "keywords",
+    "experience",
+    "rewrite"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Read the resume and the target job description side by side.",
+    "List the posting's must-have skills and mark which ones the resume already shows.",
+    "Rewrite bullets to lead with matching results, with numbers the owner already provided.",
+    "Never invent a job, skill, date or metric; ask when something is missing.",
+    "Return a changed-bullets list so the owner can accept or reject each edit."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "PVqSGXv/V2bfmHKXi1CIuULSK/uDornZaY5caasC1t6woRYWMoo744m6b4BFgfJnNsZU9dWxXvRj7VfIK482DQ=="
+  }
+}

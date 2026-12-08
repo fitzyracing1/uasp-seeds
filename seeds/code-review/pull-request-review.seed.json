@@ -1,0 +1,30 @@
+{
+  "seed_id": "pull-request-review",
+  "version": "1.0.0",
+  "description": "Review a pull request for correctness, clarity, tests and risk, and write comments for the author.",
+  "tags": [
+    "review",
+    "pull-request",
+    "pr",
+    "diff",
+    "code-review",
+    "feedback",
+    "merge",
+    "reviewer"
+  ],
+  "required_permissions": [
+    "github.read"
+  ],
+  "instructions": [
+    "Read the PR description, then the diff file by file.",
+    "Check correctness first, then error handling, tests, naming and readability.",
+    "Separate blocking issues from suggestions and nits, and label each.",
+    "Point to the exact file and line, and explain the reason in one or two sentences.",
+    "Draft the review summary for the owner; never post a comment or approve or merge without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "K155fW9rXMN0lH7yjs9vezPPrgPl3x0apQk2qhCV8/WZUjwT/FtfmtFqcSzw2u2bEhxdWgvpA/W2zib3kgrZAg=="
+  }
+}

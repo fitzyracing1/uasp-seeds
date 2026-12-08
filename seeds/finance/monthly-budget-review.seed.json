@@ -1,0 +1,30 @@
+{
+  "seed_id": "monthly-budget-review",
+  "version": "1.0.0",
+  "description": "Read-only review of a month of spending that groups it by category and spots trends and surprises.",
+  "tags": [
+    "budget",
+    "spending",
+    "expenses",
+    "money",
+    "monthly",
+    "categories",
+    "savings",
+    "transactions"
+  ],
+  "required_permissions": [
+    "finance.read"
+  ],
+  "instructions": [
+    "Read the statement or exported transactions; do not log in to accounts.",
+    "Group spending into categories and compare with the previous month if available.",
+    "Highlight the three largest changes and any one-off charges.",
+    "Suggest two or three realistic savings ideas, with the amounts involved.",
+    "Read-only: never move, transfer or pay money, and never touch cards, wallets or bank logins."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "RQNhVM/Wommpu0FQTnHzk+vlFUaZsq9EXViVyTXTs4FXj/QdELnHajkX9zpvuGmAkxe+q/KSoi+HJYi30OLFAQ=="
+  }
+}

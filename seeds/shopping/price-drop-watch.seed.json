@@ -1,0 +1,31 @@
+{
+  "seed_id": "price-drop-watch",
+  "version": "1.0.0",
+  "description": "Track a product's price over time and say whether to buy now or wait, with sources.",
+  "tags": [
+    "price",
+    "deal",
+    "discount",
+    "drop",
+    "sale",
+    "wait",
+    "cheaper",
+    "history",
+    "coupon"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Identify the exact product and model and the owner's target price.",
+    "Find the current price at several stores and any price history.",
+    "Check for coupons, upcoming sales and refurbished options.",
+    "Say buy now or wait, with the reasoning and how confident you are.",
+    "Never add to a cart or buy; send the owner the link only if they ask."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "iURXsHeom7vlTlsLW5xJca22355znYyq/tkbgVIVxjni6KFZMCPxh/vnrxEmWSirIm0EvimemK1fdOSEstDzAg=="
+  }
+}

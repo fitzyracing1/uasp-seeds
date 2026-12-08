@@ -1,0 +1,30 @@
+{
+  "seed_id": "newsletter-digest",
+  "version": "1.0.0",
+  "description": "Condense newsletters and long reads into a short digest of what matters to the owner.",
+  "tags": [
+    "newsletter",
+    "digest",
+    "reading",
+    "summary",
+    "subscriptions",
+    "articles",
+    "roundup",
+    "briefing"
+  ],
+  "required_permissions": [
+    "email.read"
+  ],
+  "instructions": [
+    "Read the newsletters the owner names; skip anything the owner marked as ignore.",
+    "Extract the two or three items per issue relevant to the owner's interests.",
+    "Write each as a headline, one line of substance and the source name.",
+    "Group by topic and drop duplicates that several newsletters cover.",
+    "Do not click tracking links, reply, or unsubscribe without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "MOH8LHkOmO6LnGko4Yu4XEzzJyWjg1Q2Pmz2whauxiHwegQ/qyg3heLW+8C1Rdh0JqCcAYVIRNslmcztL93mAQ=="
+  }
+}

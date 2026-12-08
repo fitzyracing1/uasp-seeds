@@ -1,0 +1,30 @@
+{
+  "seed_id": "api-docs-writer",
+  "version": "1.0.0",
+  "description": "Document an API's endpoints or functions with parameters, responses, errors and runnable examples.",
+  "tags": [
+    "api",
+    "endpoints",
+    "reference",
+    "docstrings",
+    "swagger",
+    "openapi",
+    "parameters",
+    "responses"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "List every public endpoint or function from the source, not from memory.",
+    "For each give purpose, parameters with types and defaults, return value and error cases.",
+    "Add one runnable request and response example per item.",
+    "Note authentication, rate limits and versioning where they apply.",
+    "Mark anything unclear in the code as a question for the owner rather than guessing."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "MpJTlaKOq/xQrdTpABWAXONI2gRLQoku0SKEciAaBNZV+grVjAmMYIs+yV1BfZGrVtaENHCORR95+PxhvVnJBQ=="
+  }
+}

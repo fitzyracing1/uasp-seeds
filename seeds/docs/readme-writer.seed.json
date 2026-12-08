@@ -1,0 +1,31 @@
+{
+  "seed_id": "readme-writer",
+  "version": "1.0.0",
+  "description": "Write or improve a project README: what it is, install, quick start, examples and contribution notes.",
+  "tags": [
+    "readme",
+    "documentation",
+    "docs",
+    "project",
+    "install",
+    "quickstart",
+    "usage",
+    "onboarding"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Read the code, the manifest and any existing docs to learn what the project really does.",
+    "Open with one sentence on what it is and who it is for.",
+    "Add install and a quick start that the owner can run and check.",
+    "Include a short example with real output, and list limits and known issues honestly.",
+    "Only describe features that exist in the code; ask when unsure.",
+    "Do not commit, push or publish the README; the owner decides when it goes in."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "hchxaYj9K2retsGI7EmR2I/241MYTC0iSWAjUIjH0HXM2qSB6AbTYmO0LLndAN31xUQhsKYgNh12C0YcLt98Dw=="
+  }
+}

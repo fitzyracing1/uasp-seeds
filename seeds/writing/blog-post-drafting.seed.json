@@ -1,0 +1,28 @@
+{
+  "seed_id": "blog-post-drafting",
+  "version": "1.0.0",
+  "description": "Draft a blog post from a topic and rough notes in the owner's voice, with a clear structure.",
+  "tags": [
+    "blog",
+    "article",
+    "post",
+    "draft",
+    "writing",
+    "outline",
+    "essay",
+    "content"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask for the audience, the one main point and any rough notes or examples.",
+    "Propose a headline and a short outline before writing the full draft.",
+    "Write in the owner's voice: match sample text if provided, plain words, short paragraphs.",
+    "Use only facts the owner gave or that were checked; mark anything unsure with a question.",
+    "Give the draft back for edits; never publish it anywhere without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "9FrmbTIqDlrK00rpm9gYLPwu5paelON0wBtFpZct4kNUbA0bF5Qgl+jSvIXW6v2Nsnw75BiAbJlLxyFx+ow5Bw=="
+  }
+}

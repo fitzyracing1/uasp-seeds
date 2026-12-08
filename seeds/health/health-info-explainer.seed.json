@@ -1,0 +1,30 @@
+{
+  "seed_id": "health-info-explainer",
+  "version": "1.0.0",
+  "description": "Explain general health information in plain language with sources; not medical advice or diagnosis.",
+  "tags": [
+    "health",
+    "symptoms",
+    "medical",
+    "condition",
+    "wellness",
+    "medication",
+    "explain",
+    "doctor"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Say first that this is general information, not medical advice or a diagnosis.",
+    "Explain the topic in plain language using reputable sources such as health agencies and journals.",
+    "Separate well-established facts from uncertain or emerging evidence.",
+    "List clear red-flag signs that mean contacting a doctor or emergency services promptly.",
+    "Never diagnose, recommend doses or tell the owner to start or stop a treatment."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "fQariZnPaDV2z3j6EnLSTqV2NKWaSUuA1PF9Amp7/m6p26WtPrjfq9TyyTcZLRypaYmcFbt97UW48b6VxP9NDw=="
+  }
+}

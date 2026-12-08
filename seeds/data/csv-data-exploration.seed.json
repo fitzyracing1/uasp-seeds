@@ -1,0 +1,31 @@
+{
+  "seed_id": "csv-data-exploration",
+  "version": "1.0.0",
+  "description": "Explore a CSV or spreadsheet: structure, quality problems, distributions and first findings.",
+  "tags": [
+    "csv",
+    "data",
+    "dataset",
+    "spreadsheet",
+    "analysis",
+    "columns",
+    "statistics",
+    "explore",
+    "pandas"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Load the file read-only and report rows, columns, types and missing values.",
+    "Check data quality: duplicates, impossible values, inconsistent labels, odd dates.",
+    "Summarize each important column and the relationships that stand out.",
+    "State findings with the numbers behind them, and say how sure you are.",
+    "Never overwrite the source file; save any cleaned copy under a new name."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "l651UTBPKTfcotn74ERHG1Ta/dvB5lRG4h2Yc9WkMv5/WfGnf6Vs2unBIPIAkxclZgjbYUZd2hPskua6inFhCw=="
+  }
+}

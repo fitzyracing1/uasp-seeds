@@ -1,0 +1,30 @@
+{
+  "seed_id": "unit-test-writer",
+  "version": "1.0.0",
+  "description": "Write focused unit tests for existing code, covering normal cases, edge cases and failures.",
+  "tags": [
+    "tests",
+    "unit",
+    "pytest",
+    "coverage",
+    "testing",
+    "assertions",
+    "mock",
+    "edge-cases"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Read the code under test and any existing tests to match their style and framework.",
+    "List behaviors to test: normal inputs, boundaries, empty input, and error paths.",
+    "Write small independent tests with clear names and one reason to fail each.",
+    "Mock only network, clock and disk; do not mock the code being tested.",
+    "Run the tests and report which pass; do not change production code unless the owner agrees."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "AfROYQMozlMk27kov74RhDyNWK4iSk15Qx/9LkAsi8GVpU584omfmquTJ88f447fhbaL/T1dQLUbSDEApEBbBg=="
+  }
+}

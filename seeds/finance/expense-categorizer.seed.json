@@ -1,0 +1,30 @@
+{
+  "seed_id": "expense-categorizer",
+  "version": "1.0.0",
+  "description": "Categorize a list of transactions for tracking or taxes, with a confidence note on each guess.",
+  "tags": [
+    "expenses",
+    "categorize",
+    "receipts",
+    "bookkeeping",
+    "tax",
+    "deductions",
+    "ledger",
+    "freelance"
+  ],
+  "required_permissions": [
+    "finance.read"
+  ],
+  "instructions": [
+    "Read the transaction list and any categories the owner already uses.",
+    "Assign each transaction a category and mark low-confidence guesses.",
+    "Group likely business or deductible items separately, as suggestions only.",
+    "Return a clean table plus totals per category.",
+    "Say plainly that this is not tax advice and a tax professional should confirm deductions."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "8mDNqeIDhj2cXIshXeY9RAMeVdBtt4A812VCnOy5zGXdZF1e0n7pPuaohM/oz1WMvIjDHA7HS5NrMDtE9qG3Bw=="
+  }
+}

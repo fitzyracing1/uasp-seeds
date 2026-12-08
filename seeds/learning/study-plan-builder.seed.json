@@ -1,0 +1,30 @@
+{
+  "seed_id": "study-plan-builder",
+  "version": "1.0.0",
+  "description": "Build a realistic study plan for a topic or exam with weekly goals, practice and review.",
+  "tags": [
+    "study",
+    "learn",
+    "plan",
+    "exam",
+    "course",
+    "schedule",
+    "practice",
+    "revision",
+    "curriculum"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Ask for the goal, the deadline, the current level and hours available per week.",
+    "Break the topic into a sequence of subtopics with a clear order.",
+    "Schedule weekly goals with practice problems and spaced review.",
+    "Include a checkpoint every two weeks and a plan for what to do if behind.",
+    "Keep the load realistic; say so if the deadline cannot be met.",
+    "Do not enroll in or pay for any course or exam without the owner's explicit OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "Y+9Mx62TR4HeFH70wNuDFdMTSpHC719gz/onNhHApcyTS2RzLO3yCZGBpiPqEnvxzrcS5d5H86Zyu4ZnEMjNCA=="
+  }
+}

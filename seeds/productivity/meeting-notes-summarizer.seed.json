@@ -1,0 +1,30 @@
+{
+  "seed_id": "meeting-notes-summarizer",
+  "version": "1.0.0",
+  "description": "Turn a meeting transcript or rough notes into decisions, action items with owners, and open questions.",
+  "tags": [
+    "meeting",
+    "notes",
+    "minutes",
+    "transcript",
+    "action-items",
+    "decisions",
+    "summary",
+    "recap"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Read the whole transcript or notes before summarizing.",
+    "List decisions made, with who made them.",
+    "List action items with an owner and a due date; mark unknown owners as unassigned.",
+    "List open questions and topics that were deferred.",
+    "Keep it under one page, and do not attribute words to people unless they are in the notes."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "3Ywjq9BQrqarolbluv+f1e7guGeVQsoZskpWURByXiWXMROvZIhTvGLAYwhBZJdhOaWaeReHQ3HWzYu8YZxHAA=="
+  }
+}

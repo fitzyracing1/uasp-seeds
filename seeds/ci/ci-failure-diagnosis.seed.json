@@ -1,0 +1,31 @@
+{
+  "seed_id": "ci-failure-diagnosis",
+  "version": "1.0.0",
+  "description": "Find out why a CI run failed from its logs and separate real failures from flaky or setup problems.",
+  "tags": [
+    "ci",
+    "pipeline",
+    "build",
+    "failing",
+    "actions",
+    "workflow",
+    "logs",
+    "red",
+    "flaky"
+  ],
+  "required_permissions": [
+    "github.read"
+  ],
+  "instructions": [
+    "Open the failed run and find the first real error, not the last line of the log.",
+    "Classify it: test failure, build error, dependency or environment problem, timeout, or flaky test.",
+    "Compare with the last green run to see what changed.",
+    "Suggest the smallest fix and how to confirm it locally.",
+    "Do not re-run jobs, change workflows or push commits without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "Y9uPJxTU5sy5ZwBSc5jxDaADaSw9ifzZDCCvOWxDIDIY5qOM/UwNCyA7B9rfsJD/dfoXsCB2qkHTvkJgYBqxCg=="
+  }
+}
