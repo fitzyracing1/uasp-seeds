@@ -64,14 +64,14 @@ phrased, and embeddings match them easily. I also wrote the seeds and tasks myse
 | --- | --- |
 | top-1 < 85% for 2 batches in a row (wall metric) | **not hit** for the embedding two-stage up to 124 seeds. Hit at 49 seeds for every keyword-only series |
 | scanner false positives that can't be fixed | not hit: 2 raw false positives in 124 seeds (both fixed by rewording); batches 3 to 5 had none |
-| picker latency over about 3 s per pick | not hit: mean 0.61 s per pick over all 2,851 recorded calls (p95 0.98 s, one 14 s outlier); per batch 0.50 to 1.10 s |
+| picker latency over about 3 s per pick | not hit: mean 0.61 s per pick over all 2,856 recorded calls (p95 0.98 s, one 14 s outlier); per batch 0.50 to 1.10 s |
 | load > 2 s or stage-one recommend > 50 ms | not hit: load 0.075 s at 124 seeds; keyword recommend 0.44 ms. Embedding recommend about 5 ms |
 | > 30% near-duplicates in a batch | not hit: 0% in every batch (no pair over 0.6 Jaccard) |
 | 500 seed cap | not reached (124) |
 | **LLM budget (about 2,000 more calls)** | **why I stopped.** Each batch re-prompts every task whose shortlist changed (about 700 calls at 99 to 124 seeds) |
 | disk | 92% on a shared box; this repo is about 2 MB |
 
-Cost: about 2,470 characters of prompt per pick (roughly 600 tokens) at K=5. Total recorded picker calls: 2,851 (plus a handful of
+Cost: about 2,470 characters of prompt per pick (roughly 600 tokens) at K=5. Total recorded picker calls: 2,856 (plus a handful of
 untracked test calls); these are in the cache, which holds no key. Calls happen only with `--live`; CI replays the cache.
 
 ## Speed (synthetic, not real seeds; from round 2)
