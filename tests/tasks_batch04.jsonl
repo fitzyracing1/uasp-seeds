@@ -1,0 +1,75 @@
+{"id": "wedding-planning-timeline-1", "seed_id": "wedding-planning-timeline", "batch": 4, "task": "we just got engaged and the date is next September, what happens when"}
+{"id": "wedding-planning-timeline-2", "seed_id": "wedding-planning-timeline", "batch": 4, "task": "what should be booked first for a wedding with about 80 guests"}
+{"id": "wedding-planning-timeline-3", "seed_id": "wedding-planning-timeline", "batch": 4, "task": "keep me on track with all the big-day prep over the next year"}
+{"id": "moving-checklist-1", "seed_id": "moving-checklist", "batch": 4, "task": "I'm relocating to another city in a month, how do I stay organized"}
+{"id": "moving-checklist-2", "seed_id": "moving-checklist", "batch": 4, "task": "what do I need to cancel and update when I change addresses"}
+{"id": "moving-checklist-3", "seed_id": "moving-checklist", "batch": 4, "task": "plan the packing and the truck for next weekend's move"}
+{"id": "parenting-activity-ideas-1", "seed_id": "parenting-activity-ideas", "batch": 4, "task": "my five year old is bored and it's pouring outside"}
+{"id": "parenting-activity-ideas-2", "seed_id": "parenting-activity-ideas", "batch": 4, "task": "what can we do with the kids this Saturday that's free"}
+{"id": "parenting-activity-ideas-3", "seed_id": "parenting-activity-ideas", "batch": 4, "task": "ideas to keep a toddler busy while I work from home"}
+{"id": "homework-help-explainer-1", "seed_id": "homework-help-explainer", "batch": 4, "task": "my son doesn't get fractions, how can I explain it"}
+{"id": "homework-help-explainer-2", "seed_id": "homework-help-explainer", "batch": 4, "task": "walk me through solving this quadratic without just giving the answer"}
+{"id": "homework-help-explainer-3", "seed_id": "homework-help-explainer", "batch": 4, "task": "I need to understand photosynthesis for tomorrow's quiz"}
+{"id": "essay-outline-builder-1", "seed_id": "essay-outline-builder", "batch": 4, "task": "I have to write about the causes of the French Revolution, where do I begin"}
+{"id": "essay-outline-builder-2", "seed_id": "essay-outline-builder", "batch": 4, "task": "come up with a thesis and sections for my paper on social media and teens"}
+{"id": "essay-outline-builder-3", "seed_id": "essay-outline-builder", "batch": 4, "task": "my essay is due Friday and I have no structure yet"}
+{"id": "speech-writer-1", "seed_id": "speech-writer", "batch": 4, "task": "I'm the best man and need to say something funny but warm"}
+{"id": "speech-writer-2", "seed_id": "speech-writer", "batch": 4, "task": "write a few words for my mom's retirement party"}
+{"id": "speech-writer-3", "seed_id": "speech-writer", "batch": 4, "task": "help me with the toast at my sister's wedding"}
+{"id": "podcast-episode-planner-1", "seed_id": "podcast-episode-planner", "batch": 4, "task": "I'm launching a show about gardening and need the first ten episodes"}
+{"id": "podcast-episode-planner-2", "seed_id": "podcast-episode-planner", "batch": 4, "task": "what questions should I ask my guest who's a baker"}
+{"id": "podcast-episode-planner-3", "seed_id": "podcast-episode-planner", "batch": 4, "task": "outline a thirty minute episode about burnout"}
+{"id": "video-script-writer-1", "seed_id": "video-script-writer", "batch": 4, "task": "I need a sixty second explainer about our app"}
+{"id": "video-script-writer-2", "seed_id": "video-script-writer", "batch": 4, "task": "write the narration for a short product demo"}
+{"id": "video-script-writer-3", "seed_id": "video-script-writer", "batch": 4, "task": "script a tiktok about three study hacks"}
+{"id": "photo-editing-tips-1", "seed_id": "photo-editing-tips", "batch": 4, "task": "my pictures look flat and dull, what do I tweak"}
+{"id": "photo-editing-tips-2", "seed_id": "photo-editing-tips", "batch": 4, "task": "how do I fix a dark portrait taken indoors"}
+{"id": "photo-editing-tips-3", "seed_id": "photo-editing-tips", "batch": 4, "task": "is there a good way to frame landscape shots"}
+{"id": "investment-basics-explainer-1", "seed_id": "investment-basics-explainer", "batch": 4, "task": "what's the difference between stocks and bonds"}
+{"id": "investment-basics-explainer-2", "seed_id": "investment-basics-explainer", "batch": 4, "task": "explain index funds like I'm new to this"}
+{"id": "investment-basics-explainer-3", "seed_id": "investment-basics-explainer", "batch": 4, "task": "how does compound interest actually work over decades"}
+{"id": "retirement-savings-checker-1", "seed_id": "retirement-savings-checker", "batch": 4, "task": "am I saving enough to stop working at sixty-five"}
+{"id": "retirement-savings-checker-2", "seed_id": "retirement-savings-checker", "batch": 4, "task": "I'm 35 with 40k put away, am I behind"}
+{"id": "retirement-savings-checker-3", "seed_id": "retirement-savings-checker", "batch": 4, "task": "how much should I be putting into my 401k each month"}
+{"id": "insurance-policy-comparison-1", "seed_id": "insurance-policy-comparison", "batch": 4, "task": "two health plans, one has a higher deductible, which one wins for me"}
+{"id": "insurance-policy-comparison-2", "seed_id": "insurance-policy-comparison", "batch": 4, "task": "what is covered under my renter's policy versus the other quote"}
+{"id": "insurance-policy-comparison-3", "seed_id": "insurance-policy-comparison", "batch": 4, "task": "help me understand the fine print on these car insurance offers"}
+{"id": "bug-report-writer-1", "seed_id": "bug-report-writer", "batch": 4, "task": "the app crashes when I tap save, how do I report it to the developers"}
+{"id": "bug-report-writer-2", "seed_id": "bug-report-writer", "batch": 4, "task": "turn my messy notes about this glitch into a proper ticket"}
+{"id": "bug-report-writer-3", "seed_id": "bug-report-writer", "batch": 4, "task": "write up the steps to reproduce this error for engineering"}
+{"id": "code-explainer-1", "seed_id": "code-explainer", "batch": 4, "task": "what does this function actually do line by line"}
+{"id": "code-explainer-2", "seed_id": "code-explainer", "batch": 4, "task": "I inherited some old code and can't tell how it works"}
+{"id": "code-explainer-3", "seed_id": "code-explainer", "batch": 4, "task": "explain this snippet like I'm a beginner"}
+{"id": "shell-command-helper-1", "seed_id": "shell-command-helper", "batch": 4, "task": "how do I find and delete every .tmp file under a folder"}
+{"id": "shell-command-helper-2", "seed_id": "shell-command-helper", "batch": 4, "task": "what's the terminal command to see which process is using port 3000"}
+{"id": "shell-command-helper-3", "seed_id": "shell-command-helper", "batch": 4, "task": "rename all my photos in a directory with a number prefix"}
+{"id": "git-commit-message-writer-1", "seed_id": "git-commit-message-writer", "batch": 4, "task": "write a good message for these staged changes"}
+{"id": "git-commit-message-writer-2", "seed_id": "git-commit-message-writer", "batch": 4, "task": "I changed three files for the login fix, what should I call the commit"}
+{"id": "git-commit-message-writer-3", "seed_id": "git-commit-message-writer", "batch": 4, "task": "summarize this diff in one line for the history"}
+{"id": "database-schema-reviewer-1", "seed_id": "database-schema-reviewer", "batch": 4, "task": "does my table design make sense for an online store"}
+{"id": "database-schema-reviewer-2", "seed_id": "database-schema-reviewer", "batch": 4, "task": "I think my database is badly structured, take a look"}
+{"id": "database-schema-reviewer-3", "seed_id": "database-schema-reviewer", "batch": 4, "task": "should these two tables be merged or kept separate"}
+{"id": "chart-picker-1", "seed_id": "chart-picker", "batch": 4, "task": "which kind of graph shows change over time best"}
+{"id": "chart-picker-2", "seed_id": "chart-picker", "batch": 4, "task": "I have survey percentages by region, how should I plot them"}
+{"id": "chart-picker-3", "seed_id": "chart-picker", "batch": 4, "task": "my bar chart is unreadable, what would work better"}
+{"id": "survey-question-designer-1", "seed_id": "survey-question-designer", "batch": 4, "task": "I want to find out why customers leave, what should I ask them"}
+{"id": "survey-question-designer-2", "seed_id": "survey-question-designer", "batch": 4, "task": "make my questionnaire less leading and shorter"}
+{"id": "survey-question-designer-3", "seed_id": "survey-question-designer", "batch": 4, "task": "design a short poll for my team about remote work"}
+{"id": "competitor-analysis-1", "seed_id": "competitor-analysis", "batch": 4, "task": "how does my coffee shop stack up against the two nearby"}
+{"id": "competitor-analysis-2", "seed_id": "competitor-analysis", "batch": 4, "task": "who else is selling something like my product and what do they charge"}
+{"id": "competitor-analysis-3", "seed_id": "competitor-analysis", "batch": 4, "task": "compare my startup's positioning with the big players"}
+{"id": "cold-outreach-drafter-1", "seed_id": "cold-outreach-drafter", "batch": 4, "task": "write a first message to a potential client who has never heard of me"}
+{"id": "cold-outreach-drafter-2", "seed_id": "cold-outreach-drafter", "batch": 4, "task": "draft an intro note to a founder I admire asking for a chat"}
+{"id": "cold-outreach-drafter-3", "seed_id": "cold-outreach-drafter", "batch": 4, "task": "compose a short pitch to get a podcast host's attention"}
+{"id": "invoice-reminder-drafter-1", "seed_id": "invoice-reminder-drafter", "batch": 4, "task": "a client is three weeks late paying me, how do I nudge them"}
+{"id": "invoice-reminder-drafter-2", "seed_id": "invoice-reminder-drafter", "batch": 4, "task": "write a firm but polite note about an overdue bill"}
+{"id": "invoice-reminder-drafter-3", "seed_id": "invoice-reminder-drafter", "batch": 4, "task": "I need a series of escalating reminders for unpaid invoices"}
+{"id": "onboarding-plan-builder-1", "seed_id": "onboarding-plan-builder", "batch": 4, "task": "a new engineer joins Monday, what should their first two weeks look like"}
+{"id": "onboarding-plan-builder-2", "seed_id": "onboarding-plan-builder", "batch": 4, "task": "I start a new job soon, how do I make a strong first month"}
+{"id": "onboarding-plan-builder-3", "seed_id": "onboarding-plan-builder", "batch": 4, "task": "set up a thirty sixty ninety day plan for my new hire"}
+{"id": "networking-follow-up-1", "seed_id": "networking-follow-up", "batch": 4, "task": "I met a recruiter at a conference yesterday, what do I say now"}
+{"id": "networking-follow-up-2", "seed_id": "networking-follow-up", "batch": 4, "task": "write a thank-you note after a coffee chat with a mentor"}
+{"id": "networking-follow-up-3", "seed_id": "networking-follow-up", "batch": 4, "task": "how do I keep in touch with people I met at the meetup"}
+{"id": "volunteer-opportunity-finder-1", "seed_id": "volunteer-opportunity-finder", "batch": 4, "task": "I have free weekends and want to help out in my community"}
+{"id": "volunteer-opportunity-finder-2", "seed_id": "volunteer-opportunity-finder", "batch": 4, "task": "where can a software person donate their time"}
+{"id": "volunteer-opportunity-finder-3", "seed_id": "volunteer-opportunity-finder", "batch": 4, "task": "find ways for my teenage kids to volunteer nearby"}
