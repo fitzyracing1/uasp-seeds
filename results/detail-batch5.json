@@ -6703,8 +6703,8 @@
       },
       {
         "pair": [
-          "homework-help-explainer",
-          "learn-by-flashcards"
+          "exam-question-generator",
+          "homework-help-explainer"
         ],
         "count": 1
       },
@@ -7217,7 +7217,7 @@
       },
       {
         "expected": "homework-help-explainer",
-        "got": "learn-by-flashcards",
+        "got": "exam-question-generator",
         "count": 1
       },
       {
@@ -10542,8 +10542,8 @@
       },
       {
         "pair": [
-          "homework-help-explainer",
-          "learn-by-flashcards"
+          "exam-question-generator",
+          "homework-help-explainer"
         ],
         "count": 1
       },
@@ -11567,7 +11567,7 @@
       },
       {
         "expected": "homework-help-explainer",
-        "got": "learn-by-flashcards",
+        "got": "exam-question-generator",
         "count": 1
       },
       {

@@ -25,11 +25,12 @@
     "Write a mix of recall, application and reasoning questions at the right difficulty.",
     "Give an answer key with a short explanation of why each answer is right.",
     "Track which topics the student misses and make the next set focus there.",
-    "Use only the provided material or well-established facts, and say when unsure."
+    "Use only the provided material or well-established facts, and say when unsure.",
+    "Do not share or submit the questions anywhere without the owner's OK."
   ],
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "Ay59H8MQ+lRoQhUvx2/Pb9ZmLy07iDTpr3l/wyPlmYjZDmI05vEwVYpgYdTuf0QaLNFPZKQsTFgb+yHsT6LYCg=="
+    "value": "yYYu8kPcbvp3Ix9pKPqv3TruwCgtvA++JYqQJ3Q8n8pBLgI3p3EtHkPv8YNwQF7fOWmE3r9iQA9iw7r2+hgFAA=="
   }
 }

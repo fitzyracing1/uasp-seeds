@@ -25,11 +25,12 @@
     "Shrink it to a two minute version and attach it to an existing cue.",
     "Set up a very simple tracker and a rule for what to do after a missed day.",
     "Review after two weeks and adjust size or timing.",
-    "Keep goals safe and realistic; for health conditions suggest checking with a professional."
+    "Keep goals safe and realistic; for health conditions suggest checking with a professional.",
+    "Do not sign the owner up for apps or paid programs without their OK."
   ],
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "iByOhVOA06se2g3UMj6eeqLK94JZQH3h23LerYN/uJoeMnWNGB8CQm9l2UYUj0Oca3N4mEUmQle7JmV6S0UPBA=="
+    "value": "uq7i2I5XrMh8UBxcl0hpRZX/aL1wOiFyu/3y1WCiKDwsTj+jliS+phV6+wVvxn169+XhMAWKe24xYAgpeqdABQ=="
   }
 }

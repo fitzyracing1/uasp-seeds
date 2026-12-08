@@ -195,7 +195,7 @@
     },
     "exam-question-generator": {
       "version": "1.0.0",
-      "sha256": "c82d553929360ad2eb10d32db130180a398681c71b68e23eb71c91f4eec57369",
+      "sha256": "e4901047af41523935137b1defd82fa8eb9655706e9caaec14d797f5bcb42660",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/learning/exam-question-generator.seed.json"
     },
@@ -249,7 +249,7 @@
     },
     "habit-tracker-setup": {
       "version": "1.0.0",
-      "sha256": "39146562270c2e79198e6e029b47753d15ccde9738e6c5f4ae364b96eaa9b4cb",
+      "sha256": "fb2fe46e91a3fe7065951e84254ecae782f76875bc2cb1bf7965c0aef60024aa",
       "signer": "ed25519:a9c174d604b16fef",
       "source": "seeds/wellbeing/habit-tracker-setup.seed.json"
     },
