@@ -25,5 +25,31 @@
     "health-info-explainer",
     "contract-summarizer",
     "social-post-drafting"
+  ],
+  "2": [
+    "github-sponsors-growth",
+    "release-notes-writer",
+    "readme-writer",
+    "api-docs-writer",
+    "refactor-planner",
+    "sql-query-helper",
+    "git-conflict-resolver",
+    "dockerfile-review",
+    "performance-profiling",
+    "salary-negotiation",
+    "cover-letter-drafting",
+    "meeting-notes-summarizer",
+    "newsletter-digest",
+    "calendar-conflict-check",
+    "flight-search-comparison",
+    "packing-list-builder",
+    "price-drop-watch",
+    "subscription-audit",
+    "expense-categorizer",
+    "log-anomaly-review",
+    "threat-modeling",
+    "secret-leak-review",
+    "learn-by-flashcards",
+    "reply-to-social-thread"
   ]
 }

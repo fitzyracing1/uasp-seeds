@@ -1,0 +1,31 @@
+{
+  "seed_id": "log-anomaly-review",
+  "version": "1.0.0",
+  "description": "Read application or server logs to find errors, spikes and unusual patterns and explain them.",
+  "tags": [
+    "logs",
+    "errors",
+    "anomaly",
+    "stacktrace",
+    "warnings",
+    "spike",
+    "patterns",
+    "syslog",
+    "debugging"
+  ],
+  "required_permissions": [
+    "logs.read"
+  ],
+  "instructions": [
+    "Ask for the time window and the service, and read the logs for it.",
+    "Count errors by type and show how they change over time.",
+    "Find the first occurrence of each new error and what happened just before it.",
+    "Separate noise that is always present from changes that are new.",
+    "Summarize findings with log lines as evidence; do not delete, rotate or edit logs."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "1R/dRpqo1MySMQW8lIwNVr24fmzPd7lnra0buwqFzMAeA1DT8BADy7ZIJ9x8f2WZ1uyEfZQoVQY7BoHywXtODQ=="
+  }
+}

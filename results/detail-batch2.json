@@ -1,0 +1,500 @@
+{
+  "batch": 2,
+  "confused_pairs": [
+    {
+      "pair": [
+        "health-info-explainer",
+        "release-notes-writer"
+      ],
+      "count": 2
+    },
+    {
+      "pair": [
+        "email-reply-drafting",
+        "reply-to-social-thread"
+      ],
+      "count": 2
+    },
+    {
+      "pair": [
+        "contract-summarizer",
+        "job-posting-finder"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "application-tracker",
+        "uptime-incident-triage"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "ci-failure-diagnosis",
+        "python-bug-triage"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "api-docs-writer",
+        "python-bug-triage"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "literature-scan",
+        "release-notes-writer"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "calendar-conflict-check",
+        "claim-fact-check"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "blog-post-drafting",
+        "newsletter-digest"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "copy-editing",
+        "cover-letter-drafting"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "calendar-conflict-check",
+        "meeting-time-finder"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "newsletter-digest",
+        "trip-itinerary-planner"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "learn-by-flashcards",
+        "monthly-budget-review"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "api-docs-writer",
+        "uptime-incident-triage"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "ci-failure-diagnosis",
+        "uptime-incident-triage"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "performance-profiling",
+        "uptime-incident-triage"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "csv-data-exploration",
+        "price-drop-watch"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "csv-data-exploration",
+        "email-inbox-triage"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "learn-by-flashcards",
+        "study-plan-builder"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "meeting-notes-summarizer",
+        "study-plan-builder"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "github-sponsors-growth",
+        "social-post-drafting"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "reply-to-social-thread",
+        "social-post-drafting"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "github-sponsors-growth",
+        "release-notes-writer"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "api-docs-writer",
+        "readme-writer"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "api-docs-writer",
+        "contract-summarizer"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "application-tracker",
+        "refactor-planner"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "email-inbox-triage",
+        "refactor-planner"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "ci-failure-diagnosis",
+        "dockerfile-review"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "performance-profiling",
+        "python-bug-triage"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "dependency-vulnerability-review",
+        "salary-negotiation"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "application-tracker",
+        "cover-letter-drafting"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "meeting-notes-summarizer",
+        "release-notes-writer"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "email-inbox-triage",
+        "newsletter-digest"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "flight-search-comparison",
+        "product-comparison"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "email-reply-drafting",
+        "flight-search-comparison"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "calendar-conflict-check",
+        "packing-list-builder"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "release-notes-writer",
+        "subscription-audit"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "expense-categorizer",
+        "monthly-budget-review"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "ci-failure-diagnosis",
+        "log-anomaly-review"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "release-notes-writer",
+        "threat-modeling"
+      ],
+      "count": 1
+    },
+    {
+      "pair": [
+        "release-notes-writer",
+        "secret-leak-review"
+      ],
+      "count": 1
+    }
+  ],
+  "directed": [
+    {
+      "expected": "health-info-explainer",
+      "got": "release-notes-writer",
+      "count": 2
+    },
+    {
+      "expected": "reply-to-social-thread",
+      "got": "email-reply-drafting",
+      "count": 2
+    },
+    {
+      "expected": "job-posting-finder",
+      "got": "contract-summarizer",
+      "count": 1
+    },
+    {
+      "expected": "application-tracker",
+      "got": "uptime-incident-triage",
+      "count": 1
+    },
+    {
+      "expected": "python-bug-triage",
+      "got": "ci-failure-diagnosis",
+      "count": 1
+    },
+    {
+      "expected": "python-bug-triage",
+      "got": "api-docs-writer",
+      "count": 1
+    },
+    {
+      "expected": "literature-scan",
+      "got": "release-notes-writer",
+      "count": 1
+    },
+    {
+      "expected": "claim-fact-check",
+      "got": "calendar-conflict-check",
+      "count": 1
+    },
+    {
+      "expected": "blog-post-drafting",
+      "got": "newsletter-digest",
+      "count": 1
+    },
+    {
+      "expected": "copy-editing",
+      "got": "cover-letter-drafting",
+      "count": 1
+    },
+    {
+      "expected": "meeting-time-finder",
+      "got": "calendar-conflict-check",
+      "count": 1
+    },
+    {
+      "expected": "trip-itinerary-planner",
+      "got": "newsletter-digest",
+      "count": 1
+    },
+    {
+      "expected": "monthly-budget-review",
+      "got": "learn-by-flashcards",
+      "count": 1
+    },
+    {
+      "expected": "uptime-incident-triage",
+      "got": "api-docs-writer",
+      "count": 1
+    },
+    {
+      "expected": "uptime-incident-triage",
+      "got": "ci-failure-diagnosis",
+      "count": 1
+    },
+    {
+      "expected": "uptime-incident-triage",
+      "got": "performance-profiling",
+      "count": 1
+    },
+    {
+      "expected": "csv-data-exploration",
+      "got": "price-drop-watch",
+      "count": 1
+    },
+    {
+      "expected": "csv-data-exploration",
+      "got": "email-inbox-triage",
+      "count": 1
+    },
+    {
+      "expected": "study-plan-builder",
+      "got": "learn-by-flashcards",
+      "count": 1
+    },
+    {
+      "expected": "study-plan-builder",
+      "got": "meeting-notes-summarizer",
+      "count": 1
+    },
+    {
+      "expected": "social-post-drafting",
+      "got": "github-sponsors-growth",
+      "count": 1
+    },
+    {
+      "expected": "social-post-drafting",
+      "got": "reply-to-social-thread",
+      "count": 1
+    },
+    {
+      "expected": "github-sponsors-growth",
+      "got": "release-notes-writer",
+      "count": 1
+    },
+    {
+      "expected": "readme-writer",
+      "got": "api-docs-writer",
+      "count": 1
+    },
+    {
+      "expected": "api-docs-writer",
+      "got": "contract-summarizer",
+      "count": 1
+    },
+    {
+      "expected": "refactor-planner",
+      "got": "application-tracker",
+      "count": 1
+    },
+    {
+      "expected": "refactor-planner",
+      "got": "email-inbox-triage",
+      "count": 1
+    },
+    {
+      "expected": "dockerfile-review",
+      "got": "ci-failure-diagnosis",
+      "count": 1
+    },
+    {
+      "expected": "performance-profiling",
+      "got": "python-bug-triage",
+      "count": 1
+    },
+    {
+      "expected": "salary-negotiation",
+      "got": "dependency-vulnerability-review",
+      "count": 1
+    },
+    {
+      "expected": "cover-letter-drafting",
+      "got": "application-tracker",
+      "count": 1
+    },
+    {
+      "expected": "meeting-notes-summarizer",
+      "got": "release-notes-writer",
+      "count": 1
+    },
+    {
+      "expected": "newsletter-digest",
+      "got": "email-inbox-triage",
+      "count": 1
+    },
+    {
+      "expected": "flight-search-comparison",
+      "got": "product-comparison",
+      "count": 1
+    },
+    {
+      "expected": "flight-search-comparison",
+      "got": "email-reply-drafting",
+      "count": 1
+    },
+    {
+      "expected": "packing-list-builder",
+      "got": "calendar-conflict-check",
+      "count": 1
+    },
+    {
+      "expected": "subscription-audit",
+      "got": "release-notes-writer",
+      "count": 1
+    },
+    {
+      "expected": "expense-categorizer",
+      "got": "monthly-budget-review",
+      "count": 1
+    },
+    {
+      "expected": "log-anomaly-review",
+      "got": "ci-failure-diagnosis",
+      "count": 1
+    },
+    {
+      "expected": "threat-modeling",
+      "got": "release-notes-writer",
+      "count": 1
+    },
+    {
+      "expected": "secret-leak-review",
+      "got": "release-notes-writer",
+      "count": 1
+    }
+  ],
+  "near_duplicate_pairs": []
+}

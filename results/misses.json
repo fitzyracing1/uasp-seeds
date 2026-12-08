@@ -1,0 +1,954 @@
+{
+  "tasks": 147,
+  "misses": 47,
+  "categories": {
+    "wrong-winner": 18,
+    "vocab-gap": 19,
+    "no-result": 4,
+    "tie-lost": 6
+  },
+  "details": [
+    {
+      "task": "look for freelance contract gigs building AI agents",
+      "expected": "job-posting-finder",
+      "expected_score": 4,
+      "winner": "contract-summarizer",
+      "winner_score": 5,
+      "winner_matched": [
+        "contract"
+      ],
+      "query_terms": [
+        "look",
+        "freelance",
+        "contract",
+        "gig",
+        "building",
+        "ai",
+        "agent"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "update my spreadsheet, I heard back from Stripe and they want a call",
+      "expected": "application-tracker",
+      "expected_score": 4,
+      "winner": "uptime-incident-triage",
+      "winner_score": 5,
+      "winner_matched": [
+        "back",
+        "call"
+      ],
+      "query_terms": [
+        "update",
+        "spreadsheet",
+        "heard",
+        "back",
+        "stripe",
+        "call"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "my script keeps throwing a KeyError and I can't figure out why",
+      "expected": "python-bug-triage",
+      "expected_score": 1,
+      "winner": "ci-failure-diagnosis",
+      "winner_score": 4,
+      "winner_matched": [
+        "out",
+        "why"
+      ],
+      "query_terms": [
+        "script",
+        "keep",
+        "throwing",
+        "keyerror",
+        "t",
+        "figure",
+        "out",
+        "why"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "this function returns None sometimes and it breaks everything downstream",
+      "expected": "python-bug-triage",
+      "expected_score": 0,
+      "winner": "api-docs-writer",
+      "winner_score": 3,
+      "winner_matched": [
+        "function",
+        "return"
+      ],
+      "query_terms": [
+        "function",
+        "return",
+        "none",
+        "sometime",
+        "break",
+        "everything",
+        "downstream"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "what's the latest research on sparse model weights",
+      "expected": "literature-scan",
+      "expected_score": 4,
+      "winner": "release-notes-writer",
+      "winner_score": 5,
+      "winner_matched": [
+        "what",
+        "s"
+      ],
+      "query_terms": [
+        "what",
+        "s",
+        "latest",
+        "research",
+        "sparse",
+        "model",
+        "weight"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "double check the numbers in this article before I share it",
+      "expected": "claim-fact-check",
+      "expected_score": 5,
+      "winner": "calendar-conflict-check",
+      "winner_score": 9,
+      "winner_matched": [
+        "double",
+        "check"
+      ],
+      "query_terms": [
+        "double",
+        "check",
+        "number",
+        "article",
+        "before",
+        "share"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "turn these bullet points into an article",
+      "expected": "blog-post-drafting",
+      "expected_score": 5,
+      "winner": "newsletter-digest",
+      "winner_score": 6,
+      "winner_matched": [
+        "into",
+        "article"
+      ],
+      "query_terms": [
+        "turn",
+        "bullet",
+        "point",
+        "into",
+        "article"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "I need about 800 words on lessons from shipping my first app",
+      "expected": "blog-post-drafting",
+      "expected_score": 1,
+      "winner": null,
+      "winner_score": 0,
+      "winner_matched": [],
+      "query_terms": [
+        "about",
+        "800",
+        "word",
+        "lesson",
+        "shipping",
+        "first",
+        "app"
+      ],
+      "category": "no-result"
+    },
+    {
+      "task": "tighten up my cover note, it rambles",
+      "expected": "copy-editing",
+      "expected_score": 2,
+      "winner": "cover-letter-drafting",
+      "winner_score": 6,
+      "winner_matched": [
+        "cover",
+        "note"
+      ],
+      "query_terms": [
+        "tighten",
+        "up",
+        "cover",
+        "note",
+        "ramble"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "find a time next week when me and Priya in London can talk for an hour",
+      "expected": "meeting-time-finder",
+      "expected_score": 6,
+      "winner": "calendar-conflict-check",
+      "winner_score": 6,
+      "winner_matched": [
+        "week",
+        "when",
+        "hour"
+      ],
+      "query_terms": [
+        "time",
+        "next",
+        "week",
+        "when",
+        "priya",
+        "london",
+        "talk",
+        "hour"
+      ],
+      "category": "tie-lost"
+    },
+    {
+      "task": "what should we do on a long weekend in Montreal",
+      "expected": "trip-itinerary-planner",
+      "expected_score": 0,
+      "winner": "newsletter-digest",
+      "winner_score": 4,
+      "winner_matched": [
+        "what",
+        "long"
+      ],
+      "query_terms": [
+        "what",
+        "long",
+        "weekend",
+        "montreal"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "which laptop should I get for programming under 1200",
+      "expected": "product-comparison",
+      "expected_score": 0,
+      "winner": null,
+      "winner_score": 0,
+      "winner_matched": [],
+      "query_terms": [
+        "which",
+        "laptop",
+        "programming",
+        "under",
+        "1200"
+      ],
+      "category": "no-result"
+    },
+    {
+      "task": "is the Sony or the Bose better for noise cancelling headphones",
+      "expected": "product-comparison",
+      "expected_score": 0,
+      "winner": null,
+      "winner_score": 0,
+      "winner_matched": [],
+      "query_terms": [
+        "sony",
+        "bose",
+        "better",
+        "noise",
+        "cancelling",
+        "headphone"
+      ],
+      "category": "no-result"
+    },
+    {
+      "task": "go through my credit card export and show me what I overspent on",
+      "expected": "monthly-budget-review",
+      "expected_score": 1,
+      "winner": "learn-by-flashcards",
+      "winner_score": 5,
+      "winner_matched": [
+        "card",
+        "what"
+      ],
+      "query_terms": [
+        "go",
+        "through",
+        "credit",
+        "card",
+        "export",
+        "show",
+        "what",
+        "overspent"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "the API is returning 500s and pagerduty is blowing up",
+      "expected": "uptime-incident-triage",
+      "expected_score": 0,
+      "winner": "api-docs-writer",
+      "winner_score": 5,
+      "winner_matched": [
+        "api"
+      ],
+      "query_terms": [
+        "api",
+        "returning",
+        "500",
+        "pagerduty",
+        "blowing",
+        "up"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "our site went down about twenty minutes ago, help me work out why",
+      "expected": "uptime-incident-triage",
+      "expected_score": 4,
+      "winner": "ci-failure-diagnosis",
+      "winner_score": 4,
+      "winner_matched": [
+        "out",
+        "why"
+      ],
+      "query_terms": [
+        "site",
+        "went",
+        "down",
+        "about",
+        "twenty",
+        "minute",
+        "ago",
+        "work",
+        "out",
+        "why"
+      ],
+      "category": "tie-lost"
+    },
+    {
+      "task": "latency doubled after the deploy, what do I check first",
+      "expected": "uptime-incident-triage",
+      "expected_score": 7,
+      "winner": "performance-profiling",
+      "winner_score": 8,
+      "winner_matched": [
+        "latency",
+        "after",
+        "what",
+        "first"
+      ],
+      "query_terms": [
+        "latency",
+        "doubled",
+        "after",
+        "deploy",
+        "what",
+        "check",
+        "first"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "i have a big spreadsheet of sales, what does it say",
+      "expected": "csv-data-exploration",
+      "expected_score": 5,
+      "winner": "price-drop-watch",
+      "winner_score": 6,
+      "winner_matched": [
+        "sale",
+        "say"
+      ],
+      "query_terms": [
+        "have",
+        "big",
+        "spreadsheet",
+        "sale",
+        "what",
+        "say"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "clean up this dataset and show me the basic stats",
+      "expected": "csv-data-exploration",
+      "expected_score": 4,
+      "winner": "email-inbox-triage",
+      "winner_score": 8,
+      "winner_matched": [
+        "clean",
+        "up"
+      ],
+      "query_terms": [
+        "clean",
+        "up",
+        "dataset",
+        "show",
+        "basic",
+        "stat"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "I want to learn linear algebra in two months",
+      "expected": "study-plan-builder",
+      "expected_score": 5,
+      "winner": "learn-by-flashcards",
+      "winner_score": 5,
+      "winner_matched": [
+        "learn"
+      ],
+      "query_terms": [
+        "learn",
+        "linear",
+        "algebra",
+        "two",
+        "month"
+      ],
+      "category": "tie-lost"
+    },
+    {
+      "task": "how should I teach myself guitar if I only have 30 minutes a day",
+      "expected": "study-plan-builder",
+      "expected_score": 0,
+      "winner": "meeting-notes-summarizer",
+      "winner_score": 4,
+      "winner_matched": [
+        "minute"
+      ],
+      "query_terms": [
+        "how",
+        "teach",
+        "myself",
+        "guitar",
+        "only",
+        "have",
+        "30",
+        "minute",
+        "day"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "what does it mean when your resting heart rate is high",
+      "expected": "health-info-explainer",
+      "expected_score": 1,
+      "winner": "release-notes-writer",
+      "winner_score": 4,
+      "winner_matched": [
+        "what"
+      ],
+      "query_terms": [
+        "what",
+        "mean",
+        "when",
+        "resting",
+        "heart",
+        "rate",
+        "high"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "i've had a headache for three days, what could cause that",
+      "expected": "health-info-explainer",
+      "expected_score": 0,
+      "winner": "release-notes-writer",
+      "winner_score": 4,
+      "winner_matched": [
+        "what"
+      ],
+      "query_terms": [
+        "ve",
+        "had",
+        "headache",
+        "three",
+        "day",
+        "what",
+        "cause"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "write a tweet announcing my new open source project",
+      "expected": "social-post-drafting",
+      "expected_score": 5,
+      "winner": "github-sponsors-growth",
+      "winner_score": 9,
+      "winner_matched": [
+        "open",
+        "source",
+        "project"
+      ],
+      "query_terms": [
+        "write",
+        "tweet",
+        "announcing",
+        "new",
+        "open",
+        "source",
+        "project"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "give me a short thread about what I learned this week",
+      "expected": "social-post-drafting",
+      "expected_score": 7,
+      "winner": "reply-to-social-thread",
+      "winner_score": 8,
+      "winner_matched": [
+        "short",
+        "thread",
+        "about"
+      ],
+      "query_terms": [
+        "give",
+        "short",
+        "thread",
+        "about",
+        "what",
+        "learned",
+        "week"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "my repos have users but nobody donates, what should I change",
+      "expected": "github-sponsors-growth",
+      "expected_score": 4,
+      "winner": "release-notes-writer",
+      "winner_score": 6,
+      "winner_matched": [
+        "user",
+        "what",
+        "change"
+      ],
+      "query_terms": [
+        "repo",
+        "have",
+        "user",
+        "nobody",
+        "donate",
+        "what",
+        "change"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "the docs for my library are confusing new users, rewrite the front page",
+      "expected": "readme-writer",
+      "expected_score": 4,
+      "winner": "api-docs-writer",
+      "winner_score": 5,
+      "winner_matched": [
+        "doc"
+      ],
+      "query_terms": [
+        "doc",
+        "library",
+        "confusing",
+        "new",
+        "user",
+        "rewrite",
+        "front",
+        "page"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "document all the routes in my express server",
+      "expected": "api-docs-writer",
+      "expected_score": 2,
+      "winner": "contract-summarizer",
+      "winner_score": 4,
+      "winner_matched": [
+        "document"
+      ],
+      "query_terms": [
+        "document",
+        "route",
+        "express",
+        "server"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "this 800 line function is a nightmare, how do I break it up",
+      "expected": "refactor-planner",
+      "expected_score": 3,
+      "winner": "application-tracker",
+      "winner_score": 5,
+      "winner_matched": [
+        "how",
+        "up"
+      ],
+      "query_terms": [
+        "800",
+        "line",
+        "function",
+        "nightmare",
+        "how",
+        "break",
+        "up"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "help me clean up this legacy module without breaking it",
+      "expected": "refactor-planner",
+      "expected_score": 5,
+      "winner": "email-inbox-triage",
+      "winner_score": 9,
+      "winner_matched": [
+        "clean",
+        "up",
+        "without"
+      ],
+      "query_terms": [
+        "clean",
+        "up",
+        "legacy",
+        "module",
+        "without",
+        "breaking"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "why does every build reinstall all the dependencies",
+      "expected": "dockerfile-review",
+      "expected_score": 4,
+      "winner": "ci-failure-diagnosis",
+      "winner_score": 6,
+      "winner_matched": [
+        "why",
+        "build"
+      ],
+      "query_terms": [
+        "why",
+        "every",
+        "build",
+        "reinstall",
+        "dependencie"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "my python script takes ten minutes, where is the time going",
+      "expected": "performance-profiling",
+      "expected_score": 1,
+      "winner": "python-bug-triage",
+      "winner_score": 7,
+      "winner_matched": [
+        "python",
+        "script",
+        "time"
+      ],
+      "query_terms": [
+        "python",
+        "script",
+        "take",
+        "ten",
+        "minute",
+        "where",
+        "time",
+        "going"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "they offered me 120k, how much should I ask for",
+      "expected": "salary-negotiation",
+      "expected_score": 1,
+      "winner": null,
+      "winner_score": 0,
+      "winner_matched": [],
+      "query_terms": [
+        "offered",
+        "120k",
+        "how",
+        "much",
+        "ask"
+      ],
+      "category": "no-result"
+    },
+    {
+      "task": "is this equity package any good",
+      "expected": "salary-negotiation",
+      "expected_score": 4,
+      "winner": "dependency-vulnerability-review",
+      "winner_score": 4,
+      "winner_matched": [
+        "package"
+      ],
+      "query_terms": [
+        "equity",
+        "package",
+        "good"
+      ],
+      "category": "tie-lost"
+    },
+    {
+      "task": "I need a short intro note to go with my application",
+      "expected": "cover-letter-drafting",
+      "expected_score": 7,
+      "winner": "application-tracker",
+      "winner_score": 7,
+      "winner_matched": [
+        "short",
+        "note",
+        "application"
+      ],
+      "query_terms": [
+        "short",
+        "intro",
+        "note",
+        "go",
+        "application"
+      ],
+      "category": "tie-lost"
+    },
+    {
+      "task": "summarize what got decided in yesterday's call",
+      "expected": "meeting-notes-summarizer",
+      "expected_score": 0,
+      "winner": "release-notes-writer",
+      "winner_score": 6,
+      "winner_matched": [
+        "what",
+        "s",
+        "call"
+      ],
+      "query_terms": [
+        "summarize",
+        "what",
+        "got",
+        "decided",
+        "yesterday",
+        "s",
+        "call"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "boil down these long emails from Substack into a few bullets",
+      "expected": "newsletter-digest",
+      "expected_score": 4,
+      "winner": "email-inbox-triage",
+      "winner_score": 7,
+      "winner_matched": [
+        "email",
+        "into"
+      ],
+      "query_terms": [
+        "boil",
+        "down",
+        "long",
+        "email",
+        "substack",
+        "into",
+        "few",
+        "bullet"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "compare direct versus one stop to Denver next month",
+      "expected": "flight-search-comparison",
+      "expected_score": 3,
+      "winner": "product-comparison",
+      "winner_score": 9,
+      "winner_matched": [
+        "compare",
+        "versu",
+        "one"
+      ],
+      "query_terms": [
+        "compare",
+        "direct",
+        "versu",
+        "one",
+        "stop",
+        "denver",
+        "next",
+        "month"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "what are my options flying out Friday and back Sunday",
+      "expected": "flight-search-comparison",
+      "expected_score": 2,
+      "winner": "email-reply-drafting",
+      "winner_score": 5,
+      "winner_matched": [
+        "what",
+        "back"
+      ],
+      "query_terms": [
+        "what",
+        "option",
+        "flying",
+        "out",
+        "friday",
+        "back",
+        "sunday"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "what should I pack for a week in Iceland in March",
+      "expected": "packing-list-builder",
+      "expected_score": 1,
+      "winner": "calendar-conflict-check",
+      "winner_score": 4,
+      "winner_matched": [
+        "week"
+      ],
+      "query_terms": [
+        "what",
+        "pack",
+        "week",
+        "iceland",
+        "march"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "what am I paying for every month that I don't use",
+      "expected": "subscription-audit",
+      "expected_score": 2,
+      "winner": "release-notes-writer",
+      "winner_score": 4,
+      "winner_matched": [
+        "what"
+      ],
+      "query_terms": [
+        "what",
+        "paying",
+        "every",
+        "month",
+        "don",
+        "t",
+        "use"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "tag these transactions by type",
+      "expected": "expense-categorizer",
+      "expected_score": 2,
+      "winner": "monthly-budget-review",
+      "winner_score": 4,
+      "winner_matched": [
+        "transaction"
+      ],
+      "query_terms": [
+        "tag",
+        "transaction",
+        "type"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "scan the last hour of logs for anything weird",
+      "expected": "log-anomaly-review",
+      "expected_score": 5,
+      "winner": "ci-failure-diagnosis",
+      "winner_score": 5,
+      "winner_matched": [
+        "last",
+        "log"
+      ],
+      "query_terms": [
+        "scan",
+        "last",
+        "hour",
+        "log",
+        "anything",
+        "weird"
+      ],
+      "category": "tie-lost"
+    },
+    {
+      "task": "what could go wrong security-wise with my new login system",
+      "expected": "threat-modeling",
+      "expected_score": 7,
+      "winner": "release-notes-writer",
+      "winner_score": 9,
+      "winner_matched": [
+        "what",
+        "security",
+        "new"
+      ],
+      "query_terms": [
+        "what",
+        "go",
+        "wrong",
+        "security",
+        "wise",
+        "new",
+        "login",
+        "system"
+      ],
+      "category": "wrong-winner"
+    },
+    {
+      "task": "i pushed a .env file by mistake, what do I need to do",
+      "expected": "secret-leak-review",
+      "expected_score": 2,
+      "winner": "release-notes-writer",
+      "winner_score": 4,
+      "winner_matched": [
+        "what"
+      ],
+      "query_terms": [
+        "pushed",
+        "env",
+        "file",
+        "mistake",
+        "what"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "someone quote tweeted me with a question, help me answer",
+      "expected": "reply-to-social-thread",
+      "expected_score": 0,
+      "winner": "email-reply-drafting",
+      "winner_score": 4,
+      "winner_matched": [
+        "answer"
+      ],
+      "query_terms": [
+        "someone",
+        "quote",
+        "tweeted",
+        "question",
+        "answer"
+      ],
+      "category": "vocab-gap"
+    },
+    {
+      "task": "what should I say back to this person on twitter",
+      "expected": "reply-to-social-thread",
+      "expected_score": 2,
+      "winner": "email-reply-drafting",
+      "winner_score": 5,
+      "winner_matched": [
+        "what",
+        "back"
+      ],
+      "query_terms": [
+        "what",
+        "say",
+        "back",
+        "person",
+        "twitter"
+      ],
+      "category": "vocab-gap"
+    }
+  ]
+}

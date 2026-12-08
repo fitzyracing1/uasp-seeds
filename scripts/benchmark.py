@@ -115,11 +115,10 @@ def load_time(upto: int, batches) -> float:
     best = 1e9
     for _ in range(3):
         t0 = time.perf_counter()
-        verdicts, _ = load_and_verify()
+        verdicts, _ = load_and_verify([f for f in seed_files() if f.name[: -len('.seed.json')] in ids])
         reg = SeedRegistry()
-        for sid, v in verdicts.items():
-            if sid in ids:
-                reg.register(v.loaded.seed)
+        for v in verdicts.values():
+            reg.register(v.loaded.seed)
         best = min(best, time.perf_counter() - t0)
     return round(best, 3)
 

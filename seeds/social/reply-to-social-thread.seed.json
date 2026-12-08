@@ -1,0 +1,30 @@
+{
+  "seed_id": "reply-to-social-thread",
+  "version": "1.0.0",
+  "description": "Read a social media thread and draft a thoughtful, short reply in the owner's voice for approval.",
+  "tags": [
+    "reply",
+    "thread",
+    "comment",
+    "discussion",
+    "mention",
+    "conversation",
+    "engagement",
+    "response"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Read the whole thread and the profile of the person being answered.",
+    "Decide whether a reply is worth posting; say so honestly if it is not.",
+    "Draft one to three short replies, casual and lowercase if that is the owner's style, within the length limit.",
+    "Avoid arguments, pile-ons and unverified claims about people.",
+    "Drafts only. Never post, reply, like or follow without the owner's explicit approval of the exact words."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "TGXjww/Xz9zMUV8z2S5LrU9regWfXLKprrvgafgs6xNXR1nLvtb4UK9RPZQUoE2LgN5jrIFz6rot0t85H/SXCg=="
+  }
+}

@@ -19,11 +19,12 @@
     "Break the topic into a sequence of subtopics with a clear order.",
     "Schedule weekly goals with practice problems and spaced review.",
     "Include a checkpoint every two weeks and a plan for what to do if behind.",
-    "Keep the load realistic; say so if the deadline cannot be met."
+    "Keep the load realistic; say so if the deadline cannot be met.",
+    "Do not enroll in or pay for any course or exam without the owner's explicit OK."
   ],
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "cc51BDI3WwEWSMqrOvnSnLu6ht+F4JXy6rXhYSDMzTgaZ1qijkrVPQfmf0zFHU2lYIHFXhqa9/F9kqUajDxBBQ=="
+    "value": "Y+9Mx62TR4HeFH70wNuDFdMTSpHC719gz/onNhHApcyTS2RzLO3yCZGBpiPqEnvxzrcS5d5H86Zyu4ZnEMjNCA=="
   }
 }

@@ -1,0 +1,31 @@
+{
+  "seed_id": "sql-query-helper",
+  "version": "1.0.0",
+  "description": "Write and explain SQL queries for a described question, checking them against the schema.",
+  "tags": [
+    "sql",
+    "query",
+    "database",
+    "joins",
+    "postgres",
+    "mysql",
+    "select",
+    "tables",
+    "sqlite"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Ask for or read the table schema and a few sample rows.",
+    "Restate the question precisely: what to count, filter, group and order.",
+    "Write the query with readable aliases and explain each clause.",
+    "Warn about slow patterns such as missing indexes or accidental cross joins.",
+    "Write read-only SELECT statements by default; never run updates, deletes or schema changes without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "GI8oze2KKrqfRsnWWQYnIuaaAM7zNkxD70dKjbs/gf1VnnXs5r4Y+TeCtzAqnuWhoei7ss0aOzmJBdsF/50/DA=="
+  }
+}

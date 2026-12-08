@@ -1,0 +1,30 @@
+{
+  "seed_id": "salary-negotiation",
+  "version": "1.0.0",
+  "description": "Prepare for a salary or offer negotiation with market research, targets and talking points.",
+  "tags": [
+    "salary",
+    "negotiation",
+    "offer",
+    "compensation",
+    "raise",
+    "pay",
+    "equity",
+    "counteroffer"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Collect the offer details: base, bonus, equity, benefits, location, level.",
+    "Research market ranges from several sources and state how reliable each is.",
+    "Set a target, a walk-away number and the priorities beyond base pay.",
+    "Draft calm, specific talking points and a counteroffer message for review.",
+    "The owner makes every decision and sends every message; never contact the employer."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "wn51C8VxBiB6yParAjjFEn/a/4+zyScQrNZjKy0L26sAZ1usAX+GzEBRCbDfGu2tFocj2AnwHPuKki750tODCw=="
+  }
+}

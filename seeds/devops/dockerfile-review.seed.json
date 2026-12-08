@@ -1,0 +1,30 @@
+{
+  "seed_id": "dockerfile-review",
+  "version": "1.0.0",
+  "description": "Review a Dockerfile or compose file for size, build speed, security and reproducibility.",
+  "tags": [
+    "docker",
+    "dockerfile",
+    "container",
+    "image",
+    "compose",
+    "build",
+    "layers",
+    "deployment"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Read the Dockerfile and the build context files it copies.",
+    "Check the base image, version pinning, layer order and cache use.",
+    "Look for root users, secrets baked into layers, and unneeded packages.",
+    "Suggest a multi-stage build when it would shrink the image.",
+    "Report suggestions with before and after snippets; do not build, push or deploy an image without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "jDBJSlX556kD7s11Jv8Y4W556EgFaMTyx6FuOlbvLNdCfoBxcVetXhiqTEYb1Roztwtxvc+Ch0Y94QbJwnTsBg=="
+  }
+}

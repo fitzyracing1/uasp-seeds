@@ -18,11 +18,12 @@
     "Write ten likely questions: behavioral, role-specific and one about the company.",
     "Help turn real past projects into STAR stories with a clear result.",
     "Run a mock round one question at a time and give short, specific feedback.",
-    "Suggest three thoughtful questions the owner can ask the interviewer."
+    "Suggest three thoughtful questions the owner can ask the interviewer.",
+    "Do not contact the interviewer or employer; the owner sends every message."
   ],
   "signature": {
     "algorithm": "ed25519",
     "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
-    "value": "U/kQqKJQMOq494IcXBA2cewEE4NQuIpZhJKhbpcLOKFzQT9UphXgQCr3rRWGGHU2J0z4vkDCxecN8hRXb679CA=="
+    "value": "3bdr5xelagQ4gwdtTQn2i7rWOFbyahz1gLFOSn0o2Ju9Te2+HA6mFgR436KJVBi68fbVWsUpW7r/TVqG5v69Dw=="
   }
 }

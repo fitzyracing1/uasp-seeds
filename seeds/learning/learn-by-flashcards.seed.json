@@ -1,0 +1,29 @@
+{
+  "seed_id": "learn-by-flashcards",
+  "version": "1.0.0",
+  "description": "Turn study material into flashcards and a spaced-repetition quiz, then quiz the owner.",
+  "tags": [
+    "flashcards",
+    "quiz",
+    "memorize",
+    "revision",
+    "spaced-repetition",
+    "vocabulary",
+    "recall",
+    "cards"
+  ],
+  "required_permissions": [],
+  "instructions": [
+    "Read the notes or chapter the owner gives you.",
+    "Write atomic cards with one fact or idea each: question on one side, answer on the other.",
+    "Prefer questions that need recall over yes or no.",
+    "Quiz one card at a time, track misses and bring them back sooner.",
+    "Keep each session short, and report what the owner knows well and what is shaky.",
+    "Do not sign up for, buy or pay for any app, course or deck without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "53HJwX9sq+eKCxUkqqq7hKzUu4hfewwCHwjQTclBfJUd8810jmsHSeQLySQoPxA+AXs1ie/wos2eVewJmLIFAA=="
+  }
+}

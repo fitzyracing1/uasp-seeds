@@ -1,0 +1,30 @@
+{
+  "seed_id": "threat-modeling",
+  "version": "1.0.0",
+  "description": "Build a simple threat model for a system: assets, entry points, attackers, threats and mitigations.",
+  "tags": [
+    "threat-model",
+    "security",
+    "attack",
+    "risk",
+    "stride",
+    "architecture",
+    "assets",
+    "mitigations"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Describe the system: components, data flows, trust boundaries and what data it holds.",
+    "List assets worth protecting and the likely attackers and their goals.",
+    "Walk each data flow with STRIDE and note concrete threats.",
+    "Rate each by likelihood and impact and propose the cheapest effective mitigation.",
+    "Do not probe or scan any live system; work from the design and the code only."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "u2KREzo4XXLGIVocyG1CP5GJXemlMLoC2iIdZBHid+ddUnHuXyaYWXaPcslQRFP1HjIojRidIm373Yq4QfN4Cg=="
+  }
+}

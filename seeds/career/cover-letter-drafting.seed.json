@@ -1,0 +1,29 @@
+{
+  "seed_id": "cover-letter-drafting",
+  "version": "1.0.0",
+  "description": "Draft a short cover letter for one job that connects the owner's real experience to the role.",
+  "tags": [
+    "cover-letter",
+    "application",
+    "letter",
+    "motivation",
+    "introduction",
+    "applying",
+    "pitch"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Read the job posting and the owner's resume or notes.",
+    "Pick the two or three strongest true matches between the owner and the role.",
+    "Write under 300 words: why this company, why this role, one concrete result.",
+    "Avoid cliches and never claim experience the owner does not have.",
+    "Deliver the draft for review; the owner submits applications."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "dN0rSzxHO+V0E5qHiEAcMvj55g/m928dq6wmPycRxYL/CBuzBK1FeHg4mq9NZbFQBG+BLOK73Ghoe/OMDtl2Dg=="
+  }
+}

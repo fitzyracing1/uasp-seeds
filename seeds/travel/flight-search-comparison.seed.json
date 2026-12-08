@@ -1,0 +1,30 @@
+{
+  "seed_id": "flight-search-comparison",
+  "version": "1.0.0",
+  "description": "Compare flight options by total price, duration, layovers and baggage rules for given dates.",
+  "tags": [
+    "flights",
+    "airfare",
+    "airline",
+    "tickets",
+    "layover",
+    "baggage",
+    "fares",
+    "airport"
+  ],
+  "required_permissions": [
+    "web.read"
+  ],
+  "instructions": [
+    "Ask for origin, destination, dates, flexibility, bags and number of travelers.",
+    "Search more than one source and check nearby airports and dates.",
+    "Compare on total price including bags, travel time, layover length and airline.",
+    "Present the best three with reasons, and flag tight connections or basic-fare limits.",
+    "Do not book or enter payment details; give links for the owner to book."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "i41OR/9AUtN2AS301FNs+tDDRIJ5WbcGGN+5BpUrJZSPbiGKX4eqIGF9nwnZAZks+fHBlJATRm4ylLzPTJTOAw=="
+  }
+}

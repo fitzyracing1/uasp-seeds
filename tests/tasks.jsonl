@@ -73,3 +73,75 @@
 {"id": "social-post-drafting-1", "seed_id": "social-post-drafting", "batch": 1, "task": "write a tweet announcing my new open source project"}
 {"id": "social-post-drafting-2", "seed_id": "social-post-drafting", "batch": 1, "task": "draft a funny reply to this post about python"}
 {"id": "social-post-drafting-3", "seed_id": "social-post-drafting", "batch": 1, "task": "give me a short thread about what I learned this week"}
+{"id": "github-sponsors-growth-1", "seed_id": "github-sponsors-growth", "batch": 2, "task": "how can I get people to sponsor my open source work"}
+{"id": "github-sponsors-growth-2", "seed_id": "github-sponsors-growth", "batch": 2, "task": "write the sponsor tiers for my GitHub profile"}
+{"id": "github-sponsors-growth-3", "seed_id": "github-sponsors-growth", "batch": 2, "task": "my repos have users but nobody donates, what should I change"}
+{"id": "release-notes-writer-1", "seed_id": "release-notes-writer", "batch": 2, "task": "write the changelog for v2.3"}
+{"id": "release-notes-writer-2", "seed_id": "release-notes-writer", "batch": 2, "task": "summarize what we shipped since the last tag"}
+{"id": "release-notes-writer-3", "seed_id": "release-notes-writer", "batch": 2, "task": "turn these merged PRs into release notes for users"}
+{"id": "readme-writer-1", "seed_id": "readme-writer", "batch": 2, "task": "my repo has no README, can you write one"}
+{"id": "readme-writer-2", "seed_id": "readme-writer", "batch": 2, "task": "the docs for my library are confusing new users, rewrite the front page"}
+{"id": "readme-writer-3", "seed_id": "readme-writer", "batch": 2, "task": "add an install and usage section to this project"}
+{"id": "api-docs-writer-1", "seed_id": "api-docs-writer", "batch": 2, "task": "document all the routes in my express server"}
+{"id": "api-docs-writer-2", "seed_id": "api-docs-writer", "batch": 2, "task": "generate reference docs for this python package's public functions"}
+{"id": "api-docs-writer-3", "seed_id": "api-docs-writer", "batch": 2, "task": "write OpenAPI descriptions for my REST endpoints"}
+{"id": "refactor-planner-1", "seed_id": "refactor-planner", "batch": 2, "task": "this 800 line function is a nightmare, how do I break it up"}
+{"id": "refactor-planner-2", "seed_id": "refactor-planner", "batch": 2, "task": "help me clean up this legacy module without breaking it"}
+{"id": "refactor-planner-3", "seed_id": "refactor-planner", "batch": 2, "task": "plan a restructure of my project folders and imports"}
+{"id": "sql-query-helper-1", "seed_id": "sql-query-helper", "batch": 2, "task": "write a query to get the top 10 customers by revenue last quarter"}
+{"id": "sql-query-helper-2", "seed_id": "sql-query-helper", "batch": 2, "task": "why is my join returning duplicate rows"}
+{"id": "sql-query-helper-3", "seed_id": "sql-query-helper", "batch": 2, "task": "how do I count signups per week in postgres"}
+{"id": "git-conflict-resolver-1", "seed_id": "git-conflict-resolver", "batch": 2, "task": "i got a merge conflict in package.json and don't know which side to keep"}
+{"id": "git-conflict-resolver-2", "seed_id": "git-conflict-resolver", "batch": 2, "task": "my rebase stopped halfway with conflicts, what now"}
+{"id": "git-conflict-resolver-3", "seed_id": "git-conflict-resolver", "batch": 2, "task": "help me combine my branch with main without losing changes"}
+{"id": "dockerfile-review-1", "seed_id": "dockerfile-review", "batch": 2, "task": "my docker image is 2GB, how do I shrink it"}
+{"id": "dockerfile-review-2", "seed_id": "dockerfile-review", "batch": 2, "task": "can you check this Dockerfile for security problems"}
+{"id": "dockerfile-review-3", "seed_id": "dockerfile-review", "batch": 2, "task": "why does every build reinstall all the dependencies"}
+{"id": "performance-profiling-1", "seed_id": "performance-profiling", "batch": 2, "task": "my python script takes ten minutes, where is the time going"}
+{"id": "performance-profiling-2", "seed_id": "performance-profiling", "batch": 2, "task": "the page loads slowly, help me find the bottleneck"}
+{"id": "performance-profiling-3", "seed_id": "performance-profiling", "batch": 2, "task": "this loop eats all my memory, can you profile it"}
+{"id": "salary-negotiation-1", "seed_id": "salary-negotiation", "batch": 2, "task": "they offered me 120k, how much should I ask for"}
+{"id": "salary-negotiation-2", "seed_id": "salary-negotiation", "batch": 2, "task": "help me negotiate a raise with my manager"}
+{"id": "salary-negotiation-3", "seed_id": "salary-negotiation", "batch": 2, "task": "is this equity package any good"}
+{"id": "cover-letter-drafting-1", "seed_id": "cover-letter-drafting", "batch": 2, "task": "write me a cover letter for this backend position"}
+{"id": "cover-letter-drafting-2", "seed_id": "cover-letter-drafting", "batch": 2, "task": "I need a short intro note to go with my application"}
+{"id": "cover-letter-drafting-3", "seed_id": "cover-letter-drafting", "batch": 2, "task": "why would I be a good fit for this role, put it in a letter"}
+{"id": "meeting-notes-summarizer-1", "seed_id": "meeting-notes-summarizer", "batch": 2, "task": "here's the transcript from our standup, pull out the action items"}
+{"id": "meeting-notes-summarizer-2", "seed_id": "meeting-notes-summarizer", "batch": 2, "task": "summarize what got decided in yesterday's call"}
+{"id": "meeting-notes-summarizer-3", "seed_id": "meeting-notes-summarizer", "batch": 2, "task": "write meeting minutes from my messy notes"}
+{"id": "newsletter-digest-1", "seed_id": "newsletter-digest", "batch": 2, "task": "give me a quick digest of my newsletters from this week"}
+{"id": "newsletter-digest-2", "seed_id": "newsletter-digest", "batch": 2, "task": "I'm behind on reading, what was important in the AI newsletters"}
+{"id": "newsletter-digest-3", "seed_id": "newsletter-digest", "batch": 2, "task": "boil down these long emails from Substack into a few bullets"}
+{"id": "calendar-conflict-check-1", "seed_id": "calendar-conflict-check", "batch": 2, "task": "do I have anything overlapping next week"}
+{"id": "calendar-conflict-check-2", "seed_id": "calendar-conflict-check", "batch": 2, "task": "look at my calendar and tell me if tomorrow is too packed"}
+{"id": "calendar-conflict-check-3", "seed_id": "calendar-conflict-check", "batch": 2, "task": "am I double booked on friday"}
+{"id": "flight-search-comparison-1", "seed_id": "flight-search-comparison", "batch": 2, "task": "find me the cheapest flight from Boston to Lisbon in May"}
+{"id": "flight-search-comparison-2", "seed_id": "flight-search-comparison", "batch": 2, "task": "compare direct versus one stop to Denver next month"}
+{"id": "flight-search-comparison-3", "seed_id": "flight-search-comparison", "batch": 2, "task": "what are my options flying out Friday and back Sunday"}
+{"id": "packing-list-builder-1", "seed_id": "packing-list-builder", "batch": 2, "task": "what should I pack for a week in Iceland in March"}
+{"id": "packing-list-builder-2", "seed_id": "packing-list-builder", "batch": 2, "task": "make a carry-on only list for a 3 day business trip"}
+{"id": "packing-list-builder-3", "seed_id": "packing-list-builder", "batch": 2, "task": "i keep forgetting stuff when I travel, build me a checklist"}
+{"id": "price-drop-watch-1", "seed_id": "price-drop-watch", "batch": 2, "task": "is now a good time to buy a Kindle or will it get cheaper"}
+{"id": "price-drop-watch-2", "seed_id": "price-drop-watch", "batch": 2, "task": "tell me when the price of this camera goes down"}
+{"id": "price-drop-watch-3", "seed_id": "price-drop-watch", "batch": 2, "task": "did this jacket ever go on sale"}
+{"id": "subscription-audit-1", "seed_id": "subscription-audit", "batch": 2, "task": "what am I paying for every month that I don't use"}
+{"id": "subscription-audit-2", "seed_id": "subscription-audit", "batch": 2, "task": "go through my bank statement and find recurring subscriptions"}
+{"id": "subscription-audit-3", "seed_id": "subscription-audit", "batch": 2, "task": "do I have two streaming services that overlap"}
+{"id": "expense-categorizer-1", "seed_id": "expense-categorizer", "batch": 2, "task": "sort my freelance expenses into categories for tax time"}
+{"id": "expense-categorizer-2", "seed_id": "expense-categorizer", "batch": 2, "task": "tag these transactions by type"}
+{"id": "expense-categorizer-3", "seed_id": "expense-categorizer", "batch": 2, "task": "which of these receipts could be business deductions"}
+{"id": "log-anomaly-review-1", "seed_id": "log-anomaly-review", "batch": 2, "task": "scan the last hour of logs for anything weird"}
+{"id": "log-anomaly-review-2", "seed_id": "log-anomaly-review", "batch": 2, "task": "there's a flood of warnings in the app log, what are they about"}
+{"id": "log-anomaly-review-3", "seed_id": "log-anomaly-review", "batch": 2, "task": "when did these timeout errors start"}
+{"id": "threat-modeling-1", "seed_id": "threat-modeling", "batch": 2, "task": "what could go wrong security-wise with my new login system"}
+{"id": "threat-modeling-2", "seed_id": "threat-modeling", "batch": 2, "task": "help me threat model this app before launch"}
+{"id": "threat-modeling-3", "seed_id": "threat-modeling", "batch": 2, "task": "where are the weak points in our architecture"}
+{"id": "secret-leak-review-1", "seed_id": "secret-leak-review", "batch": 2, "task": "did I accidentally commit any passwords or api keys"}
+{"id": "secret-leak-review-2", "seed_id": "secret-leak-review", "batch": 2, "task": "check my repo for leaked credentials before I make it public"}
+{"id": "secret-leak-review-3", "seed_id": "secret-leak-review", "batch": 2, "task": "i pushed a .env file by mistake, what do I need to do"}
+{"id": "learn-by-flashcards-1", "seed_id": "learn-by-flashcards", "batch": 2, "task": "make flashcards from my biology notes"}
+{"id": "learn-by-flashcards-2", "seed_id": "learn-by-flashcards", "batch": 2, "task": "quiz me on these spanish words"}
+{"id": "learn-by-flashcards-3", "seed_id": "learn-by-flashcards", "batch": 2, "task": "help me memorize the periodic table"}
+{"id": "reply-to-social-thread-1", "seed_id": "reply-to-social-thread", "batch": 2, "task": "someone quote tweeted me with a question, help me answer"}
+{"id": "reply-to-social-thread-2", "seed_id": "reply-to-social-thread", "batch": 2, "task": "draft a reply to the top comment on my post"}
+{"id": "reply-to-social-thread-3", "seed_id": "reply-to-social-thread", "batch": 2, "task": "what should I say back to this person on twitter"}

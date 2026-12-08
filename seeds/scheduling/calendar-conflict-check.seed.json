@@ -1,0 +1,30 @@
+{
+  "seed_id": "calendar-conflict-check",
+  "version": "1.0.0",
+  "description": "Scan the owner's calendar for double-bookings, impossible travel gaps and overloaded days.",
+  "tags": [
+    "calendar",
+    "conflicts",
+    "double-booked",
+    "overlap",
+    "schedule",
+    "week",
+    "agenda",
+    "busy"
+  ],
+  "required_permissions": [
+    "calendar.read"
+  ],
+  "instructions": [
+    "Read the events for the date range the owner names.",
+    "List overlaps, back-to-back blocks with no break, and events with travel gaps too short.",
+    "Flag days with more than six hours of meetings.",
+    "Suggest which event to move and to when, as options.",
+    "Read-only: never accept, decline, move or delete events without the owner's explicit OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "WTziR7G9ieaAdg98rQ4FWc6ApXTf/gL8odmQFvIKsKd+tDgKotxlh1k9IL1puzItFadzaOPLrELXkTbK3Q9GDA=="
+  }
+}

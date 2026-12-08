@@ -1,0 +1,30 @@
+{
+  "seed_id": "subscription-audit",
+  "version": "1.0.0",
+  "description": "Read-only audit of recurring charges to find subscriptions that are unused, duplicated or rising in price.",
+  "tags": [
+    "subscriptions",
+    "recurring",
+    "charges",
+    "renewal",
+    "cancel",
+    "streaming",
+    "membership",
+    "bills"
+  ],
+  "required_permissions": [
+    "finance.read"
+  ],
+  "instructions": [
+    "Read the statements or export the owner provides; do not log in anywhere.",
+    "List every recurring charge with amount, frequency and next renewal.",
+    "Flag duplicates, price increases and services with no sign of use.",
+    "Give the total monthly and yearly cost and the savings if each flagged one were dropped.",
+    "Never cancel, change or pay for any subscription; that is the owner's decision."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "jsxwydhcM+Jvn6BcRPmLNiOUfjOKHkqZ+gju0iHJr5fedeBwhcdst4WE+eC9+1UAXy2xqkqRjDPrAhUrcEOsAg=="
+  }
+}

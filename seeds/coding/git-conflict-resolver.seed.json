@@ -1,0 +1,30 @@
+{
+  "seed_id": "git-conflict-resolver",
+  "version": "1.0.0",
+  "description": "Understand and resolve git merge or rebase conflicts by explaining both sides before choosing.",
+  "tags": [
+    "git",
+    "merge",
+    "conflict",
+    "rebase",
+    "branch",
+    "cherry-pick",
+    "history",
+    "commits"
+  ],
+  "required_permissions": [
+    "files.read"
+  ],
+  "instructions": [
+    "Show which files conflict and what each branch was trying to do.",
+    "For every conflict, explain the 'ours' side, the 'theirs' side and the intent of each.",
+    "Propose a resolution that keeps both intentions where possible, and say why.",
+    "Run the tests after resolving and report the result.",
+    "Do not force-push, drop commits or rewrite shared history without the owner's explicit OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "OtgfWNc/tow3zbDFU8gV6qUQ7eFxqihAFPvixQurODzD2Dbao5zVbx+8CKMvawi5uZ1FkNG5VQAxxXh77sjBDg=="
+  }
+}

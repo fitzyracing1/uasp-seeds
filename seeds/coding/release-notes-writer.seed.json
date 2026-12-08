@@ -1,0 +1,30 @@
+{
+  "seed_id": "release-notes-writer",
+  "version": "1.0.0",
+  "description": "Write clear release notes and a changelog entry from merged pull requests and commits.",
+  "tags": [
+    "release",
+    "changelog",
+    "notes",
+    "version",
+    "commits",
+    "shipped",
+    "whats-new",
+    "tag"
+  ],
+  "required_permissions": [
+    "github.read"
+  ],
+  "instructions": [
+    "Read the merged pull requests and commits since the last release tag.",
+    "Group changes under added, changed, fixed, removed and security.",
+    "Write each entry for users, not developers: what changed and why it matters.",
+    "Call out breaking changes and migration steps at the top.",
+    "Propose the next version number from the changes; do not tag, publish or release anything without the owner's OK."
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "Ro7YCRz19sh1m3BFV7x6nnKHwRKyooGyB/kYxYljXt0=",
+    "value": "N+5VEKYqpXIN+QfbPkC0f8y5VWlbzLGFOv4wlCLYh/1w5jyXPO6/VronMBab4malV4dazVv6eru4EEhrs6ydAA=="
+  }
+}
